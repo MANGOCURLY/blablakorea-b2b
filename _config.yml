@@ -1,7 +1,7 @@
 {
   "url": "https://www.blablakorea.com",
   "baseurl": "",
-  "form_endpoint": "",
+  "form_endpoint": "https://script.google.com/macros/s/AKfycbz4OL7xo0rRdV9X1IxbOaDDxvJZxupdojOYl6lV6LIbOff4ObmOiAihwVYjLMUI8tWb/exec",
   "collections": {
     "articles_fr": {
       "output": true,
