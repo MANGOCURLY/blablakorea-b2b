@@ -17,7 +17,7 @@ Mais la tendance de fond reste favorable aux vins qualitatifs. Les labels de qua
 
 La culture de la dégustation des saveurs et arômes s'est largement développée pour la génération Y (28-43 ans), qui représente 32% de la population coréenne. Cette génération est hyper-connectée, sensible aux prescriptions des influenceurs, et de plus en plus attirée par les vins naturels, bios et biodynamiques considérés comme "instagrammables". (source : [Vitisphère](<https://www.vitisphere.com/actualite-100574-apres-lembellie-le-marche-des-vins-francais-se-tempere-en-coree-du-sud.html>))
 
-Le marché reste orienté vers le vin rouge (70% du volume), mais on observe une diversification marquée vers les vins effervescents. Bonne nouvelle pour les Bordeaux rouges — et potentiellement pour les Crémants. (source : [Business France](<https://export.businessfrance.fr/coree-du-sud/001B1803379A+le-marche-des-vins-et-spiritueux-en-coree-du-sud.html>))
+Le marché reste orienté vers le vin rouge (70% du volume), mais on observe une diversification marquée vers les vins effervescents. Bonne nouvelle pour les Bordeaux rouges - et potentiellement pour les Crémants. (source : [Business France](<https://export.businessfrance.fr/coree-du-sud/001B1803379A+le-marche-des-vins-et-spiritueux-en-coree-du-sud.html>))
 
 ## L'accord de libre-échange : un avantage concret
 

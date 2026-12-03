@@ -4,6 +4,7 @@
 <label>{{ t.common.company | escape }}<input name="company" autocomplete="organization" required maxlength="200"></label>
 <label>{{ t.common.email_label | escape }}<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
 <label>{{ t.common.message | escape }}<textarea name="message" required maxlength="6000" rows="6"></textarea></label>
+<input type="hidden" name="site" value="b2b"><input type="hidden" name="lang" value="{{ page.lang | default: 'fr' }}">
 <div class="trap" aria-hidden="true" inert><input name="website" tabindex="-1" autocomplete="off"></div>
 <button>{{ t.common.send | escape }}</button></form>
 {% else %}<a href="mailto:{{ t.common.email | escape }}">{{ t.common.email | escape }}</a>{% endif %}
