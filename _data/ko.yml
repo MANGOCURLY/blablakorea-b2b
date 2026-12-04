@@ -1,323 +1,238 @@
 service:
-  title: ""
-  b00_1: ""
-  b01_1: ""
-  b02_photo: ""
-  b02_alt: ""
-  b03_photo: ""
-  b03_alt: ""
-  b04_photo: ""
-  b04_alt: ""
-  b05_1: ""
-  b06_1: ""
-  b06_2: ""
-  b06_3: ""
-  b06_4: ""
-  b07_1: ""
-  b07_2: ""
-  b07_3: ""
-  b07_4: ""
-  b08_1: ""
-  b08_2: ""
-  b08_3: ""
-  b09_1: ""
-  b09_2: ""
-  b09_3: ""
-  b10_1: ""
-  b10_2: ""
-  b10_3: ""
-  b11_1: ""
-  b12_1: ""
-  b13_1: ""
-  b14_photo: ""
-  b14_alt: ""
-  b15_photo: ""
-  b15_alt: ""
-  b16_1: ""
-  b16_2: ""
-  b17_photo: ""
-  b17_alt: ""
-  b18_1: ""
-  b18_2: ""
-  b19_photo: ""
-  b19_alt: ""
-  b20_photo: ""
-  b20_alt: ""
-  b21_photo: ""
-  b21_alt: ""
-  b22_1: ""
-  b22_2: ""
-  b23_1: ""
-  b24_1: ""
-  b25_1: ""
-  b25_2: ""
-  b25_3: ""
-  b25_4: ""
-  b25_5: ""
-  b25_6: ""
-  b26_1: ""
-  b26_2: ""
-  b26_3: ""
-  b26_4: ""
-  b28_1: ""
-  b29_1: ""
-  b29_2: ""
-  b30_1: ""
-  b30_2: ""
-  b30_3: ""
-  b30_4: ""
-  b30_5: ""
-  b31_photo: ""
-  b31_alt: ""
-  b32_photo: ""
-  b32_alt: ""
-  b33_photo: ""
-  b33_alt: ""
-  b34_photo: ""
-  b34_alt: ""
-  b35_photo: ""
-  b35_alt: ""
-  b36_1: ""
-  b36_2: ""
-  b36_3: ""
-  b36_4: ""
-  b36_5: ""
-  b36_6: ""
+  title: ''
+  b02_photo: ''
+  b02_alt: ''
+  b03_photo: ''
+  b03_alt: ''
+  b04_photo: ''
+  b04_alt: ''
+  b11_1: ''
+  b14_photo: ''
+  b14_alt: ''
+  b15_photo: ''
+  b15_alt: ''
+  b17_photo: ''
+  b17_alt: ''
+  b19_photo: ''
+  b19_alt: ''
+  b20_photo: ''
+  b20_alt: ''
+  b21_photo: ''
+  b21_alt: ''
+  b23_1: ''
+  b31_photo: ''
+  b31_alt: ''
+  b32_photo: ''
+  b32_alt: ''
+  b33_photo: ''
+  b33_alt: ''
+  b34_photo: ''
+  b34_alt: ''
+  b35_photo: ''
+  b35_alt: ''
+  item_0: <h1></h1>
+  item_1: <h4 class="ta-justify"><span></span></h4>
+  item_5: <h1 class="ta-center"><span></span></h1>
+  item_6: <h4 class="ta-center"></h4><h4 class="ta-center"><span class="accent"><strong></strong></span></h4>
+  item_7: <h4 class="ta-center"><br><strong></strong></h4><p class="ta-center"></p><p class="ta-center"></p>
+  item_8: <h4 class="ta-center"><br><strong></strong></h4><p class="ta-center"></p>
+  item_9: <h4 class="ta-center"><strong><br></strong></h4><p class="ta-center"></p>
+  item_10: <h4 class="ta-center"><br><strong></strong></h4><p class="ta-center"></p>
+  item_12: <h2></h2>
+  item_13: <p class="ta-justify"></p>
+  item_16: <p class="ta-justify"><strong></strong></p><p class="ta-justify"></p>
+  item_18: <p class="ta-justify"><strong></strong></p><p class="ta-justify"></p>
+  item_22: <p class="ta-justify"><strong></strong></p><p class="ta-justify"></p>
+  item_24: <h2 class="ta-center"><span></span></h2>
+  item_25: <p class="ta-justify"></p><ul><li><p class="ta-justify"></p></li><li><p class="ta-justify"></p></li><li><p class="ta-justify"></p></li><li><p class="ta-justify"></p></li></ul><p class="ta-justify"></p><p class="ta-justify"></p>
+  item_26: <p class="ta-left"><span class="accent"><strong></strong></span></p><p class="ta-left"><span class="accent"><strong></strong></span></p><p><span class="accent"><em></em></span></p>
+  item_28: <h2 class="ta-center"></h2>
+  item_29: <p class="ta-center"></p><p class="ta-center"><span class="accent"><strong></strong></span></p>
+  item_30: <p class="ta-center"></p><p class="ta-center"></p><p class="ta-center"><span class="accent"><strong></strong></span></p>
+  item_36: <h2></h2><p></p><p></p><p><strong></strong></p>
+  free_1: ''
+  free_2: ''
 contact:
-  title: ""
-  b00_1: ""
-  b00_2: ""
-  b00_3: ""
-  b00_4: ""
-  b00_5: ""
-  b00_6: ""
+  title: ''
+  item_0: <h3></h3><p><span><strong></strong></span><span><strong></strong></span></p>
+  free_1: ''
+  free_2: ''
 legal:
-  title: ""
-  b00_1: ""
-  b01_1: ""
-  b02_1: ""
-  b04_1: ""
-  b05_1: ""
-  b07_1: ""
-  b08_1: ""
-  b10_1: ""
-  b11_1: ""
-  b13_1: ""
-  b14_1: ""
-  b16_1: ""
-  b17_1: ""
-  b19_1: ""
-  b20_1: ""
-  b22_1: ""
-  b23_1: ""
-  b25_1: ""
-  b26_1: ""
-  b28_1: ""
-  b29_1: ""
-  b31_1: ""
-  b32_1: ""
-  b34_1: ""
-  b35_1: ""
-  b35_2: ""
+  title: ''
+  item_0: <h2></h2>
+  item_1: <p><strong></strong></p>
+  item_2: <p class="ta-right"></p>
+  item_4: <p><strong></strong></p>
+  item_5: <p class="ta-right"></p>
+  item_7: <p><strong></strong></p>
+  item_8: <p class="ta-right"></p>
+  item_10: <p><strong></strong></p>
+  item_11: <p class="ta-right"></p>
+  item_13: <p><strong></strong></p>
+  item_14: <p class="ta-right"></p>
+  item_16: <p><strong></strong></p>
+  item_17: <p class="ta-right"></p>
+  item_19: <p><strong></strong></p>
+  item_20: <p class="ta-right"></p>
+  item_22: <p><strong></strong></p>
+  item_23: <p class="ta-right"></p>
+  item_25: <p><strong></strong></p>
+  item_26: <p class="ta-right"><a href="https://docs.github.com/en/site-policy/other-site-policies/github-impressum"></a></p>
+  item_28: <p><strong></strong></p>
+  item_29: <p class="ta-right"></p>
+  item_31: <p><strong></strong></p>
+  item_32: <p class="ta-right"></p>
+  item_34: <p><strong></strong></p>
+  item_35: <p class="ta-right"><a href="/ko/politique-de-confidentialite/"></a></p>
+  free_1: ''
+  free_2: ''
 privacy:
-  title: ""
-  b00_1: ""
-  b00_2: ""
-  b00_3: ""
-  b00_4: ""
-  b00_5: ""
-  b00_6: ""
-  b00_7: ""
-  b00_8: ""
-  b00_9: ""
-  b00_10: ""
-  b00_11: ""
-  b00_12: ""
-  b00_13: ""
-  b00_14: ""
-  b00_15: ""
+  title: ''
+  item_0: <h4><strong></strong></h4><p><em></em></p><ol><li><p><strong></strong><br></p></li><li><p><strong></strong><br></p></li><li><p><strong></strong><br></p></li><li><p><strong></strong><br></p></li><li><p><strong></strong><br></p></li><li><p><strong></strong><br><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"></a></p></li></ol><p></p>
+  free_1: ''
+  free_2: ''
 about:
-  title: ""
-  b00_1: ""
-  b01_1: ""
-  b01_2: ""
-  b01_3: ""
-  b01_4: ""
-  b01_5: ""
-  b01_6: ""
-  b01_7: ""
-  b01_8: ""
-  b01_9: ""
-  b01_10: ""
-  b01_11: ""
-  b02_photo: ""
-  b02_alt: ""
-  b03_photo: ""
-  b03_alt: ""
-  b04_1: ""
-  b05_photo: ""
-  b05_alt: ""
-  b07_1: ""
-  b08_1: ""
-  b08_2: ""
-  b08_3: ""
-  b10_photo: ""
-  b10_alt: ""
-  b11_1: ""
-  b11_2: ""
-  b11_3: ""
-  b12_1: ""
-  b13_photo: ""
-  b13_alt: ""
-  b14_photo: ""
-  b14_alt: ""
-  b15_1: ""
-  b16_1: ""
-  b16_2: ""
-  b17_1: ""
-  b18_1: ""
-  b19_photo: ""
-  b19_alt: ""
-  b20_photo: ""
-  b20_alt: ""
-  b21_1: ""
-  b21_2: ""
-  b21_3: ""
-  b21_4: ""
-  b21_5: ""
-  b22_1: ""
-  b23_1: ""
-  b24_1: ""
-  b24_2: ""
-  b24_3: ""
-  b24_4: ""
-  b24_5: ""
-  b24_6: ""
-  b24_7: ""
-  b24_8: ""
-  b24_9: ""
-  b24_10: ""
-  b24_11: ""
-  b25_photo: ""
-  b25_alt: ""
-  b26_1: ""
-  b27_1: ""
-  b28_1: ""
-  b28_2: ""
-  b28_3: ""
-  b29_1: ""
-  b32_1: ""
-  b32_2: ""
-  b32_3: ""
-  b32_4: ""
-  b32_5: ""
-  b32_6: ""
+  title: ''
+  b02_photo: ''
+  b02_alt: ''
+  b03_photo: ''
+  b03_alt: ''
+  b05_photo: ''
+  b05_alt: ''
+  b10_photo: ''
+  b10_alt: ''
+  b13_photo: ''
+  b13_alt: ''
+  b14_photo: ''
+  b14_alt: ''
+  b18_1: ''
+  b19_photo: ''
+  b19_alt: ''
+  b20_photo: ''
+  b20_alt: ''
+  b25_photo: ''
+  b25_alt: ''
+  b29_1: ''
+  item_0: <h3 class="ta-left"></h3>
+  item_1: <p><strong></strong></p><p><span class="accent"><strong></strong></span></p><p><strong></strong></p><p><strong></strong></p><p><span class="accent"><strong></strong></span></p>
+  item_4: <h3></h3>
+  item_7: <h4></h4>
+  item_8: <p></p><p class="ta-justify"></p>
+  item_11: <p class="ta-justify"></p><p class="ta-justify"></p>
+  item_12: <h4></h4>
+  item_15: <p><span class="accent"><strong></strong></span></p>
+  item_16: <p><strong></strong></p><p></p>
+  item_17: <h4></h4>
+  item_21: <p><strong></strong></p><p><a href="https://www.instagram.com/theperfume.kr/?hl=fr"></a></p><p></p>
+  item_22: <h4></h4>
+  item_23: <h2><span></span></h2>
+  item_24: <p class="ta-justify"></p><p></p><p class="ta-justify"><span><strong></strong></span></p><p class="ta-justify"><span><strong></strong></span><span><strong></strong></span><span><strong></strong></span></p>
+  item_26: <h4 class="ta-center"><span></span></h4><h4 class="ta-center"><span><strong></strong></span></h4>
+  item_27: <h1 class="ta-center"><span></span></h1>
+  card_text: <h4 class="ta-center"><span class="accent"><strong></strong></span></h4><h4 class="ta-center"><strong></strong></h4><h4 class="ta-center"></h4><ul class="list-indent"><li></li><li></li><li></li><li></li></ul>
+  contact_text: <h3></h3><p><span><strong></strong></span><span><strong></strong></span></p>
+  free_1: ''
+  free_2: ''
 home:
-  title: ""
-  b00_1: ""
-  b01_1: ""
-  b01_2: ""
-  b02_1: ""
-  b03_photo: ""
-  b03_alt: ""
-  b04_1: ""
-  b05_1: ""
-  b06_1: ""
-  b06_2: ""
-  b06_3: ""
-  b06_4: ""
-  b06_5: ""
-  b06_6: ""
-  b06_7: ""
-  b07_1: ""
-  b08_photo: ""
-  b08_alt: ""
-  b09_photo: ""
-  b09_alt: ""
-  b12_photo: ""
-  b12_alt: ""
-  b15_1: ""
-  b16_photo: ""
-  b16_alt: ""
-  b17_photo: ""
-  b17_alt: ""
-  b18_photo: ""
-  b18_alt: ""
-  b19_photo: ""
-  b19_alt: ""
-  b20_1: ""
+  title: ''
+  b02_1: ''
+  b03_photo: ''
+  b03_alt: ''
+  b07_1: ''
+  b08_photo: ''
+  b08_alt: ''
+  b09_photo: ''
+  b09_alt: ''
+  b12_photo: ''
+  b12_alt: ''
+  b16_photo: ''
+  b16_alt: ''
+  b17_photo: ''
+  b17_alt: ''
+  b18_photo: ''
+  b18_alt: ''
+  b19_photo: ''
+  b19_alt: ''
+  b20_1: ''
+  item_0: <h2 class="ta-center"></h2>
+  item_1: <h4 class="ta-center"><span></span></h4><h4 class="ta-center"><span></span></h4>
+  item_4: <h1 class="ta-center"><span class="accent"></span></h1>
+  item_5: <p class="ta-center"></p><p class="ta-center"></p>
+  item_6: <h4 class="ta-left"><span class="accent"><strong></strong></span></h4><h4 class="ta-left"><strong></strong></h4><h4 class="ta-left"></h4><ul><li><p class="ta-left"></p></li><li><p class="ta-left"></p></li><li><p class="ta-left"></p></li><li><p class="ta-left"></p></li></ul>
+  item_15: <h2 class="ta-center"></h2>
+  free_1: ''
+  free_2: ''
 common:
-  brand: ""
-  about: ""
-  service: ""
-  blog: ""
-  contact: ""
-  fr: ""
-  en: ""
-  ko: ""
-  legal: ""
-  privacy: ""
-  email: ""
-  linkedin: ""
-  name: ""
-  company: ""
-  email_label: ""
-  message: ""
-  send: ""
+  brand: ''
+  about: ''
+  service: ''
+  blog: ''
+  contact: ''
+  fr: ''
+  en: ''
+  ko: ''
+  legal: ''
+  privacy: ''
+  email: ''
+  linkedin: ''
+  name: ''
+  company: ''
+  email_label: ''
+  message: ''
+  send: ''
 seo:
   home:
-    description: ""
-    image: ""
+    description: ''
+    image: ''
   service:
-    description: ""
-    image: ""
+    description: ''
+    image: ''
   about:
-    description: ""
-    image: ""
+    description: ''
+    image: ''
   contact:
-    description: ""
-    image: ""
+    description: ''
+    image: ''
   legal:
-    description: ""
-    image: ""
+    description: ''
+    image: ''
   privacy:
-    description: ""
-    image: ""
+    description: ''
+    image: ''
   blog:
-    title: ""
-    description: ""
-    image: ""
+    title: ''
+    description: ''
+    image: ''
   blabla_korea_k_founders_connect_paris:
-    title: ""
-    description: ""
-    image: ""
+    title: ''
+    description: ''
+    image: ''
   colloque_140_ans_relations_france_coree:
-    title: ""
-    description: ""
-    image: ""
+    title: ''
+    description: ''
+    image: ''
   prendre_contact_partenaire_commercial_coreen:
-    title: ""
-    description: ""
-    image: ""
+    title: ''
+    description: ''
+    image: ''
   jumelages_france_coree:
-    title: ""
-    description: ""
-    image: ""
+    title: ''
+    description: ''
+    image: ''
   naver_cafe_marketing_coree:
-    title: ""
-    description: ""
-    image: ""
+    title: ''
+    description: ''
+    image: ''
   naver_google_etude_marche_coree:
-    title: ""
-    description: ""
-    image: ""
+    title: ''
+    description: ''
+    image: ''
   exporter_vin_coree_du_sud:
-    title: ""
-    description: ""
-    image: ""
-
+    title: ''
+    description: ''
+    image: ''
 profile_maps:
-  jeanne: ""
-  jeanne_alt: ""
-  jonghyuk: ""
-  jonghyuk_alt: ""
+  jeanne: ''
+  jeanne_alt: ''
+  jonghyuk: ''
+  jonghyuk_alt: ''

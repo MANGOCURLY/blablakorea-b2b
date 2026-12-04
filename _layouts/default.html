@@ -9,4 +9,4 @@
 {% when "contact" %}{% if page.lang == "en" %}{% include en-contact.html %}{% else %}{% include fr-contact.html %}{% endif %}
 {% when "legal" %}{% if page.lang == "en" %}{% include en-legal.html %}{% else %}{% include fr-legal.html %}{% endif %}
 {% when "privacy" %}{% if page.lang == "en" %}{% include en-privacy.html %}{% else %}{% include fr-privacy.html %}{% endif %}
-{% when "blog" %}{% include journal-list.html %}{% endcase %}{% endif %}</main>{% include footer.html %}{% endif %}</body></html>
+{% when "blog" %}{% include journal-list.html %}{% endcase %}{% endif %}{% unless page.collection %}{% assign pd = t[page.key] %}{% if pd.free_1 and pd.free_1 != "" %}<section class="panel free-html">{{ pd.free_1 }}</section>{% endif %}{% if pd.free_2 and pd.free_2 != "" %}<section class="panel free-html">{{ pd.free_2 }}</section>{% endif %}{% endunless %}</main>{% include footer.html %}{% endif %}</body></html>

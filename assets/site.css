@@ -46,7 +46,7 @@ form{display:grid;gap:1em}label{display:grid;gap:.35em}input,textarea{font:inher
 .service-1:after{background-image:url("wave-to-mist.svg")}
 .service-2,.service-4{padding-bottom:calc(3.5vw + clamp(14px,4vw,58px))}
 .service-2:after,.service-4:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:clamp(14px,4vw,58px);background:url("wave-to-white.svg") center/100% 100% no-repeat;pointer-events:none}
-@media(max-width:1000px){[style*="text-align:justify"]{text-align:left!important}}
+@media(max-width:1000px){[style*="text-align:justify"],.ta-justify{text-align:left!important}}
 @media(max-width:767px){
 .photo{height:auto}
 .photo img{position:static;display:block;width:100%;height:auto;object-fit:contain}
@@ -143,3 +143,14 @@ header .brand{color:var(--wine)}
 .about-2 .grid{grid-auto-rows:auto}
 .service-3 .item-24{margin-bottom:clamp(.75rem,2vw,2rem)}
 .wide-nav .languages{padding-left:.4em}
+
+/* 2026-12-04 관리 화면 서식 편집기용: 정렬·상자·간격을 class로 (편집기가 style 속성을 지우기 때문) */
+.ta-center{text-align:center}.ta-left{text-align:left}.ta-right{text-align:right}.ta-justify{text-align:justify}
+.box-card{border:2px solid var(--pink);border-radius:30px;padding:clamp(18px,2.7vw,45px)}
+.mt-lg{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.list-indent{margin:1em 0;padding-inline-start:1.5em}
+.narrow{max-width:48rem;margin-inline:auto}
+/* 색 (Source에서 class="..."로 사용) */
+.pink,.accent{color:var(--pink)}.wine{color:var(--wine)}.white{color:#fff}.grey{color:var(--ink)}
+/* 자유 HTML 구역 */
+.free-html{max-width:1500px;margin:0 auto;padding:3vw 4vw}
