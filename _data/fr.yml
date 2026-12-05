@@ -143,7 +143,7 @@ home:
   b08_alt: ''
   b09_photo: /assets/images/bc257de7acab10.jpg
   b09_alt: ''
-  b12_photo: /assets/images/6a863e6810d34f.png
+  b12_photo: /assets/images/6a863e6810d34f.jpg
   b12_alt: ''
   b16_photo: /assets/images/b2efcd90676044.jpg
   b16_alt: Visite de l'entreprise coréenne à Paris - excursion à la ferme de Gally près de Paris
@@ -191,7 +191,7 @@ seo:
     description: Jonghyuk, natif de Daegu, et Jeanne, experte en gestion de projet avec 2 ans vécus en Corée. Découvrez notre histoire et notre vision de l'accompagnement franco-coréen.
     image: ''
   contact:
-    description: ''
+    description: 'Parlez-nous de votre projet avec la Corée du Sud. Premier échange offert et sans engagement : écrivez-nous via le formulaire ou à contact@blablakorea.com.'
     image: ''
   legal:
     description: Consultez les mentions légales de Blabla Korea pour connaître nos coordonnées, identité légale et politique de confidentialité, garantissant transparence et confiance.
@@ -229,7 +229,7 @@ seo:
     image: /assets/images/share-naver-google-etude-marche-coree.jpg
   exporter_vin_coree_du_sud:
     title: ''
-    description: ''
+    description: 'Marché, circuits de distribution, codes culturels et exigences réglementaires : les premières étapes pour exporter son vin vers la Corée du Sud.'
     image: /assets/images/share-exporter-vin-coree-du-sud.jpg
 profile_maps:
   jeanne: ''

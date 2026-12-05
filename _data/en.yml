@@ -136,7 +136,7 @@ home:
   b07_1: "\n    Discover our B2B offerings\n  "
   b08_photo: /assets/images/37220ca62dcb77.jpg
   b09_photo: /assets/images/bc257de7acab10.jpg
-  b12_photo: /assets/images/6a863e6810d34f.png
+  b12_photo: /assets/images/6a863e6810d34f.jpg
   b16_photo: /assets/images/b2efcd90676044.jpg
   b16_alt: Visit to the Korean company in Paris - excursion to Gally farm near Paris
   b17_photo: /assets/images/ebb33a2590f893.jpg
@@ -182,7 +182,7 @@ seo:
     description: Jonghyuk, a native of Daegu, and Jeanne, a project management expert with 2 years of experience living in Korea. Discover our story and our vision for French-Korean support.
     image: ''
   contact:
-    description: ''
+    description: 'Tell us about your project with South Korea. The first conversation is free and with no commitment: use the form or write to contact@blablakorea.com.'
     image: ''
   legal:
     description: View Blabla Korea's legal notice to find out our contact details, legal identity, and privacy policy, ensuring transparency and trust.
@@ -192,7 +192,7 @@ seo:
     image: ''
   blog:
     title: ''
-    description: ''
+    description: Practical advice, Korean business etiquette and keys to building a successful partnership between France and South Korea.
     image: ''
 profile_maps:
   jeanne: ''

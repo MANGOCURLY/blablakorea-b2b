@@ -3,7 +3,7 @@ title: "Naver ou Google ? Pourquoi le bon réflexe en Corée n'est pas de choisi
 date: 2026-06-30T15:25:18+00:00
 ---
 
-<em>Par Jonghyk</em>
+<em>Par Jonghyuk</em>
 
 Quand on prépare une étude de marché ou un projet d'implantation en Corée du Sud, une idée reçue revient presque systématiquement : "Naver est omniprésent, Google n’existe pas."
 

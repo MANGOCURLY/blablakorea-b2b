@@ -3,7 +3,7 @@ title: "Exporter son vin vers la Corée du Sud : par où commencer ?"
 date: 2026-06-29T15:28:58+00:00
 ---
 
-<em>Par Jonghyk</em>
+<em>Par Jonghyuk</em>
 
 La Corée du Sud est l'un des marchés les plus intéressants d'Asie pour les vins français. Mais entre les codes culturels, les circuits de distribution et les exigences réglementaires, beaucoup de producteurs bordelais ne savent pas par où commencer. On vous explique.
 
