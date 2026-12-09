@@ -1,170 +1,348 @@
-service:
-  title: 'Accompagnement B2B Corée du Sud : préparation et visites d''affaires | Blabla Korea'
-  b02_photo: /assets/images/9279ebc6242864.jpg
-  b02_alt: Un château historique avec un toit en ardoise et une tour centrale, entouré de verdure et de maisons anciennes, sous un ciel bleu avec quelques nuages.
-  b03_photo: /assets/images/a69c0e2fa05bd5.jpg
-  b03_alt: Vue d'une rivière avec des végétations en premier plan, un groupe d'immeubles en arrière-plan, et des montagnes au fond sous un ciel clair.
-  b04_photo: /assets/images/b514d03c583279.jpg
-  b04_alt: Une grande roue de fête foraine vue depuis en dessous, avec des personnes marchant ou se tenant sur une passerelle en haut. Le ciel est bleu clair et il y a des arbres en bas.
-  b11_1: "\n    Contactez nous\n  "
-  b14_photo: /assets/images/4bc548d214922c.jpg
-  b14_alt: Groupe de personnes tenant une banderole lors d'une sortie en plein air, avec des moutons en arrière-plan, en France ou en Angleterre, par une journée ensoleillée.
-  b15_photo: /assets/images/a3dbe1ca3a70ec.jpg
-  b15_alt: Groupe de personnes en train d'écouter une femme qui parle lors d'une visite guidée dans un espace intérieur avec des murs en bois et des étagères.
-  b17_photo: /assets/images/9164a37452e189.jpg
-  b17_alt: ''
-  b19_photo: /assets/images/5488aa37124393.jpg
-  b19_alt: Une salle d'exposition avec des lunettes de soleil sur un comptoir en premier plan, deux hommes discutant en arrière-plan, un environnement moderne avec d'autres personnes et des stands d'exposition.
-  b20_photo: /assets/images/f2d431a023cd00.jpg
-  b20_alt: ''
-  b21_photo: /assets/images/2bfda47d25cec2.jpg
-  b21_alt: Groupe de personnes discutant autour d'un stand de vente de lunettes dans un centre d'exposition ou un salon. Plusieurs lunettes sont exposées sur le comptoir et deux hommes, dont l'un porte des lunettes, sont engagés dans une conversation.
-  b23_1: "\n    Suivre nos actualités sur LinkedIn\n  "
-  b31_photo: /assets/images/7ff5d0b751c675.jpg
-  b31_alt: Groupe de personnes posant pour une photo lors d'une conférence, avec un panneau en arrière-plan indiquant '2026 K-Founders Connect in Paris'.
-  b32_photo: /assets/images/2b3285a414b0a0.jpg
-  b32_alt: Deux hommes en costume posent ensemble lors d'un événement. Ils sont au centre de la photo, dans une salle ornée de bois, avec d'autres personnes en arrière-plan travaillant ou parlant.
-  b33_photo: /assets/images/f8fc4da482939d.jpg
-  b33_alt: ''
-  b34_photo: /assets/images/f959cd29212fcb.webp
-  b34_alt: Jonghyuk et la présidente de Kimchi Château posent pour une photo lors d'une conférence à Paris. Elles font un geste de cœur avec leur main, et la femme porte un manteau à carreaux. Le jeune homme porte une chemise blanche et un badge autour du cou.
-  b35_photo: /assets/images/1bca314fdf0fe1.jpg
-  b35_alt: ''
-  item_0: <h1>Quand deux mondes professionnels ne se parlent pas naturellement</h1>
-  item_1: <h4 class="ta-justify"><span>La France et la Corée du Sud entretiennent des relations économiques et culturelles anciennes, mais ce sont deux mondes professionnels qui fonctionnent selon des logiques profondément différentes.</span></h4>
-  item_5: <h1 class="ta-center"><span>Comment ça se passe ?</span></h1>
-  item_6: <h4 class="ta-center">Un pont tient parce qu&#x27;il a deux rives. </h4><h4 class="ta-center">C&#x27;est la combinaison de <span class="accent"><strong>nos deux regards</strong></span> qui nous permet de vous faire traverser ce pont dans les deux sens</h4>
-  item_7: <h4 class="ta-center">01<br><strong>Échanger</strong></h4><p class="ta-center">Un appel de 30 minutes, offert. </p><p class="ta-center">Vous nous racontez votre projet, nous vous disons honnêtement si nous pouvons vous aider</p>
-  item_8: '<h4 class="ta-center">02<br><strong>Une proposition sur mesure</strong></h4><p class="ta-center">Vous recevez une proposition écrite et chiffrée : objectifs, étapes, calendrier et budget, construits pour votre projet, sans formule toute faite.</p>'
-  item_9: <h4 class="ta-center">03<strong><br>Préparer et accompagner</strong></h4><p class="ta-center">Nous formons vos équipes aux codes des affaires, prise de rendez-vous. Nous sommes également présents à vos côtés pour vos éventuels déplacements ou évènements.</p>
-  item_10: '<h4 class="ta-center">04<br><strong>Un suivi après la rencontre</strong></h4><p class="ta-center">Relances, comptes rendus, prochains rendez-vous : en Corée, la relation se construit surtout après la première rencontre.</p>'
-  item_12: <h2>Ils nous ont fait confiance </h2>
-  item_13: '<p class="ta-justify">Depuis deux ans, nous accompagnons des institutions et entrepreneurs coréens dans leurs projets en France. Ces premières missions réussies nous ont convaincus de proposer ce service dans l&#x27;autre sens : accompagner les entreprises françaises vers la Corée du Sud.</p>'
-  item_16: '<p class="ta-justify"><strong>Marque coréenne de lunetterie - Salon SILMO Paris, septembre 2026</strong></p><p class="ta-justify">Présence aux côtés d&#x27;une marque coréenne de lunetterie pendant les trois jours du salon : présentation de la gamme aux visiteurs, identification des prospects sérieux et préparation des rencontres avec la dirigeante, pour qu&#x27;elle consacre son temps aux échanges qui comptent.</p>'
-  item_18: '<p class="ta-justify"><strong>Délégation institutionnelle - Région d&#x27;Andong (Corée du Sud), avril 2025</strong></p><p class="ta-justify">Organisation complète d&#x27;une visite d&#x27;étude thématique en France pour une délégation : conception du programme, réservation et coordination des prestataires français, interprétariat français-coréen pendant toute la durée du séjour.</p>'
-  item_22: '<p class="ta-justify"><strong>Entreprises agroalimentaires coréennes - Salon SIAL Paris, octobre 2026</strong></p><p class="ta-justify">Interprétariat pendant les cinq jours du salon pour une coopérative agroalimentaire coréenne : accompagnement de ses échanges avec les visiteurs et les acheteurs européens, en coréen, en français et en anglais.</p>'
-  item_24: <h2 class="ta-center"><span>La préparation de votre projet</span></h2>
-  item_25: '<p class="ta-justify">Tout projet commence par un premier échange, offert et sans engagement. Ensemble, nous répondons aux questions qui le structurent :</p><ul><li><p class="ta-justify">Quel est mon projet, et qu&#x27;est-ce qu&#x27;une réussite concrète pour moi ?</p></li><li><p class="ta-justify">Quels sont mes délais et sont-ils réalistes côté coréen ?</p></li><li><p class="ta-justify">Qui sont les bons interlocuteurs à contacter, et dans quel ordre ?</p></li><li><p class="ta-justify">Mon équipe est-elle prête culturellement pour un premier échange?</p></li></ul><p class="ta-justify">C&#x27;est l&#x27;étape la plus importante : elle nous permet de comprendre réellement vos ambitions et de vous proposer l&#x27;accompagnement le plus adapté.</p><p class="ta-justify"></p>'
-  item_26: <p class="ta-left"><span class="accent"><strong>Contactez-nous pour discuter de votre projet </strong></span></p><p class="ta-left"><span class="accent">Vous pouvez remplir le formulaire ci-dessous ou nous envoyer un mail à <strong>contact@blablakorea.com</strong></span></p><p><span class="accent"><em>(1er échange offert) </em></span></p>
-  item_28: <h2 class="ta-center">Pourquoi notre duo fait la différence? </h2>
-  item_29: <p class="ta-center">Un consultant interculturel vous parlera de codes. Une agence de traduction vous parlera de mots. </p><p class="ta-center"><span class="accent"><strong>Nous, on vous parle des deux en même temps, parce que nous sommes deux à porter cette expertise.</strong></span></p>
-  item_30: '<p class="ta-center">Jonghyuk identifie les interlocuteurs coréens, sait quels outils sont réellement utilisés là-bas (souvent très différents des standards occidentaux) et repère immédiatement ce qui, dans une approche, risque de mal passer culturellement. </p><p class="ta-center">Jeanne structure le projet, traduit les enjeux business dans les deux sens, et s&#x27;assure que chaque étape reste claire, cadrée et réalisable.</p><p class="ta-center">Mais avant tout, nous <span class="accent"><strong>continuons d’apprendre</strong></span>. Nous allons régulièrement à la rencontre de celles et ceux qui font vivre les liens entre la France et la Corée depuis des années : entrepreneurs, institutions, acteurs de terrain. En 2026, nous avons ainsi participé au K-Founders Connect in Paris et au colloque des 140 ans des relations franco-coréennes, à l’Assemblée nationale. Chaque échange avec des personnes plus expérimentées enrichit l’accompagnement que nous vous proposons.</p>'
-  item_36: '<h2>Le constat qui a tout déclenché</h2><p>Jonghyuk le voit depuis toujours, sans même y penser au départ : en Corée, on ne cherche pas une information de la même façon, on ne contacte pas un partenaire de la même façon, on n’utilise pas les mêmes outils. Naver plutôt que Google, KakaoTalk plutôt qu’un email, une hiérarchie de contact qui n’a rien à voir avec les usages français. Ce qui semble évident pour lui ne l’est pour personne ici.</p><p>Jeanne, elle, l’a appris à ses dépens. Quatre ans à l’étranger, dont deux ans en Corée du Sud, et la certitude qu’on peut être rigoureux, bien préparé, parfaitement intentionné et tout de même se heurter à un mur.</p><p>C’est ce double constat qui nous a poussés à construire ce <strong>pont</strong> nous-mêmes : pas pour vendre une méthode toute faite, mais pour éviter à d’autres les détours et les malentendus auxquels nous avons nous-mêmes dû faire face.</p>'
-  free_1: ''
-  free_2: ''
-contact:
-  title: Contact | Blabla Korea, parlons de votre projet
-  item_0: <h3>Échangeons ensemble sur votre projet</h3><p>Un premier échange, <span><strong>offert </strong></span>et <span><strong>sans engagement</strong></span>, pour comprendre votre projet et voir ensemble comment nous pouvons vous aider. </p>
-  free_1: ''
-  free_2: ''
-legal:
-  title: Mentions légales | Découvrez nos mentions légales - Informez-vous facilement | Blabla Korea
-  item_0: <h2>Mentions légales</h2>
-  item_1: <p><strong>Identité de l’entreprise</strong></p>
-  item_2: <p class="ta-right">Jonghyuk Lee -  entrepreneur individuel (EI), nom commercial Blabla Korea</p>
-  item_4: <p><strong>Adresse de l’entreprise</strong></p>
-  item_5: <p class="ta-right">182 rue Malbec, 33800 Bordeaux, France</p>
-  item_7: <p><strong>Numéro de téléphone</strong></p>
-  item_8: <p class="ta-right">+33 7 66 06 88 65</p>
-  item_10: <p><strong>Adresse e-mail</strong></p>
-  item_11: <p class="ta-right">contact@blablakorea.com</p>
-  item_13: <p><strong>Nom du propriétaire</strong></p>
-  item_14: <p class="ta-right">Jonghyuk LEE</p>
-  item_16: <p><strong>Numéro d’identification TVA</strong></p>
-  item_17: <p class="ta-right">TVA non applicable, art. 293 B du CGI</p>
-  item_19: <p><strong>Numéro SIREN (RNE)</strong></p>
-  item_20: <p class="ta-right">107 286 312</p>
-  item_22: <p><strong>Identité de l’hébergeur du site</strong></p>
-  item_23: <p class="ta-right">GitHub Pages (GitHub, Inc.)</p>
-  item_25: <p><strong>Adresse de l’hébergeur du site</strong></p>
-  item_26: <p class="ta-right"><a href="https://docs.github.com/en/site-policy/other-site-policies/github-impressum">Coordonnées officielles de GitHub, Inc.</a></p>
-  item_28: <p><strong>Mention relative à la propriété intellectuelle </strong></p>
-  item_29: <p class="ta-right">L&#x27;ensemble des contenus de ce site (textes, images, vidéos, logo) est la propriété de Blabla Korea, sauf mention contraire. Toute reproduction ou utilisation sans autorisation préalable est interdite.</p>
-  item_31: <p><strong>Clause de non-responsabilité </strong></p>
-  item_32: <p class="ta-right">Blabla Korea s&#x27;efforce d&#x27;assurer l&#x27;exactitude des informations publiées sur ce site, mais ne saurait être tenu responsable des erreurs, omissions ou de l&#x27;indisponibilité temporaire du site. Les liens externes proposés n&#x27;engagent pas la responsabilité de l&#x27;éditeur.</p>
-  item_34: <p><strong>Traitement des données personnelles (Règlement général sur la protection des données) et politique relative aux cookies </strong></p>
-  item_35: <p class="ta-right">Les données personnelles collectées via ce site sont traitées conformément au RGPD. Pour plus d&#x27;informations, consultez notre politique de <a href="/politique-de-confidentialite/">confidentialité</a></p>
-  free_1: ''
-  free_2: ''
-privacy:
-  title: Politique de confidentialité | Informez-vous et protégez vos données | Blabla Korea
-  item_0: '<h4><strong>Politique de confidentialité</strong></h4><p><em>Dernière mise à jour : juillet 2026</em></p><ol><li><p><strong>Qui sommes-nous ?</strong><br> Blabla Korea est un service de facilitation France-Corée proposé par Jeanne Lethielleux et Jonghyuk Lee. Pour toute question relative à vos données personnelles, vous pouvez nous contacter à : contact@blablakorea.com</p></li><li><p><strong>Quelles données collectons-nous ?</strong><br> Nous collectons uniquement les données que vous nous transmettez volontairement via notre formulaire de contact : prénom, nom, adresse email et le contenu de votre message. Nous ne collectons aucune donnée de navigation, n&#x27;utilisons pas de cookies analytiques et ne recourons à aucun outil de tracking.</p></li><li><p><strong>Pourquoi utilisons-nous ces données ?</strong><br> Vos données sont utilisées exclusivement pour répondre à votre demande et échanger avec vous sur votre projet. Elles ne sont jamais transmises à des tiers, revendues ou utilisées à des fins commerciales.</p></li><li><p><strong>Combien de temps conservons-nous vos données ?</strong><br> Vos données sont conservées le temps nécessaire au traitement de votre demande, et au maximum 3 ans à compter de notre dernier échange.</p></li><li><p><strong>Vos droits</strong><br> Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants sur vos données : accès, rectification, suppression, opposition et portabilité. Pour exercer ces droits, contactez-nous à : contact@blablakorea.com</p></li><li><p><strong>Hébergement du site</strong><br> Ce site est hébergé par GitHub Pages (GitHub, Inc.). Pour en savoir plus : <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Déclaration de confidentialité de GitHub</a></p></li></ol><p></p>'
-  free_1: ''
-  free_2: ''
-about:
-  title: Qui sommes-nous ? | Blabla Korea, le duo franco-coréen
-  b02_photo: /assets/images/52a6b6a56b7037.jpg
-  b02_alt: Un jeune homme souriant regarde vers la droite, debout sur un toit avec une vue urbaine en arrière-plan au coucher du soleil.
-  b03_photo: /assets/images/d4c48df47a490a.jpg
-  b03_alt: Femme avec des cheveux bruns et une veste noire, souriant, au coucher du soleil en ville.
-  b05_photo: /assets/images/52ecb0d3a5f2df.jpg
-  b05_alt: Une femme posant avec un mascotte de baseball dans un stade. La mascotte porte une casquette bleue et un uniforme blanc avec le mot 'Giants'.
-  b10_photo: /assets/images/8d08d914be6275.jpg
-  b10_alt: Une personne souriante assise sur un banc le long de la Seine à Paris, avec un drapeau français en arrière-plan, et des ponts, des bateaux et des bâtiments historiques visibles dans la scène.
-  b13_photo: /assets/images/d7690b7f64b3f7.jpg
-  b13_alt: Espace intérieur moderne avec sculpture de bust à côté d'un fauteuil en cuir marron, une plante avec des fleurs jaunes, sacs de shopping blancs, un purificateur d'air et des rideaux beige devant une arche.
-  b14_photo: /assets/images/b7496a79531af8.jpg
-  b14_alt: Une femme avec des cheveux courts, portant un manteau noir, debout près d'une rivière ou d'un port, avec un bâtiment et des statues en arrière-plan.
-  b18_1: "\n    Voir son portfolio\n  "
-  b19_photo: /assets/images/df6b29e8ccaba1.jpg
-  b19_alt: Une jeune femme avec de longs cheveux bruns, portant un haut noir avec des détails roses, regarde par-dessus son épaule avec un léger sourire.
-  b20_photo: /assets/images/1b6f6d02524265.jpg
-  b20_alt: Salon de coiffure moderne avec chaises de maquillage marron et miroirs ronds avec éclairage LED dans un intérieur blanc et gris.
-  b25_photo: /assets/images/b514d03c583279.jpg
-  b25_alt: Pont suspendu de Pohang sur lequel des gens sont en train de marcher.
-  b29_1: "\n    Découvrez l'offre B2B\n  "
-  item_0: <h3 class="ta-left">Votre porte d&#x27;entrée vers la Corée</h3>
-  item_1: '<p><strong>Un duo franco-coréen</strong></p><p>Blabla Korea, c’est <span class="accent"><strong>l’association de deux regards</strong></span> sur les relations professionnelles entre la France et la Corée du Sud.</p><p><strong>Jonghyuk</strong>, originaire de Daegu, connaît de l’intérieur les usages professionnels coréens : qui contacter, avec quels outils, et ce qui risque de mal passer dans une approche.</p><p><strong>Jeanne</strong> a cinq ans d’expérience en communication et promotion internationale, dont l’organisation de salons et d’événements. Elle structure chaque projet et veille à ce que chaque étape reste claire et réalisable.</p><p>Ensemble, nous agissons comme votre <span class="accent"><strong>pont entre la France et la Corée</strong></span> : que vous soyez une entreprise française à la recherche d’interlocuteurs coréens, ou une entreprise coréenne qui souhaite se lancer en France.</p>'
-  item_4: <h3>Qui sommes-nous ?</h3>
-  item_7: <h4>Jeanne Lethielleux</h4>
-  item_8: 'Fondatrice - Experte en gestion de projet et communication<p>Je suis celle qui garde le cap. Organiser, prioriser, anticiper : c&#x27;est ce que je fais depuis plusieurs années sur des projets internationaux en France et à l&#x27;étranger. </p><p class="ta-justify">Chez Blabla Korea, je suis celle qui structure : de la première prise de contact jusqu&#x27;à la concrétisation de votre projet, je m&#x27;assure que chaque étape avance. Curieuse et attentive, je suis persuadée que les meilleures opportunités se trouvent quand on accepte de sortir des sentiers battus.</p>'
-  item_11: 'Fondateur - Expert Corée et business<p class="ta-justify">Je suis celui qui va vers l&#x27;autre.  </p><p class="ta-justify">Chez Blabla Korea, je suis celui qui connecte : je sais où chercher, qui contacter, comment formuler les choses pour que les deux côtés se comprennent vraiment. Curieux et déterminé, je crois que c&#x27;est dans l&#x27;authenticité de chaque échange, sans filtre ni détour, que naissent les meilleures relations.</p>'
-  item_12: <h4>Jonghyuk Lee</h4>
-  item_15: <p><span class="accent"><strong>Les personnes sans qui ce projet ne serait pas possible…</strong></span></p>
-  item_16: <p><strong>Photographe </strong></p><p>Parce que ce projet se voulait à notre image, il n&#x27;y avait personne de mieux pour l’illustrer que Léo qui nous a accompagnés sur ce beau projet.</p>
-  item_17: <h4>Léo Lethielleux</h4>
-  item_21: <p><strong>Ambassadrice K-beauty et mode</strong></p><p>Parce que ce projet gagne à être vécu depuis la Corée, il nous fallait quelqu&#x27;un sur place. Depuis Daegu, où elle dirige son salon <a href="https://www.instagram.com/theperfume.kr/?hl=fr">The Perfume Avenue</a>, Hyanggi est notre reporter sur le terrain. Elle nous accompagne sur les réseaux sociaux et partage ses conseils beauté et mode, ses coups de coeur et les tendances du moment, pour vous faire vivre la Corée en direct.</p><p>Multiple médaillée d&#x27;or en concours internationaux de beauté et lauréate du Prix artistique de la Ville de Daegu, elle apporte à Blabla Korea un oeil d&#x27;experte et un véritable ancrage local.</p>
-  item_22: <h4>Hyanggi Lee</h4>
-  item_23: <h2><span>À propos de notre projet</span></h2>
-  item_24: '<p class="ta-justify">Nous avons chacun vécu dans le pays de l&#x27;autre. Jonghyuk en France, Jeanne en Corée. Au fil de ces années, nous avons tous les deux touché du doigt la même réalité : la langue bloque, mais la culture isole encore plus. Ne pas savoir à qui s&#x27;adresser, comment formuler une demande, quels outils utiliser, quels codes respecter : ce sont notamment ces difficultés là qui poussent certains à abandonner leurs projets.</p><p>C&#x27;est de cette expérience commune qu&#x27;est né Blabla Korea. Nous nous positionnons comme : une personne ressource à vos côtés, quelle que soit la nature de votre projet avec la Corée. Nous intervenons là où la barrière se dresse.</p><p class="ta-justify">Notre force ? Une connaissance intime des deux cultures et une <span><strong>complémentarité </strong></span>qui nous permet de couvrir ensemble ce qu&#x27;aucun de nous deux ne pourrait faire seul.</p><p class="ta-justify">Notre mot d&#x27;ordre, c&#x27;est l&#x27;<span><strong>échange</strong></span>. Avant toute chose, nous prenons le temps de comprendre votre projet et de vous écouter vraiment. Parce qu&#x27;un bon accompagnement commence par une <span><strong>conversation </strong></span>et que chaque projet mérite une <span><strong>réponse sur mesure.</strong></span></p>'
-  item_26: <h4 class="ta-center"><span></span></h4><h4 class="ta-center"><span><strong>Nous vous accompagnons pour réaliser votre projet avec la Corée</strong></span></h4>
-  item_27: <h1 class="ta-center"><span>Notre expertise</span></h1>
-  card_text: '<h4 class="ta-center"><span class="accent"><strong>Expertise B2B</strong></span></h4><h4 class="ta-center"><strong>Facilitation France-Corée</strong></h4><h4 class="ta-center">Un projet avec la Corée ? Parlons-en. </h4><ul class="list-indent"><li>Organisation de rendez-vous acheteurs</li><li>Accompagnement de missions exploratoires en Corée</li><li>Ateliers en entreprise : marché coréen et culture d’affaires</li><li>Présence à vos côtés sur salons et événements</li></ul>'
-  contact_text: <h3>Échangeons ensemble sur votre projet</h3><p>Un premier échange, <span><strong>offert </strong></span>et <span><strong>sans engagement</strong></span>, pour comprendre votre projet et voir ensemble comment nous pouvons vous aider. </p>
-  free_1: ''
-  free_2: ''
 home:
   title: Votre duo franco-coréen pour réussir en Corée
-  b02_1: "\n    Découvrez notre accompagnement\n  "
+  item_0: >-
+    <p style="text-align:center; font-size:0.8rem; letter-spacing:0.18em;
+    text-transform:uppercase; color:#A25379; margin:0 0 12px;">France · Corée du
+    Sud</p>
+
+    <h2 class="ta-center" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
+    line-height:1.15; margin:0;">Vos projets entre la France et la Corée du
+    Sud</h2>
+  item_1: >-
+    <h4 class="ta-center" style="font-size:1.35rem; line-height:1.4;
+    font-weight:400; margin:22px 0 12px;">Un expert commercial natif de Daegu et
+    une experte en gestion de projet.</h4>
+
+    <p class="ta-center" style="font-size:1.05rem; line-height:1.6;
+    color:#39343D; max-width:34em; margin:0 auto 22px;">Nous accompagnons
+    entreprises et institutions françaises et coréennes, de l'analyse du marché
+    jusqu'au suivi des contacts.</p>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:8px;">
+      <span style="padding:6px 14px; border:1px solid #A25379; border-radius:999px; font-size:0.85rem; color:#3D0022;">Analyse de marché</span>
+      <span style="padding:6px 14px; border:1px solid #A25379; border-radius:999px; font-size:0.85rem; color:#3D0022;">Rendez-vous acheteurs</span>
+      <span style="padding:6px 14px; border:1px solid #A25379; border-radius:999px; font-size:0.85rem; color:#3D0022;">Suivi commercial</span>
+    </div>
+  b02_1: |2-
+
+        Découvrez notre accompagnement
+      
   b03_photo: /assets/images/903a14d3fa7edd.jpg
-  b03_alt: ''
-  b07_1: "\n    Découvrez l'offre B2B\n  "
+  item_4: <h1 class="ta-center"><span class="accent">Notre expertise</span></h1>
+  item_5: >-
+    <p class="ta-center">Nous accompagnons les entreprises et les institutions
+    dans leurs projets entre la France et la Corée du Sud. </p><p
+    class="ta-center"></p>
+  item_6: "<h4 class=\"ta-left\"><span class=\"accent\"><strong>Expertise B2B</strong></span></h4><h4 class=\"ta-left\"><strong>Facilitation France-Corée</strong></h4><h4 class=\"ta-left\">Un projet avec la Corée\_? Parlons-en. </h4><ul><li><p class=\"ta-left\">Organisation de rendez-vous acheteurs</p></li><li><p class=\"ta-left\">Accompagnement de missions exploratoires en Corée</p></li><li><p class=\"ta-left\">Ateliers en entreprise : marché coréen et culture d’affaires</p></li><li><p class=\"ta-left\">Présence à vos côtés sur salons et événements</p></li></ul>"
+  b07_1: |2-
+
+        Découvrez l'offre B2B
+      
   b08_photo: /assets/images/37220ca62dcb77.jpg
-  b08_alt: ''
   b09_photo: /assets/images/bc257de7acab10.jpg
-  b09_alt: ''
   b12_photo: /assets/images/6a863e6810d34f.jpg
-  b12_alt: ''
+  item_15: <h2 class="ta-center">Suivez nos aventures</h2>
   b16_photo: /assets/images/b2efcd90676044.jpg
-  b16_alt: Visite de l'entreprise coréenne à Paris - excursion à la ferme de Gally près de Paris
+  b16_alt: >-
+    Visite de l'entreprise coréenne à Paris - excursion à la ferme de Gally près
+    de Paris
   b17_photo: /assets/images/ebb33a2590f893.jpg
   b17_alt: Repas d'entreprise - collaboration université de Kyungpook
   b18_photo: /assets/images/eee7af0e11e743.jpg
   b18_alt: Inauguration du centre culturelle - Daegu
   b19_photo: /assets/images/13771d18d66924.jpg
-  b19_alt: ''
-  b20_1: "\n    Découvrez notre projet \n  "
-  item_0: <h2 class="ta-center">Votre pont entre la France et la Corée</h2>
-  item_1: <h4 class="ta-center"><span>Un expert commercial natif de Daegu et une experte en organisation.</span></h4><h4 class="ta-center"><span>Ensemble, nous vous ouvrons les portes de la Corée en vous accompagnant dans votre projet. </span></h4>
-  item_4: <h1 class="ta-center"><span class="accent">Notre expertise</span></h1>
-  item_5: <p class="ta-center">Nous accompagnons les entreprises et les institutions dans leurs projets entre la France et la Corée du Sud. </p><p class="ta-center"></p>
-  item_6: '<h4 class="ta-left"><span class="accent"><strong>Expertise B2B</strong></span></h4><h4 class="ta-left"><strong>Facilitation France-Corée</strong></h4><h4 class="ta-left">Un projet avec la Corée ? Parlons-en. </h4><ul><li><p class="ta-left">Organisation de rendez-vous acheteurs</p></li><li><p class="ta-left">Accompagnement de missions exploratoires en Corée</p></li><li><p class="ta-left">Ateliers en entreprise : marché coréen et culture d’affaires</p></li><li><p class="ta-left">Présence à vos côtés sur salons et événements</p></li></ul>'
-  item_15: <h2 class="ta-center">Suivez nos aventures</h2>
-  free_1: ''
-  free_2: ''
+  b20_1: |2-
+
+        Découvrez notre projet 
+      
+about:
+  title: "Qui sommes-nous\_? | Blabla Korea, le duo franco-coréen"
+  item_0: <h3 class="ta-left">Votre porte d&#x27;entrée vers la Corée</h3>
+  item_1: >-
+    <p><strong>Un duo franco-coréen</strong></p><p>Blabla Korea, c’est <span
+    class="accent"><strong>l’association de deux regards</strong></span> sur les
+    relations professionnelles entre la France et la Corée du
+    Sud.</p><p><strong>Jonghyuk</strong>, originaire de Daegu, connaît de
+    l’intérieur les usages professionnels coréens : qui contacter, avec quels
+    outils, et ce qui risque de mal passer dans une
+    approche.</p><p><strong>Jeanne</strong> a cinq ans d’expérience en
+    communication et promotion internationale, dont l’organisation de salons et
+    d’événements. Elle structure chaque projet et veille à ce que chaque étape
+    reste claire et réalisable.</p><p>Ensemble, nous agissons comme votre <span
+    class="accent"><strong>pont entre la France et la Corée</strong></span> :
+    que vous soyez une entreprise française à la recherche d’interlocuteurs
+    coréens, ou une entreprise coréenne qui souhaite se lancer en France.</p>
+  b02_photo: /assets/images/52a6b6a56b7037.jpg
+  b02_alt: >-
+    Un jeune homme souriant regarde vers la droite, debout sur un toit avec une
+    vue urbaine en arrière-plan au coucher du soleil.
+  b03_photo: /assets/images/d4c48df47a490a.jpg
+  b03_alt: >-
+    Femme avec des cheveux bruns et une veste noire, souriant, au coucher du
+    soleil en ville.
+  item_4: "<h3>Qui sommes-nous\_?</h3>"
+  b05_photo: /assets/images/52ecb0d3a5f2df.jpg
+  b05_alt: >-
+    Une femme posant avec un mascotte de baseball dans un stade. La mascotte
+    porte une casquette bleue et un uniforme blanc avec le mot 'Giants'.
+  item_7: <h4>Jeanne Lethielleux</h4>
+  item_8: >-
+    Fondatrice - Experte en gestion de projet et communication<p>Je suis celle
+    qui garde le cap. Organiser, prioriser, anticiper : c&#x27;est ce que je
+    fais depuis plusieurs années sur des projets internationaux en France et à
+    l&#x27;étranger. </p><p class="ta-justify">Chez Blabla Korea, je suis celle
+    qui structure : de la première prise de contact jusqu&#x27;à la
+    concrétisation de votre projet, je m&#x27;assure que chaque étape avance.
+    Curieuse et attentive, je suis persuadée que les meilleures opportunités se
+    trouvent quand on accepte de sortir des sentiers battus.</p>
+  b10_photo: /assets/images/8d08d914be6275.jpg
+  b10_alt: >-
+    Une personne souriante assise sur un banc le long de la Seine à Paris, avec
+    un drapeau français en arrière-plan, et des ponts, des bateaux et des
+    bâtiments historiques visibles dans la scène.
+  item_11: >-
+    Fondateur - Expert Corée et business<p class="ta-justify">Je suis celui qui
+    va vers l&#x27;autre.  </p><p class="ta-justify">Chez Blabla Korea, je suis
+    celui qui connecte : je sais où chercher, qui contacter, comment formuler
+    les choses pour que les deux côtés se comprennent vraiment. Curieux et
+    déterminé, je crois que c&#x27;est dans l&#x27;authenticité de chaque
+    échange, sans filtre ni détour, que naissent les meilleures relations.</p>
+  item_12: <h4>Jonghyuk Lee</h4>
+  b13_photo: /assets/images/d7690b7f64b3f7.jpg
+  b13_alt: >-
+    Espace intérieur moderne avec sculpture de bust à côté d'un fauteuil en cuir
+    marron, une plante avec des fleurs jaunes, sacs de shopping blancs, un
+    purificateur d'air et des rideaux beige devant une arche.
+  b14_photo: /assets/images/b7496a79531af8.jpg
+  b14_alt: >-
+    Une femme avec des cheveux courts, portant un manteau noir, debout près
+    d'une rivière ou d'un port, avec un bâtiment et des statues en arrière-plan.
+  item_15: >-
+    <p><span class="accent"><strong>Les personnes sans qui ce projet ne serait
+    pas possible…</strong></span></p>
+  item_16: >-
+    <p><strong>Photographe </strong></p><p>Parce que ce projet se voulait à
+    notre image, il n&#x27;y avait personne de mieux pour l’illustrer que Léo
+    qui nous a accompagnés sur ce beau projet.</p>
+  item_17: <h4>Léo Lethielleux</h4>
+  b18_1: |2-
+
+        Voir son portfolio
+      
+  b19_photo: /assets/images/df6b29e8ccaba1.jpg
+  b19_alt: >-
+    Une jeune femme avec de longs cheveux bruns, portant un haut noir avec des
+    détails roses, regarde par-dessus son épaule avec un léger sourire.
+  b20_photo: /assets/images/1b6f6d02524265.jpg
+  b20_alt: >-
+    Salon de coiffure moderne avec chaises de maquillage marron et miroirs ronds
+    avec éclairage LED dans un intérieur blanc et gris.
+  item_21: >-
+    <p><strong>Ambassadrice K-beauty et mode</strong></p><p>Parce que ce projet
+    gagne à être vécu depuis la Corée, il nous fallait quelqu&#x27;un sur place.
+    Depuis Daegu, où elle dirige son salon <a
+    href="https://www.instagram.com/theperfume.kr/?hl=fr">The Perfume
+    Avenue</a>, Hyanggi est notre reporter sur le terrain. Elle nous accompagne
+    sur les réseaux sociaux et partage ses conseils beauté et mode, ses coups de
+    coeur et les tendances du moment, pour vous faire vivre la Corée en
+    direct.</p><p>Multiple médaillée d&#x27;or en concours internationaux de
+    beauté et lauréate du Prix artistique de la Ville de Daegu, elle apporte à
+    Blabla Korea un oeil d&#x27;experte et un véritable ancrage local.</p>
+  item_22: <h4>Hyanggi Lee</h4>
+  item_23: <h2><span>À propos de notre projet</span></h2>
+  item_24: "<p class=\"ta-justify\">Nous avons chacun vécu dans le pays de l&#x27;autre. Jonghyuk en France, Jeanne en Corée. Au fil de ces années, nous avons tous les deux touché du doigt la même réalité : la langue bloque, mais la culture isole encore plus. Ne pas savoir à qui s&#x27;adresser, comment formuler une demande, quels outils utiliser, quels codes respecter : ce sont notamment ces difficultés là qui poussent certains à abandonner leurs projets.</p><p>C&#x27;est de cette expérience commune qu&#x27;est né Blabla Korea. Nous nous positionnons comme : une personne ressource à vos côtés, quelle que soit la nature de votre projet avec la Corée. Nous intervenons là où la barrière se dresse.</p><p class=\"ta-justify\">Notre force\_? Une connaissance intime des deux cultures et une <span><strong>complémentarité </strong></span>qui nous permet de couvrir ensemble ce qu&#x27;aucun de nous deux ne pourrait faire seul.</p><p class=\"ta-justify\">Notre mot d&#x27;ordre, c&#x27;est l&#x27;<span><strong>échange</strong></span>. Avant toute chose, nous prenons le temps de comprendre votre projet et de vous écouter vraiment. Parce qu&#x27;un bon accompagnement commence par une <span><strong>conversation </strong></span>et que chaque projet mérite une <span><strong>réponse sur mesure.</strong></span></p>"
+  b25_photo: /assets/images/b514d03c583279.jpg
+  b25_alt: Pont suspendu de Pohang sur lequel des gens sont en train de marcher.
+  item_26: >-
+    <h4 class="ta-center"><span></span></h4><h4
+    class="ta-center"><span><strong>Nous vous accompagnons pour réaliser votre
+    projet avec la Corée</strong></span></h4>
+  item_27: <h1 class="ta-center"><span>Notre expertise</span></h1>
+  b29_1: |2-
+
+        Découvrez l'offre B2B
+      
+  contact_text: >-
+    <h3>Échangeons ensemble sur votre projet</h3><p>Un premier échange,
+    <span><strong>offert </strong></span>et <span><strong>sans
+    engagement</strong></span>, pour comprendre votre projet et voir ensemble
+    comment nous pouvons vous aider. </p>
+  card_text: "<h4 class=\"ta-center\"><span class=\"accent\"><strong>Expertise B2B</strong></span></h4><h4 class=\"ta-center\"><strong>Facilitation France-Corée</strong></h4><h4 class=\"ta-center\">Un projet avec la Corée\_? Parlons-en. </h4><ul class=\"list-indent\"><li>Organisation de rendez-vous acheteurs</li><li>Accompagnement de missions exploratoires en Corée</li><li>Ateliers en entreprise : marché coréen et culture d’affaires</li><li>Présence à vos côtés sur salons et événements</li></ul>"
+service:
+  title: >-
+    Accompagnement B2B Corée du Sud : préparation et visites d'affaires | Blabla
+    Korea
+  item_0: <h1>Quand deux mondes professionnels ne se parlent pas naturellement</h1>
+  item_1: >-
+    <h4 class="ta-justify"><span>La France et la Corée du Sud entretiennent des
+    relations économiques et culturelles anciennes, mais ce sont deux mondes
+    professionnels qui fonctionnent selon des logiques profondément
+    différentes.</span></h4>
+  b02_photo: /assets/images/9279ebc6242864.jpg
+  b02_alt: >-
+    Un château historique avec un toit en ardoise et une tour centrale, entouré
+    de verdure et de maisons anciennes, sous un ciel bleu avec quelques nuages.
+  b03_photo: /assets/images/a69c0e2fa05bd5.jpg
+  b03_alt: >-
+    Vue d'une rivière avec des végétations en premier plan, un groupe
+    d'immeubles en arrière-plan, et des montagnes au fond sous un ciel clair.
+  b04_photo: /assets/images/b514d03c583279.jpg
+  b04_alt: >-
+    Une grande roue de fête foraine vue depuis en dessous, avec des personnes
+    marchant ou se tenant sur une passerelle en haut. Le ciel est bleu clair et
+    il y a des arbres en bas.
+  item_5: "<h1 class=\"ta-center\"><span>Comment ça se passe\_?</span></h1>"
+  item_6: >-
+    <h4 class="ta-center">Un pont tient parce qu&#x27;il a deux rives. </h4><h4
+    class="ta-center">C&#x27;est la combinaison de <span
+    class="accent"><strong>nos deux regards</strong></span> qui nous permet de
+    vous faire traverser ce pont dans les deux sens</h4>
+  item_7: >-
+    <h4 class="ta-center">01<br><strong>Échanger</strong></h4><p
+    class="ta-center">Un appel de 30 minutes, offert. </p><p
+    class="ta-center">Vous nous racontez votre projet, nous vous disons
+    honnêtement si nous pouvons vous aider</p>
+  item_8: >-
+    <h4 class="ta-center">02<br><strong>Une proposition sur
+    mesure</strong></h4><p class="ta-center">Vous recevez une proposition écrite
+    et chiffrée : objectifs, étapes, calendrier et budget, construits pour votre
+    projet, sans formule toute faite.</p>
+  item_9: >-
+    <h4 class="ta-center">03<strong><br>Préparer et accompagner</strong></h4><p
+    class="ta-center">Nous formons vos équipes aux codes des affaires, prise de
+    rendez-vous. Nous sommes également présents à vos côtés pour vos éventuels
+    déplacements ou évènements.</p>
+  item_10: >-
+    <h4 class="ta-center">04<br><strong>Un suivi après la
+    rencontre</strong></h4><p class="ta-center">Relances, comptes rendus,
+    prochains rendez-vous : en Corée, la relation se construit surtout après la
+    première rencontre.</p>
+  b11_1: |2-
+
+        Contactez nous
+      
+  item_12: <h2>Ils nous ont fait confiance </h2>
+  item_13: >-
+    <p class="ta-justify">Depuis deux ans, nous accompagnons des institutions et
+    entrepreneurs coréens dans leurs projets en France. Ces premières missions
+    réussies nous ont convaincus de proposer ce service dans l&#x27;autre sens :
+    accompagner les entreprises françaises vers la Corée du Sud.</p>
+  b14_photo: /assets/images/4bc548d214922c.jpg
+  b14_alt: >-
+    Groupe de personnes tenant une banderole lors d'une sortie en plein air,
+    avec des moutons en arrière-plan, en France ou en Angleterre, par une
+    journée ensoleillée.
+  b15_photo: /assets/images/a3dbe1ca3a70ec.jpg
+  b15_alt: >-
+    Groupe de personnes en train d'écouter une femme qui parle lors d'une visite
+    guidée dans un espace intérieur avec des murs en bois et des étagères.
+  item_16: >-
+    <p class="ta-justify"><strong>Marque coréenne de lunetterie - Salon SILMO
+    Paris, septembre 2026</strong></p><p class="ta-justify">Présence aux côtés
+    d&#x27;une marque coréenne de lunetterie pendant les trois jours du salon :
+    présentation de la gamme aux visiteurs, identification des prospects sérieux
+    et préparation des rencontres avec la dirigeante, pour qu&#x27;elle consacre
+    son temps aux échanges qui comptent.</p>
+  b17_photo: /assets/images/9164a37452e189.jpg
+  item_18: >-
+    <p class="ta-justify"><strong>Délégation institutionnelle - Région
+    d&#x27;Andong (Corée du Sud), avril 2025</strong></p><p
+    class="ta-justify">Organisation complète d&#x27;une visite d&#x27;étude
+    thématique en France pour une délégation : conception du programme,
+    réservation et coordination des prestataires français, interprétariat
+    français-coréen pendant toute la durée du séjour.</p>
+  b19_photo: /assets/images/5488aa37124393.jpg
+  b19_alt: >-
+    Une salle d'exposition avec des lunettes de soleil sur un comptoir en
+    premier plan, deux hommes discutant en arrière-plan, un environnement
+    moderne avec d'autres personnes et des stands d'exposition.
+  b20_photo: /assets/images/f2d431a023cd00.jpg
+  b21_photo: /assets/images/2bfda47d25cec2.jpg
+  b21_alt: >-
+    Groupe de personnes discutant autour d'un stand de vente de lunettes dans un
+    centre d'exposition ou un salon. Plusieurs lunettes sont exposées sur le
+    comptoir et deux hommes, dont l'un porte des lunettes, sont engagés dans une
+    conversation.
+  item_22: >-
+    <p class="ta-justify"><strong>Entreprises agroalimentaires coréennes - Salon
+    SIAL Paris, octobre 2026</strong></p><p class="ta-justify">Interprétariat
+    pendant les cinq jours du salon pour une coopérative agroalimentaire
+    coréenne : accompagnement de ses échanges avec les visiteurs et les
+    acheteurs européens, en coréen, en français et en anglais.</p>
+  b23_1: |2-
+
+        Suivre nos actualités sur LinkedIn
+      
+  item_24: <h2 class="ta-center"><span>La préparation de votre projet</span></h2>
+  item_25: "<p class=\"ta-justify\">Tout projet commence par un premier échange, offert et sans engagement. Ensemble, nous répondons aux questions qui le structurent :</p><ul><li><p class=\"ta-justify\">Quel est mon projet, et qu&#x27;est-ce qu&#x27;une réussite concrète pour moi\_?</p></li><li><p class=\"ta-justify\">Quels sont mes délais et sont-ils réalistes côté coréen\_?</p></li><li><p class=\"ta-justify\">Qui sont les bons interlocuteurs à contacter, et dans quel ordre\_?</p></li><li><p class=\"ta-justify\">Mon équipe est-elle prête culturellement pour un premier échange?</p></li></ul><p class=\"ta-justify\">C&#x27;est l&#x27;étape la plus importante : elle nous permet de comprendre réellement vos ambitions et de vous proposer l&#x27;accompagnement le plus adapté.</p><p class=\"ta-justify\"></p>"
+  item_26: >-
+    <p class="ta-left"><span class="accent"><strong>Contactez-nous pour discuter
+    de votre projet </strong></span></p><p class="ta-left"><span
+    class="accent">Vous pouvez remplir le formulaire ci-dessous ou nous envoyer
+    un mail à <strong>contact@blablakorea.com</strong></span></p><p><span
+    class="accent"><em>(1er échange offert) </em></span></p>
+  item_28: <h2 class="ta-center">Pourquoi notre duo fait la différence? </h2>
+  item_29: >-
+    <p class="ta-center">Un consultant interculturel vous parlera de codes. Une
+    agence de traduction vous parlera de mots. </p><p class="ta-center"><span
+    class="accent"><strong>Nous, on vous parle des deux en même temps, parce que
+    nous sommes deux à porter cette expertise.</strong></span></p>
+  item_30: >-
+    <p class="ta-center">Jonghyuk identifie les interlocuteurs coréens, sait
+    quels outils sont réellement utilisés là-bas (souvent très différents des
+    standards occidentaux) et repère immédiatement ce qui, dans une approche,
+    risque de mal passer culturellement. </p><p class="ta-center">Jeanne
+    structure le projet, traduit les enjeux business dans les deux sens, et
+    s&#x27;assure que chaque étape reste claire, cadrée et réalisable.</p><p
+    class="ta-center">Mais avant tout, nous <span
+    class="accent"><strong>continuons d’apprendre</strong></span>. Nous allons
+    régulièrement à la rencontre de celles et ceux qui font vivre les liens
+    entre la France et la Corée depuis des années : entrepreneurs, institutions,
+    acteurs de terrain. En 2026, nous avons ainsi participé au K-Founders
+    Connect in Paris et au colloque des 140 ans des relations franco-coréennes,
+    à l’Assemblée nationale. Chaque échange avec des personnes plus
+    expérimentées enrichit l’accompagnement que nous vous proposons.</p>
+  b31_photo: /assets/images/7ff5d0b751c675.jpg
+  b31_alt: >-
+    Groupe de personnes posant pour une photo lors d'une conférence, avec un
+    panneau en arrière-plan indiquant '2026 K-Founders Connect in Paris'.
+  b32_photo: /assets/images/2b3285a414b0a0.jpg
+  b32_alt: >-
+    Deux hommes en costume posent ensemble lors d'un événement. Ils sont au
+    centre de la photo, dans une salle ornée de bois, avec d'autres personnes en
+    arrière-plan travaillant ou parlant.
+  b33_photo: /assets/images/f8fc4da482939d.jpg
+  b34_photo: /assets/images/f959cd29212fcb.webp
+  b34_alt: >-
+    Jonghyuk et la présidente de Kimchi Château posent pour une photo lors d'une
+    conférence à Paris. Elles font un geste de cœur avec leur main, et la femme
+    porte un manteau à carreaux. Le jeune homme porte une chemise blanche et un
+    badge autour du cou.
+  b35_photo: /assets/images/1bca314fdf0fe1.jpg
+  item_36: >-
+    <h2>Le constat qui a tout déclenché</h2><p>Jonghyuk le voit depuis toujours,
+    sans même y penser au départ : en Corée, on ne cherche pas une information
+    de la même façon, on ne contacte pas un partenaire de la même façon, on
+    n’utilise pas les mêmes outils. Naver plutôt que Google, KakaoTalk plutôt
+    qu’un email, une hiérarchie de contact qui n’a rien à voir avec les usages
+    français. Ce qui semble évident pour lui ne l’est pour personne
+    ici.</p><p>Jeanne, elle, l’a appris à ses dépens. Quatre ans à l’étranger,
+    dont deux ans en Corée du Sud, et la certitude qu’on peut être rigoureux,
+    bien préparé, parfaitement intentionné et tout de même se heurter à un
+    mur.</p><p>C’est ce double constat qui nous a poussés à construire ce
+    <strong>pont</strong> nous-mêmes : pas pour vendre une méthode toute faite,
+    mais pour éviter à d’autres les détours et les malentendus auxquels nous
+    avons nous-mêmes dû faire face.</p>
+contact:
+  title: Contact | Blabla Korea, parlons de votre projet
+  item_0: >-
+    <h3>Échangeons ensemble sur votre projet</h3><p>Un premier échange,
+    <span><strong>offert </strong></span>et <span><strong>sans
+    engagement</strong></span>, pour comprendre votre projet et voir ensemble
+    comment nous pouvons vous aider. </p>
 common:
   brand: Blabla Korea
-  about: Qui sommes nous ?
+  about: "Qui sommes nous\_?"
   service: Accompagnement entreprise
   blog: Notre blog
   contact: Nous contacter
@@ -182,57 +360,141 @@ common:
   send: Envoyer
 seo:
   home:
-    description: Votre partenaire franco-coréen pour vos projets entre la France et la Corée du Sud
-    image: ''
+    description: >-
+      Votre partenaire franco-coréen pour vos projets entre la France et la
+      Corée du Sud
   service:
-    description: Formation aux codes des affaires coréens et accompagnement de vos visites B2B en Corée du Sud, au-delà de Séoul. Un binôme franco-coréen, à taille humaine.
-    image: ''
+    description: >-
+      Formation aux codes des affaires coréens et accompagnement de vos visites
+      B2B en Corée du Sud, au-delà de Séoul. Un binôme franco-coréen, à taille
+      humaine.
   about:
-    description: Jonghyuk, natif de Daegu, et Jeanne, experte en gestion de projet avec 2 ans vécus en Corée. Découvrez notre histoire et notre vision de l'accompagnement franco-coréen.
-    image: ''
+    description: >-
+      Jonghyuk, natif de Daegu, et Jeanne, experte en gestion de projet avec 2
+      ans vécus en Corée. Découvrez notre histoire et notre vision de
+      l'accompagnement franco-coréen.
   contact:
-    description: 'Parlez-nous de votre projet avec la Corée du Sud. Premier échange offert et sans engagement : écrivez-nous via le formulaire ou à contact@blablakorea.com.'
-    image: ''
+    description: >-
+      Parlez-nous de votre projet avec la Corée du Sud. Premier échange offert
+      et sans engagement : écrivez-nous via le formulaire ou à
+      contact@blablakorea.com.
   legal:
-    description: Consultez les mentions légales de Blabla Korea pour connaître nos coordonnées, identité légale et politique de confidentialité, garantissant transparence et confiance.
-    image: ''
+    description: >-
+      Consultez les mentions légales de Blabla Korea pour connaître nos
+      coordonnées, identité légale et politique de confidentialité, garantissant
+      transparence et confiance.
   privacy:
-    description: Découvrez notre politique de confidentialité de Blabla Korea, garantissant la sécurité de vos données personnelles. Contactez-nous pour toute question relative à vos droits.
-    image: ''
+    description: >-
+      Découvrez notre politique de confidentialité de Blabla Korea, garantissant
+      la sécurité de vos données personnelles. Contactez-nous pour toute
+      question relative à vos droits.
   blog:
     title: Notre blog | Voyage, culture et affaires en Corée | Blabla Korea
-    description: Conseils pratiques, étiquette coréenne, guides de voyage et clés pour réussir un partenariat avec la Corée. Le blog de Blabla Korea, écrit par Jeanne et Jonghyuk.
-    image: ''
+    description: >-
+      Conseils pratiques, étiquette coréenne, guides de voyage et clés pour
+      réussir un partenariat avec la Corée. Le blog de Blabla Korea, écrit par
+      Jeanne et Jonghyuk.
   blabla_korea_k_founders_connect_paris:
     title: Blabla Korea au K-Founders Connect in Paris 2026
-    description: Le 8 septembre, Blabla Korea participait au K-Founders Connect in Paris. Retour sur l'événement et sur les liens économiques entre la France et la Corée.
+    description: >-
+      Le 8 septembre, Blabla Korea participait au K-Founders Connect in Paris.
+      Retour sur l'événement et sur les liens économiques entre la France et la
+      Corée.
     image: /assets/images/share-blabla-korea-k-founders-connect-paris.jpg
   colloque_140_ans_relations_france_coree:
-    title: 'Colloque 140 ans des relations franco-coréennes : nos enseignements | Blabla Korea'
-    description: 'Le 16 octobre 2026, Blabla Korea assistait au colloque des 140 ans des relations franco-coréennes à l’Assemblée nationale. Histoire, économie, coopération : ce que nous retenons.'
+    title: >-
+      Colloque 140 ans des relations franco-coréennes : nos enseignements |
+      Blabla Korea
+    description: >-
+      Le 16 octobre 2026, Blabla Korea assistait au colloque des 140 ans des
+      relations franco-coréennes à l’Assemblée nationale. Histoire, économie,
+      coopération : ce que nous retenons.
     image: /assets/images/share-colloque-140-ans-relations-france-coree.jpg
   prendre_contact_partenaire_commercial_coreen:
-    title: 'Contacter un partenaire coréen : les codes à connaître | Blabla Korea'
-    description: 'Hiérarchie, email, carte de visite, KakaoTalk : les codes essentiels pour approcher un partenaire commercial coréen sans faux pas et bâtir la relation de confiance.'
+    title: "Contacter un partenaire coréen : les codes à connaître | Blabla Korea"
+    description: >-
+      Hiérarchie, email, carte de visite, KakaoTalk : les codes essentiels pour
+      approcher un partenaire commercial coréen sans faux pas et bâtir la
+      relation de confiance.
     image: /assets/images/share-prendre-contact-partenaire-commercial-coreen.jpg
   jumelages_france_coree:
-    title: 'Jumelages France-Corée : coopérer avec une ville coréenne | Blabla Korea'
-    description: 'Votre collectivité a un partenariat avec une ville coréenne ? Délégations, événements, codes culturels : comment tirer le meilleur parti d''un jumelage France-Corée.'
+    title: "Jumelages France-Corée : coopérer avec une ville coréenne | Blabla Korea"
+    description: >-
+      Votre collectivité a un partenariat avec une ville coréenne ? Délégations,
+      événements, codes culturels : comment tirer le meilleur parti d'un
+      jumelage France-Corée.
     image: /assets/images/9279ebc6242864.jpg
   naver_cafe_marketing_coree:
-    title: 'Naver Café : le canal marketing méconnu pour la Corée | Blabla Korea'
-    description: 'Naver Café, l''équivalent coréen des groupes Facebook, réunit des communautés de niche déjà segmentées : un canal marketing puissant pour toucher les Coréens.'
+    title: "Naver Café : le canal marketing méconnu pour la Corée | Blabla Korea"
+    description: >-
+      Naver Café, l'équivalent coréen des groupes Facebook, réunit des
+      communautés de niche déjà segmentées : un canal marketing puissant pour
+      toucher les Coréens.
     image: /assets/images/share-naver-cafe-marketing-coree.jpg
   naver_google_etude_marche_coree:
     title: Naver ou Google en Corée ? Ce que vous devez savoir | Blabla Korea
-    description: 'Google progresse à Séoul, mais Naver reste incontournable ailleurs. Naver Blog, Café, KakaoTalk : les angles morts d''une étude de marché Corée faite via Google.'
+    description: >-
+      Google progresse à Séoul, mais Naver reste incontournable ailleurs. Naver
+      Blog, Café, KakaoTalk : les angles morts d'une étude de marché Corée faite
+      via Google.
     image: /assets/images/share-naver-google-etude-marche-coree.jpg
   exporter_vin_coree_du_sud:
-    title: ''
-    description: 'Marché, circuits de distribution, codes culturels et exigences réglementaires : les premières étapes pour exporter son vin vers la Corée du Sud.'
+    description: >-
+      Marché, circuits de distribution, codes culturels et exigences
+      réglementaires : les premières étapes pour exporter son vin vers la Corée
+      du Sud.
     image: /assets/images/share-exporter-vin-coree-du-sud.jpg
-profile_maps:
-  jeanne: ''
-  jeanne_alt: ''
-  jonghyuk: ''
-  jonghyuk_alt: ''
+legal:
+  title: >-
+    Mentions légales | Découvrez nos mentions légales - Informez-vous facilement
+    | Blabla Korea
+  item_0: <h2>Mentions légales</h2>
+  item_1: <p><strong>Identité de l’entreprise</strong></p>
+  item_2: >-
+    <p class="ta-right">Jonghyuk Lee -  entrepreneur individuel (EI), nom
+    commercial Blabla Korea</p>
+  item_4: <p><strong>Adresse de l’entreprise</strong></p>
+  item_5: <p class="ta-right">182 rue Malbec, 33800 Bordeaux, France</p>
+  item_7: <p><strong>Numéro de téléphone</strong></p>
+  item_8: <p class="ta-right">+33 7 66 06 88 65</p>
+  item_10: <p><strong>Adresse e-mail</strong></p>
+  item_11: <p class="ta-right">contact@blablakorea.com</p>
+  item_13: <p><strong>Nom du propriétaire</strong></p>
+  item_14: <p class="ta-right">Jonghyuk LEE</p>
+  item_16: <p><strong>Numéro d’identification TVA</strong></p>
+  item_17: <p class="ta-right">TVA non applicable, art. 293 B du CGI</p>
+  item_19: <p><strong>Numéro SIREN (RNE)</strong></p>
+  item_20: <p class="ta-right">107 286 312</p>
+  item_22: <p><strong>Identité de l’hébergeur du site</strong></p>
+  item_23: <p class="ta-right">GitHub Pages (GitHub, Inc.)</p>
+  item_25: <p><strong>Adresse de l’hébergeur du site</strong></p>
+  item_26: >-
+    <p class="ta-right"><a
+    href="https://docs.github.com/en/site-policy/other-site-policies/github-impressum">Coordonnées
+    officielles de GitHub, Inc.</a></p>
+  item_28: <p><strong>Mention relative à la propriété intellectuelle </strong></p>
+  item_29: >-
+    <p class="ta-right">L&#x27;ensemble des contenus de ce site (textes, images,
+    vidéos, logo) est la propriété de Blabla Korea, sauf mention contraire.
+    Toute reproduction ou utilisation sans autorisation préalable est
+    interdite.</p>
+  item_31: <p><strong>Clause de non-responsabilité </strong></p>
+  item_32: >-
+    <p class="ta-right">Blabla Korea s&#x27;efforce d&#x27;assurer
+    l&#x27;exactitude des informations publiées sur ce site, mais ne saurait
+    être tenu responsable des erreurs, omissions ou de l&#x27;indisponibilité
+    temporaire du site. Les liens externes proposés n&#x27;engagent pas la
+    responsabilité de l&#x27;éditeur.</p>
+  item_34: >-
+    <p><strong>Traitement des données personnelles (Règlement général sur la
+    protection des données) et politique relative aux cookies </strong></p>
+  item_35: >-
+    <p class="ta-right">Les données personnelles collectées via ce site sont
+    traitées conformément au RGPD. Pour plus d&#x27;informations, consultez
+    notre politique de <a
+    href="/politique-de-confidentialite/">confidentialité</a></p>
+privacy:
+  title: >-
+    Politique de confidentialité | Informez-vous et protégez vos données |
+    Blabla Korea
+  item_0: "<h4><strong>Politique de confidentialité</strong></h4><p><em>Dernière mise à jour : juillet 2026</em></p><ol><li><p><strong>Qui sommes-nous\_?</strong><br> Blabla Korea est un service de facilitation France-Corée proposé par Jeanne Lethielleux et Jonghyuk Lee. Pour toute question relative à vos données personnelles, vous pouvez nous contacter à : contact@blablakorea.com</p></li><li><p><strong>Quelles données collectons-nous\_?</strong><br> Nous collectons uniquement les données que vous nous transmettez volontairement via notre formulaire de contact : prénom, nom, adresse email et le contenu de votre message. Nous ne collectons aucune donnée de navigation, n&#x27;utilisons pas de cookies analytiques et ne recourons à aucun outil de tracking.</p></li><li><p><strong>Pourquoi utilisons-nous ces données\_?</strong><br> Vos données sont utilisées exclusivement pour répondre à votre demande et échanger avec vous sur votre projet. Elles ne sont jamais transmises à des tiers, revendues ou utilisées à des fins commerciales.</p></li><li><p><strong>Combien de temps conservons-nous vos données\_?</strong><br> Vos données sont conservées le temps nécessaire au traitement de votre demande, et au maximum 3 ans à compter de notre dernier échange.</p></li><li><p><strong>Vos droits</strong><br> Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants sur vos données : accès, rectification, suppression, opposition et portabilité. Pour exercer ces droits, contactez-nous à : contact@blablakorea.com</p></li><li><p><strong>Hébergement du site</strong><br> Ce site est hébergé par GitHub Pages (GitHub, Inc.). Pour en savoir plus : <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">Déclaration de confidentialité de GitHub</a></p></li></ol><p></p>"
