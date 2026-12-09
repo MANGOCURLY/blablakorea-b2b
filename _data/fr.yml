@@ -274,18 +274,11 @@ service:
       <span style="padding:6px 14px; border:1px solid #A25379; border-radius:999px; font-size:0.85rem; color:#3D0022;">Suivi commercial</span>
     </div>
   b02_photo: /assets/images/9279ebc6242864.jpg
-  b02_alt: >-
-    Un château historique avec un toit en ardoise et une tour centrale, entouré
-    de verdure et de maisons anciennes, sous un ciel bleu avec quelques nuages.
+  b02_alt: Château entouré de vignes, en France
   b03_photo: /assets/images/a69c0e2fa05bd5.jpg
-  b03_alt: >-
-    Vue d'une rivière avec des végétations en premier plan, un groupe
-    d'immeubles en arrière-plan, et des montagnes au fond sous un ciel clair.
+  b03_alt: Rivière et montagnes en Corée du Sud
   b04_photo: /assets/images/b514d03c583279.jpg
-  b04_alt: >-
-    Une grande roue de fête foraine vue depuis en dessous, avec des personnes
-    marchant ou se tenant sur une passerelle en haut. Le ciel est bleu clair et
-    il y a des arbres en bas.
+  b04_alt: Space Walk, passerelle-sculpture surplombant Pohang, en Corée du Sud
   item_5: >-
     <h2 class="ta-center" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
     line-height:1.15; margin:0; color:#ffffff;">Comment ça se passe ?</h2>
