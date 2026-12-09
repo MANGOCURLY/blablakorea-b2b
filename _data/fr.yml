@@ -343,8 +343,10 @@ service:
     France, visite de la ferme de Gally
   b15_photo: /assets/images/a3dbe1ca3a70ec.jpg
   b15_alt: Présentation d'une ferme pédagogique à la délégation du comté de Bonghwa
-  item_16: |-
-    <div style="background:#ffffff; border-radius:16px; padding:26px;">
+  item_16: >-
+    <div style="background:#ffffff; border-radius:16px; padding:30px;
+    height:100%; box-sizing:border-box; display:flex; flex-direction:column;
+    justify-content:center;">
       <p style="font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:#A25379; margin:0 0 8px;">Septembre 2026 · SILMO Paris</p>
       <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 12px;">Marque coréenne de lunetterie</h3>
       <p style="line-height:1.6; margin:0 0 12px;">Trois jours sur le stand, pour que la fondatrice consacre son temps aux échanges qui comptent :</p>
@@ -356,9 +358,11 @@ service:
     </div>
   b17_photo: /assets/images/9164a37452e189.jpg
   b17_alt: Entrée du SIAL Paris 2026 au parc des expositions Paris Nord Villepinte
-  item_18: |-
-    <div style="background:#ffffff; border-radius:16px; padding:26px;">
-      <p style="font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:#A25379; margin:0 0 8px;">Avril 2025 · Voyage d'étude en France</p>
+  item_18: >-
+    <div style="background:#ffffff; border-radius:16px; padding:30px;
+    height:100%; box-sizing:border-box; display:flex; flex-direction:column;
+    justify-content:center;">
+      <p style="font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:#A25379; margin:0 0 8px;">Mars 2025 · Voyage d'étude en France</p>
       <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 12px;">Délégation institutionnelle du comté de Bonghwa (Gyeongbuk, Corée du Sud)</h3>
       <p style="line-height:1.6; margin:0 0 12px;">Organisation complète d'une visite d'étude thématique pour une délégation de fonctionnaires coréens :</p>
       <ul style="margin:0; padding-left:20px; line-height:1.7;">
