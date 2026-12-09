@@ -23,20 +23,20 @@
             {
               "name": "item_0",
               "label": "Accueil > Texte · Votre pont entre la France et la",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Accueil > Texte · Un expert commercial natif de Da",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_1",
@@ -56,29 +56,29 @@
             {
               "name": "item_4",
               "label": "Accueil > Texte · Notre expertise",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_5",
               "label": "Accueil > Texte · Nous accompagnons les entreprise",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_6",
               "label": "Accueil > Texte · Expertise B2B Facilitation Franc",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b07_1",
@@ -118,11 +118,11 @@
             {
               "name": "item_15",
               "label": "Accueil > Texte · Suivez nos aventures",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b16_photo",
@@ -202,20 +202,20 @@
             {
               "name": "item_0",
               "label": "À propos > Texte · Votre porte d'entrée vers la Cor",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "À propos > Texte · Un duo franco-coréen Blabla Kore",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_photo",
@@ -240,11 +240,11 @@
             {
               "name": "item_4",
               "label": "À propos > Texte · Qui sommes-nous ?",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b05_photo",
@@ -259,20 +259,20 @@
             {
               "name": "item_7",
               "label": "À propos > Texte · Jeanne Lethielleux",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "À propos > Texte · Fondatrice - Experte en gestion ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b10_photo",
@@ -287,20 +287,20 @@
             {
               "name": "item_11",
               "label": "À propos > Texte · Fondateur - Expert Corée et busi",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_12",
               "label": "À propos > Texte · Jonghyuk Lee",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b13_photo",
@@ -325,29 +325,29 @@
             {
               "name": "item_15",
               "label": "À propos > Texte · Les personnes sans qui ce projet",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_16",
               "label": "À propos > Texte · Photographe Parce que ce projet ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_17",
               "label": "À propos > Texte · Léo Lethielleux",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b18_1",
@@ -377,38 +377,38 @@
             {
               "name": "item_21",
               "label": "À propos > Texte · Ambassadrice K-beauty et mode Pa",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_22",
               "label": "À propos > Texte · Hyanggi Lee",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_23",
               "label": "À propos > Texte · À propos de notre projet",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_24",
               "label": "À propos > Texte · Nous avons chacun vécu dans le p",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b25_photo",
@@ -423,20 +423,20 @@
             {
               "name": "item_26",
               "label": "À propos > Texte · Nous vous accompagnons pour réal",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_27",
               "label": "À propos > Texte · Notre expertise",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b29_1",
@@ -446,20 +446,20 @@
             {
               "name": "contact_text",
               "label": "À propos > Texte · Échangeons ensemble sur votre pr",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "card_text",
               "label": "À propos > Texte · Expertise B2B Facilitation Franc",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -494,20 +494,20 @@
             {
               "name": "item_0",
               "label": "Accompagnement > Texte · Quand deux mondes professionnels",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Accompagnement > Texte · La France et la Corée du Sud ent",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_photo",
@@ -542,56 +542,56 @@
             {
               "name": "item_5",
               "label": "Accompagnement > Texte · Comment ça se passe ?",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_6",
               "label": "Accompagnement > Texte · Un pont tient parce qu'il a deux",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_7",
               "label": "Accompagnement > Texte · 01 Échanger Un appel de 30 minut",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "Accompagnement > Texte · 02 Une proposition sur mesure Vo",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_9",
               "label": "Accompagnement > Texte · 03 Préparer et accompagner Nous ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_10",
               "label": "Accompagnement > Texte · 04 Un suivi après la rencontre R",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b11_1",
@@ -601,20 +601,20 @@
             {
               "name": "item_12",
               "label": "Accompagnement > Texte · Ils nous ont fait confiance",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_13",
               "label": "Accompagnement > Texte · Depuis deux ans, nous accompagno",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b14_photo",
@@ -639,11 +639,11 @@
             {
               "name": "item_16",
               "label": "Accompagnement > Texte · Marque coréenne de lunetterie - ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b17_photo",
@@ -658,11 +658,11 @@
             {
               "name": "item_18",
               "label": "Accompagnement > Texte · Délégation institutionnelle - Ré",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b19_photo",
@@ -697,11 +697,11 @@
             {
               "name": "item_22",
               "label": "Accompagnement > Texte · Entreprises agroalimentaires cor",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b23_1",
@@ -711,56 +711,56 @@
             {
               "name": "item_24",
               "label": "Accompagnement > Texte · La préparation de votre projet",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_25",
               "label": "Accompagnement > Texte · Tout projet commence par un prem",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_26",
               "label": "Accompagnement > Texte · Contactez-nous pour discuter de ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_28",
               "label": "Accompagnement > Texte · Pourquoi notre duo fait la diffé",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_29",
               "label": "Accompagnement > Texte · Un consultant interculturel vous",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_30",
               "label": "Accompagnement > Texte · Jonghyuk identifie les interlocu",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b31_photo",
@@ -815,11 +815,11 @@
             {
               "name": "item_36",
               "label": "Accompagnement > Texte · Le constat qui a tout déclenché ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -854,11 +854,11 @@
             {
               "name": "item_0",
               "label": "Contact > Texte · Échangeons ensemble sur votre pr",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -1297,227 +1297,227 @@
             {
               "name": "item_0",
               "label": "Mentions légales > Texte · Mentions légales",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Mentions légales > Texte · Identité de l’entreprise",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_2",
               "label": "Mentions légales > Texte · Jonghyuk Lee - entrepreneur indi",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_4",
               "label": "Mentions légales > Texte · Adresse de l’entreprise",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_5",
               "label": "Mentions légales > Texte · 182 rue Malbec, 33800 Bordeaux, ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_7",
               "label": "Mentions légales > Texte · Numéro de téléphone",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "Mentions légales > Texte · +33 7 66 06 88 65",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_10",
               "label": "Mentions légales > Texte · Adresse e-mail",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_11",
               "label": "Mentions légales > Texte · contact@blablakorea.com",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_13",
               "label": "Mentions légales > Texte · Nom du propriétaire",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_14",
               "label": "Mentions légales > Texte · Jonghyuk LEE",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_16",
               "label": "Mentions légales > Texte · Numéro d’identification TVA",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_17",
               "label": "Mentions légales > Texte · TVA non applicable, art. 293 B d",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_19",
               "label": "Mentions légales > Texte · Numéro SIREN (RNE)",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_20",
               "label": "Mentions légales > Texte · 107 286 312",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_22",
               "label": "Mentions légales > Texte · Identité de l’hébergeur du site",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_23",
               "label": "Mentions légales > Texte · GitHub Pages (GitHub, Inc.)",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_25",
               "label": "Mentions légales > Texte · Adresse de l’hébergeur du site",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_26",
               "label": "Mentions légales > Texte · Coordonnées officielles de GitHu",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_28",
               "label": "Mentions légales > Texte · Mention relative à la propriété ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_29",
               "label": "Mentions légales > Texte · L'ensemble des contenus de ce si",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_31",
               "label": "Mentions légales > Texte · Clause de non-responsabilité",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_32",
               "label": "Mentions légales > Texte · Blabla Korea s'efforce d'assurer",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_34",
               "label": "Mentions légales > Texte · Traitement des données personnel",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_35",
               "label": "Mentions légales > Texte · Les données personnelles collect",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -1552,11 +1552,11 @@
             {
               "name": "item_0",
               "label": "Confidentialité > Texte · Politique de confidentialité Der",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -1628,20 +1628,20 @@
             {
               "name": "item_0",
               "label": "Accueil > Texte · Your bridge between France and K",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Accueil > Texte · A sales expert from Daegu and an",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_1",
@@ -1661,29 +1661,29 @@
             {
               "name": "item_4",
               "label": "Accueil > Texte · Our expertise",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_5",
               "label": "Accueil > Texte · We support companies and institu",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_6",
               "label": "Accueil > Texte · B2B expertise France-Korea facil",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b07_1",
@@ -1723,11 +1723,11 @@
             {
               "name": "item_15",
               "label": "Accueil > Texte · Follow our adventures",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b16_photo",
@@ -1807,20 +1807,20 @@
             {
               "name": "item_0",
               "label": "À propos > Texte · Your gateway to Korea",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "À propos > Texte · A French-Korean duo Blabla Korea",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_photo",
@@ -1845,11 +1845,11 @@
             {
               "name": "item_4",
               "label": "À propos > Texte · About us",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b05_photo",
@@ -1864,20 +1864,20 @@
             {
               "name": "item_7",
               "label": "À propos > Texte · Jeanne Lethielleux",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "À propos > Texte · Founder - Expert in project mana",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b10_photo",
@@ -1892,20 +1892,20 @@
             {
               "name": "item_11",
               "label": "À propos > Texte · Founder - Korea and business exp",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_12",
               "label": "À propos > Texte · Jonghyuk Lee",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b13_photo",
@@ -1930,29 +1930,29 @@
             {
               "name": "item_15",
               "label": "À propos > Texte · The people without whom this pro",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_16",
               "label": "À propos > Texte · Photographer Because this projec",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_17",
               "label": "À propos > Texte · Léo Lethielleux",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b18_1",
@@ -1982,38 +1982,38 @@
             {
               "name": "item_21",
               "label": "À propos > Texte · K-Beauty and Fashion Ambassador ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_22",
               "label": "À propos > Texte · Hyanggi Lee",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_23",
               "label": "À propos > Texte · About our project",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_24",
               "label": "À propos > Texte · We have each lived in the other'",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b25_photo",
@@ -2028,20 +2028,20 @@
             {
               "name": "item_26",
               "label": "À propos > Texte · We'll help you bring your projec",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_27",
               "label": "À propos > Texte · Our expertise",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b29_1",
@@ -2051,20 +2051,20 @@
             {
               "name": "contact_text",
               "label": "À propos > Texte · Let's discuss your project toget",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "card_text",
               "label": "À propos > Texte · B2B expertise France-Korea facil",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -2099,20 +2099,20 @@
             {
               "name": "item_0",
               "label": "Accompagnement > Texte · When two professional worlds don",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Accompagnement > Texte · France and South Korea have long",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_photo",
@@ -2147,56 +2147,56 @@
             {
               "name": "item_5",
               "label": "Accompagnement > Texte · How does it work?",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_6",
               "label": "Accompagnement > Texte · A bridge stands because it has t",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_7",
               "label": "Accompagnement > Texte · 01 Exchange A 30-minute call, fr",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "Accompagnement > Texte · 02 A customized proposal You wil",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_9",
               "label": "Accompagnement > Texte · 03 Prepare and support We train ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_10",
               "label": "Accompagnement > Texte · 04 Follow-up after the meeting F",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b11_1",
@@ -2206,20 +2206,20 @@
             {
               "name": "item_12",
               "label": "Accompagnement > Texte · They placed their trust in us",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_13",
               "label": "Accompagnement > Texte · For the past two years, we have ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b14_photo",
@@ -2244,11 +2244,11 @@
             {
               "name": "item_16",
               "label": "Accompagnement > Texte · Korean eyewear brand - SILMO Par",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b17_photo",
@@ -2263,11 +2263,11 @@
             {
               "name": "item_18",
               "label": "Accompagnement > Texte · Institutional Delegation - Andon",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b19_photo",
@@ -2302,11 +2302,11 @@
             {
               "name": "item_22",
               "label": "Accompagnement > Texte · Korean Food and Beverage Compani",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b23_1",
@@ -2316,56 +2316,56 @@
             {
               "name": "item_24",
               "label": "Accompagnement > Texte · Preparing Your Project",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_25",
               "label": "Accompagnement > Texte · Every project begins with an ini",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_26",
               "label": "Accompagnement > Texte · Contact us to discuss your proje",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_28",
               "label": "Accompagnement > Texte · Why does our duo make a differen",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_29",
               "label": "Accompagnement > Texte · An intercultural consultant will",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_30",
               "label": "Accompagnement > Texte · Jonghyuk identifies the Korean c",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b31_photo",
@@ -2420,11 +2420,11 @@
             {
               "name": "item_36",
               "label": "Accompagnement > Texte · The observation that set everyth",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -2459,11 +2459,11 @@
             {
               "name": "item_0",
               "label": "Contact > Texte · Let's discuss your project toget",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -2748,227 +2748,227 @@
             {
               "name": "item_0",
               "label": "Mentions légales > Texte · Legal notice",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Mentions légales > Texte · Company identity",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_2",
               "label": "Mentions légales > Texte · Jonghyuk Lee - sole proprietorsh",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_4",
               "label": "Mentions légales > Texte · Company address",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_5",
               "label": "Mentions légales > Texte · 182 rue Malbec, 33800 Bordeaux, ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_7",
               "label": "Mentions légales > Texte · Phone number",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "Mentions légales > Texte · +33 7 66 06 88 65",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_10",
               "label": "Mentions légales > Texte · Email address",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_11",
               "label": "Mentions légales > Texte · contact@blablakorea.com",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_13",
               "label": "Mentions légales > Texte · Owner's name",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_14",
               "label": "Mentions légales > Texte · Jonghyuk LEE",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_16",
               "label": "Mentions légales > Texte · VAT identification number",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_17",
               "label": "Mentions légales > Texte · VAT not applicable, art. 293 B o",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_19",
               "label": "Mentions légales > Texte · SIREN number (RNE)",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_20",
               "label": "Mentions légales > Texte · 107 286 312",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_22",
               "label": "Mentions légales > Texte · Website host identity",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_23",
               "label": "Mentions légales > Texte · GitHub Pages (GitHub, Inc.)",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_25",
               "label": "Mentions légales > Texte · Website host address",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_26",
               "label": "Mentions légales > Texte · Official contact details for Git",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_28",
               "label": "Mentions légales > Texte · Intellectual property notice",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_29",
               "label": "Mentions légales > Texte · All content on this site (texts,",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_31",
               "label": "Mentions légales > Texte · Disclaimer",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_32",
               "label": "Mentions légales > Texte · Blabla Korea strives to ensure t",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_34",
               "label": "Mentions légales > Texte · Personal data processing (Genera",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_35",
               "label": "Mentions légales > Texte · Personal data collected via this",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -3003,11 +3003,11 @@
             {
               "name": "item_0",
               "label": "Confidentialité > Texte · Privacy policy Last updated: Jul",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -3079,20 +3079,20 @@
             {
               "name": "item_0",
               "label": "Accueil > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Accueil > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_1",
@@ -3112,29 +3112,29 @@
             {
               "name": "item_4",
               "label": "Accueil > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_5",
               "label": "Accueil > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_6",
               "label": "Accueil > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b07_1",
@@ -3174,11 +3174,11 @@
             {
               "name": "item_15",
               "label": "Accueil > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b16_photo",
@@ -3258,20 +3258,20 @@
             {
               "name": "item_0",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_photo",
@@ -3296,11 +3296,11 @@
             {
               "name": "item_4",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b05_photo",
@@ -3315,20 +3315,20 @@
             {
               "name": "item_7",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b10_photo",
@@ -3343,20 +3343,20 @@
             {
               "name": "item_11",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_12",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b13_photo",
@@ -3381,29 +3381,29 @@
             {
               "name": "item_15",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_16",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_17",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b18_1",
@@ -3433,38 +3433,38 @@
             {
               "name": "item_21",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_22",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_23",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_24",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b25_photo",
@@ -3479,20 +3479,20 @@
             {
               "name": "item_26",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_27",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b29_1",
@@ -3502,20 +3502,20 @@
             {
               "name": "contact_text",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "card_text",
               "label": "À propos > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -3550,20 +3550,20 @@
             {
               "name": "item_0",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b02_photo",
@@ -3598,56 +3598,56 @@
             {
               "name": "item_5",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_6",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_7",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_9",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_10",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b11_1",
@@ -3657,20 +3657,20 @@
             {
               "name": "item_12",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_13",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b14_photo",
@@ -3695,11 +3695,11 @@
             {
               "name": "item_16",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b17_photo",
@@ -3714,11 +3714,11 @@
             {
               "name": "item_18",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b19_photo",
@@ -3753,11 +3753,11 @@
             {
               "name": "item_22",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b23_1",
@@ -3767,56 +3767,56 @@
             {
               "name": "item_24",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_25",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_26",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_28",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_29",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_30",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "b31_photo",
@@ -3871,11 +3871,11 @@
             {
               "name": "item_36",
               "label": "Accompagnement > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -3910,11 +3910,11 @@
             {
               "name": "item_0",
               "label": "Contact > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -4353,227 +4353,227 @@
             {
               "name": "item_0",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_1",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_2",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_4",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_5",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_7",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_8",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_10",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_11",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_13",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_14",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_16",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_17",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_19",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_20",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_22",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_23",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_25",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_26",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_28",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_29",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_31",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_32",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_34",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "item_35",
               "label": "Mentions légales > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
@@ -4608,11 +4608,11 @@
             {
               "name": "item_0",
               "label": "Confidentialité > Texte · ",
-              "type": "rich-text",
+              "type": "code",
               "options": {
                 "format": "html"
               },
-              "description": "Source : alignement class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur class=\"pink\" (wine, white, grey). Les style=\"...\" sont supprimés."
+              "description": "Code HTML : style=\"...\" et <div> autorisés. Alignement : class=\"ta-center\" (ta-left, ta-right, ta-justify) · couleur : class=\"pink\" (wine, white, grey)."
             },
             {
               "name": "free_1",
