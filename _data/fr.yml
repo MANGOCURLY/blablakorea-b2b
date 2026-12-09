@@ -380,8 +380,40 @@ service:
 
         Suivre nos actualités sur LinkedIn
       
-  item_24: <h2 class="ta-center"><span>La préparation de votre projet</span></h2>
-  item_25: "<p class=\"ta-justify\">Tout projet commence par un premier échange, offert et sans engagement. Ensemble, nous répondons aux questions qui le structurent :</p><ul><li><p class=\"ta-justify\">Quel est mon projet, et qu&#x27;est-ce qu&#x27;une réussite concrète pour moi\_?</p></li><li><p class=\"ta-justify\">Quels sont mes délais et sont-ils réalistes côté coréen\_?</p></li><li><p class=\"ta-justify\">Qui sont les bons interlocuteurs à contacter, et dans quel ordre\_?</p></li><li><p class=\"ta-justify\">Mon équipe est-elle prête culturellement pour un premier échange?</p></li></ul><p class=\"ta-justify\">C&#x27;est l&#x27;étape la plus importante : elle nous permet de comprendre réellement vos ambitions et de vous proposer l&#x27;accompagnement le plus adapté.</p><p class=\"ta-justify\"></p>"
+  item_24: >-
+    <h2 class="ta-center" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
+    line-height:1.15; margin:0;"><span class="accent">La préparation de votre
+    projet</span></h2>
+  item_25: >-
+    <p style="line-height:1.65; margin:0 0 18px;">Tout projet commence par un
+    <strong>premier échange de 30 minutes, offert et sans engagement</strong>.
+    Ensemble, nous répondons aux questions qui vont le structurer :</p>
+
+
+    <div style="background:#F7EAF0; border-radius:16px; padding:24px 26px;
+    margin:0 0 18px;">
+      <div style="display:flex; gap:14px; margin-bottom:14px;">
+        <span style="flex:0 0 30px; font-family:'Libre Baskerville', serif; font-size:1.1rem; color:#A25379;">01</span>
+        <p style="margin:0; line-height:1.55;">Mon produit ou mon projet a-t-il un vrai potentiel sur ce marché, et quels sont les risques ?</p>
+      </div>
+      <div style="display:flex; gap:14px; margin-bottom:14px;">
+        <span style="flex:0 0 30px; font-family:'Libre Baskerville', serif; font-size:1.1rem; color:#A25379;">02</span>
+        <p style="margin:0; line-height:1.55;">Mes délais sont-ils réalistes de l'autre côté ?</p>
+      </div>
+      <div style="display:flex; gap:14px; margin-bottom:14px;">
+        <span style="flex:0 0 30px; font-family:'Libre Baskerville', serif; font-size:1.1rem; color:#A25379;">03</span>
+        <p style="margin:0; line-height:1.55;">Qui sont les bons interlocuteurs, et dans quel ordre les contacter ?</p>
+      </div>
+      <div style="display:flex; gap:14px;">
+        <span style="flex:0 0 30px; font-family:'Libre Baskerville', serif; font-size:1.1rem; color:#A25379;">04</span>
+        <p style="margin:0; line-height:1.55;">Mon équipe est-elle prête pour une première rencontre ?</p>
+      </div>
+    </div>
+
+
+    <p style="line-height:1.65; margin:0;">C'est l'étape la plus importante :
+    elle nous permet de comprendre vos objectifs et de vous proposer
+    l'accompagnement le plus adapté.</p>
   item_26: >-
     <p class="ta-left"><span class="accent"><strong>Contactez-nous pour discuter
     de votre projet </strong></span></p><p class="ta-left"><span
