@@ -203,10 +203,12 @@ about:
   b25_photo: /assets/images/b514d03c583279.jpg
   b25_alt: Pont suspendu de Pohang sur lequel des gens sont en train de marcher.
   item_26: >-
-    <h4 class="ta-center"><span></span></h4><h4
-    class="ta-center"><span><strong>Nous vous accompagnons pour réaliser votre
-    projet avec la Corée</strong></span></h4>
-  item_27: <h1 class="ta-center"><span>Notre expertise</span></h1>
+    <p class="ta-center" style="font-size:1.25rem; line-height:1.5;
+    font-weight:600; color:#3D0022; margin:12px 0 0;">De la première prise de
+    contact au suivi des rendez-vous, côté français comme côté coréen.</p>
+  item_27: >-
+    <h2 class="ta-center" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
+    line-height:1.15; margin:0;">Notre expertise</h2>
   b29_1: |2-
 
         Découvrez l'offre B2B
@@ -216,7 +218,32 @@ about:
     <span><strong>offert </strong></span>et <span><strong>sans
     engagement</strong></span>, pour comprendre votre projet et voir ensemble
     comment nous pouvons vous aider. </p>
-  card_text: "<h4 class=\"ta-center\"><span class=\"accent\"><strong>Expertise B2B</strong></span></h4><h4 class=\"ta-center\"><strong>Facilitation France-Corée</strong></h4><h4 class=\"ta-center\">Un projet avec la Corée\_? Parlons-en. </h4><ul class=\"list-indent\"><li>Organisation de rendez-vous acheteurs</li><li>Accompagnement de missions exploratoires en Corée</li><li>Ateliers en entreprise : marché coréen et culture d’affaires</li><li>Présence à vos côtés sur salons et événements</li></ul>"
+  card_text: >-
+    <p class="ta-center" style="font-size:0.8rem; letter-spacing:0.18em;
+    text-transform:uppercase; color:#A25379; margin:0 0 10px;">Expertise B2B</p>
+
+    <h3 class="ta-center" style="font-size:1.6rem; line-height:1.25; margin:0 0
+    28px;">Ce que nous avons déjà réalisé</h3>
+
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,
+    minmax(200px, 1fr)); gap:20px; margin:0 0 8px; text-align:center;">
+      <div>
+        <p style="margin:0; font-family:'Libre Baskerville', serif; font-size:2rem; color:#A25379;">3 jours</p>
+        <p style="margin:4px 0 8px; font-weight:600; color:#3D0022;">SILMO Paris 2026</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55;">Aux côtés d'une marque de lunettes coréenne : présentation de la gamme, repérage des prospects sérieux, préparation des rendez-vous.</p>
+      </div>
+      <div>
+        <p style="margin:0; font-family:'Libre Baskerville', serif; font-size:2rem; color:#A25379;">5 jours</p>
+        <p style="margin:4px 0 8px; font-weight:600; color:#3D0022;">SIAL Paris 2026</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55;">Accompagnement linguistique et culturel d'une coopérative agroalimentaire coréenne face aux acheteurs européens.</p>
+      </div>
+      <div>
+        <p style="margin:0; font-family:'Libre Baskerville', serif; font-size:2rem; color:#A25379;">2025</p>
+        <p style="margin:4px 0 8px; font-weight:600; color:#3D0022;">Voyage d'étude en France</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55;">Programme, prestataires et accompagnement sur place pour une délégation institutionnelle du comté de Bonghwa.</p>
+      </div>
+    </div>
 service:
   title: >-
     Accompagnement B2B Corée du Sud : préparation et visites d'affaires | Blabla
