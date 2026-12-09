@@ -37,37 +37,70 @@ home:
     color:#39343D; max-width:36em; margin:12px auto 0;">Trois façons de faire
     avancer votre projet, côté français comme côté coréen.</p>
   item_6: >-
-    <p style="font-size:0.8rem; letter-spacing:0.18em; text-transform:uppercase;
-    color:#A25379; margin:0 0 10px;">Expertise B2B</p>
+    <p class="ta-center" style="font-size:0.8rem; letter-spacing:0.18em;
+    text-transform:uppercase; color:#A25379; margin:0 0 10px;">Expertise B2B</p>
 
-    <h3 style="font-size:1.6rem; line-height:1.25; margin:0 0 28px;">Un projet
-    avec la Corée ? Parlons-en.</h3>
+    <h3 class="ta-center" style="font-size:1.6rem; line-height:1.25; margin:0 0
+    30px;">Missions, réseaux, terrain</h3>
 
 
-    <div style="display:flex; gap:16px; margin-bottom:22px;">
-      <span style="flex:0 0 38px; height:38px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; font-size:0.85rem; display:flex; align-items:center; justify-content:center;">01</span>
-      <div>
-        <p style="margin:0 0 4px; font-weight:600; color:#3D0022;">Évaluer le potentiel en Corée</p>
-        <p style="margin:0; font-size:0.95rem; line-height:1.55; color:#39343D;">Un premier état des lieux avant d'investir : intérêt du marché, risques à anticiper, interlocuteurs à cibler.</p>
+    <div style="display:flex; flex-wrap:wrap; gap:18px; margin:0 0 36px;
+    text-align:left;">
+
+      <div style="flex:1 1 260px; box-sizing:border-box; background:#F7EAF0; border-radius:16px; padding:26px 28px;">
+        <p style="margin:0 0 18px; font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; font-weight:600; color:#A25379;">Missions</p>
+        <div style="margin:0 0 16px;">
+          <p style="margin:0; font-weight:600; color:#3D0022;">SILMO Paris 2026</p>
+          <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Aux côtés d'une marque coréenne de lunetterie</p>
+        </div>
+        <div style="margin:0 0 16px;">
+          <p style="margin:0; font-weight:600; color:#3D0022;">SIAL Paris 2026</p>
+          <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Avec une coopérative agroalimentaire coréenne, face aux acheteurs européens</p>
+        </div>
+        <div>
+          <p style="margin:0; font-weight:600; color:#3D0022;">Voyage d'étude, mars 2025</p>
+          <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Organisation du séjour en France d'une délégation institutionnelle du Gyeongbuk</p>
+        </div>
       </div>
-    </div>
 
-
-    <div style="display:flex; gap:16px; margin-bottom:22px;">
-      <span style="flex:0 0 38px; height:38px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; font-size:0.85rem; display:flex; align-items:center; justify-content:center;">02</span>
-      <div>
-        <p style="margin:0 0 4px; font-weight:600; color:#3D0022;">Rencontrer les bons partenaires</p>
-        <p style="margin:0; font-size:0.95rem; line-height:1.55; color:#39343D;">Rendez-vous acheteurs, missions de prospection, présence sur les salons, puis suivi des contacts.</p>
+      <div style="flex:1 1 260px; box-sizing:border-box; background:#F7EAF0; border-radius:16px; padding:26px 28px;">
+        <p style="margin:0 0 18px; font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; font-weight:600; color:#A25379;">Relais d'opportunités</p>
+        <div style="margin:0 0 16px;">
+          <p style="margin:0; font-weight:600; color:#3D0022;">The Bridge 2026</p>
+          <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Diffusion en France des rendez-vous d'affaires des technoparks du Jeonnam et de Gwangju</p>
+        </div>
+        <div style="margin:0 0 16px;">
+          <p style="margin:0; font-weight:600; color:#3D0022;">VIBE 2027</p>
+          <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Relais de la convention d'affaires du SIVAL (Angers) auprès d'acteurs agricoles coréens</p>
+        </div>
+        <div>
+          <p style="margin:0; font-weight:600; color:#3D0022;">Délégation de Daegu-Gyeongbuk</p>
+          <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Relais auprès de réseaux industriels français en robotique et IA</p>
+        </div>
       </div>
-    </div>
 
-
-    <div style="display:flex; gap:16px;">
-      <span style="flex:0 0 38px; height:38px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; font-size:0.85rem; display:flex; align-items:center; justify-content:center;">03</span>
-      <div>
-        <p style="margin:0 0 4px; font-weight:600; color:#3D0022;">Relayer les opportunités</p>
-        <p style="margin:0; font-size:0.95rem; line-height:1.55; color:#39343D;">Salons, délégations, appels à partenaires : nous faisons circuler l'information entre réseaux français et coréens.</p>
+      <div style="flex:1 1 260px; box-sizing:border-box; background:#F7EAF0; border-radius:16px; padding:26px 28px;">
+        <p style="margin:0 0 18px; font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; font-weight:600; color:#A25379;">Sur le terrain en 2026</p>
+        <div style="display:flex; flex-wrap:wrap; column-gap:28px; row-gap:16px;">
+          <div style="flex:1 1 200px;">
+            <p style="margin:0; font-weight:600; color:#3D0022;">Colloque des 140 ans des relations franco-coréennes</p>
+            <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Assemblée nationale, Paris</p>
+          </div>
+          <div style="flex:1 1 200px;">
+            <p style="margin:0; font-weight:600; color:#3D0022;">Korea-EU Policy Partnership Forum</p>
+            <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Bruxelles</p>
+          </div>
+          <div style="flex:1 1 200px;">
+            <p style="margin:0; font-weight:600; color:#3D0022;">K-Founders Connect in Paris</p>
+            <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Rencontre d'entrepreneurs coréens et français</p>
+          </div>
+          <div style="flex:1 1 200px;">
+            <p style="margin:0; font-weight:600; color:#3D0022;">K-Startup Europe</p>
+            <p style="margin:3px 0 0; font-size:0.95rem; line-height:1.5;">Soirée des startups coréennes, Station F</p>
+          </div>
+        </div>
       </div>
+
     </div>
   b07_1: |2-
 
