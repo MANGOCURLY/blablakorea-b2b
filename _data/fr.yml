@@ -28,12 +28,47 @@ home:
         Découvrez notre accompagnement
       
   b03_photo: /assets/images/903a14d3fa7edd.jpg
-  item_4: <h1 class="ta-center"><span class="accent">Notre expertise</span></h1>
+  item_4: >-
+    <h2 class="ta-center" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
+    line-height:1.15; margin:0;"><span class="accent">Notre
+    expertise</span></h2>
   item_5: >-
-    <p class="ta-center">Nous accompagnons les entreprises et les institutions
-    dans leurs projets entre la France et la Corée du Sud. </p><p
-    class="ta-center"></p>
-  item_6: "<h4 class=\"ta-left\"><span class=\"accent\"><strong>Expertise B2B</strong></span></h4><h4 class=\"ta-left\"><strong>Facilitation France-Corée</strong></h4><h4 class=\"ta-left\">Un projet avec la Corée\_? Parlons-en. </h4><ul><li><p class=\"ta-left\">Organisation de rendez-vous acheteurs</p></li><li><p class=\"ta-left\">Accompagnement de missions exploratoires en Corée</p></li><li><p class=\"ta-left\">Ateliers en entreprise : marché coréen et culture d’affaires</p></li><li><p class=\"ta-left\">Présence à vos côtés sur salons et événements</p></li></ul>"
+    <p class="ta-center" style="font-size:1.05rem; line-height:1.6;
+    color:#39343D; max-width:36em; margin:12px auto 0;">Trois façons de faire
+    avancer votre projet, côté français comme côté coréen.</p>
+  item_6: >-
+    <p style="font-size:0.8rem; letter-spacing:0.18em; text-transform:uppercase;
+    color:#A25379; margin:0 0 10px;">Expertise B2B</p>
+
+    <h3 style="font-size:1.6rem; line-height:1.25; margin:0 0 28px;">Un projet
+    avec la Corée ? Parlons-en.</h3>
+
+
+    <div style="display:flex; gap:16px; margin-bottom:22px;">
+      <span style="flex:0 0 38px; height:38px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; font-size:0.85rem; display:flex; align-items:center; justify-content:center;">01</span>
+      <div>
+        <p style="margin:0 0 4px; font-weight:600; color:#3D0022;">Évaluer le potentiel en Corée</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55; color:#39343D;">Un premier état des lieux avant d'investir : intérêt du marché, risques à anticiper, interlocuteurs à cibler.</p>
+      </div>
+    </div>
+
+
+    <div style="display:flex; gap:16px; margin-bottom:22px;">
+      <span style="flex:0 0 38px; height:38px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; font-size:0.85rem; display:flex; align-items:center; justify-content:center;">02</span>
+      <div>
+        <p style="margin:0 0 4px; font-weight:600; color:#3D0022;">Rencontrer les bons partenaires</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55; color:#39343D;">Rendez-vous acheteurs, missions de prospection, présence sur les salons, puis suivi des contacts.</p>
+      </div>
+    </div>
+
+
+    <div style="display:flex; gap:16px;">
+      <span style="flex:0 0 38px; height:38px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; font-size:0.85rem; display:flex; align-items:center; justify-content:center;">03</span>
+      <div>
+        <p style="margin:0 0 4px; font-weight:600; color:#3D0022;">Relayer les opportunités</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55; color:#39343D;">Salons, délégations, appels à partenaires : nous faisons circuler l'information entre réseaux français et coréens.</p>
+      </div>
+    </div>
   b07_1: |2-
 
         Découvrez l'offre B2B
