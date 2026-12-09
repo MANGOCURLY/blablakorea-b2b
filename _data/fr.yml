@@ -362,13 +362,13 @@ service:
     <div style="background:#ffffff; border-radius:16px; padding:30px;
     height:100%; box-sizing:border-box; display:flex; flex-direction:column;
     justify-content:center;">
-      <p style="font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:#A25379; margin:0 0 8px;">Mars 2025 · Voyage d'étude en France</p>
-      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 12px;">Délégation institutionnelle du comté de Bonghwa (Gyeongbuk, Corée du Sud)</h3>
-      <p style="line-height:1.6; margin:0 0 12px;">Organisation complète d'une visite d'étude thématique pour une délégation de fonctionnaires coréens :</p>
+      <p style="font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:#A25379; margin:0 0 8px;">Octobre 2026 · SIAL Paris</p>
+      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 12px;">Coopérative agroalimentaire coréenne</h3>
+      <p style="line-height:1.6; margin:0 0 12px;">Cinq jours aux côtés de la coopérative, face aux visiteurs et acheteurs européens :</p>
       <ul style="margin:0; padding-left:20px; line-height:1.7;">
-        <li>conception du programme</li>
-        <li>réservation et coordination des prestataires français</li>
-        <li>accompagnement linguistique et culturel pendant tout le séjour</li>
+        <li>accompagnement linguistique en coréen, français et anglais</li>
+        <li>facilitation des échanges commerciaux sur le stand</li>
+        <li>lien avec les acheteurs rencontrés pendant le salon</li>
       </ul>
     </div>
   b19_photo: /assets/images/5488aa37124393.jpg
