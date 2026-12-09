@@ -545,6 +545,67 @@ service:
     constat. Notre but n'est pas de vendre une méthode toute faite, mais
     d'éviter à nos clients les détours et les malentendus que nous avons
     connus.</p>
+  free_1: >-
+    <div style="display:flex; flex-wrap:wrap; gap:18px; margin:0 0 20px;">
+
+      <div style="flex:1 1 280px; box-sizing:border-box; background:#ffffff; border:1px solid #DAD7DB; border-radius:16px; padding:28px; display:flex; flex-direction:column;">
+        <p style="margin:0 0 8px; font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; font-weight:600; color:#A25379;">Salons en France</p>
+        <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 10px;">Votre stand, de la préparation au suivi</h3>
+        <p style="line-height:1.6; margin:0 0 14px;">Pour les entreprises coréennes qui exposent sur un salon français.</p>
+        <ul style="margin:0 0 18px; padding-left:20px; line-height:1.7;">
+          <li><strong>Préparation</strong> : visiteurs et acheteurs à cibler, prise de rendez-vous · 400 €</li>
+          <li><strong>Présence sur le stand</strong> : accueil, présentation, qualification des contacts, en coréen, français et anglais · 400 € par jour</li>
+          <li><strong>Suivi</strong> : compte rendu et relances pendant un mois · 400 €</li>
+        </ul>
+        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #DAD7DB; font-weight:600; color:#3D0022;">Pack complet pour 3 jours de salon : 2 000 €<br><span style="font-weight:400; font-size:0.9rem; color:#39343D;">Frais de déplacement en sus</span></p>
+      </div>
+
+      <div style="flex:1 1 280px; box-sizing:border-box; background:#ffffff; border:1px solid #DAD7DB; border-radius:16px; padding:28px; display:flex; flex-direction:column;">
+        <p style="margin:0 0 8px; font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; font-weight:600; color:#A25379;">Se développer en Corée</p>
+        <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 10px;">Un accompagnement en trois phases</h3>
+        <p style="line-height:1.6; margin:0 0 14px;">Pour les entreprises françaises qui visent le marché coréen. Chaque phase peut être commandée séparément.</p>
+        <ul style="margin:0 0 18px; padding-left:20px; line-height:1.7;">
+          <li><strong>Exploration</strong> : note écrite sur le potentiel de votre produit, les risques et les interlocuteurs à cibler, puis restitution d'une heure · 1 000 €</li>
+          <li><strong>Rencontres</strong> : prise de rendez-vous, préparation de vos équipes, accompagnement sur place · sur devis</li>
+          <li><strong>Suivi</strong> : relances, comptes rendus, prochaines étapes · 300 € par mois</li>
+        </ul>
+        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #DAD7DB; font-weight:600; color:#3D0022;">À partir de 1 000 €<br><span style="font-weight:400; font-size:0.9rem; color:#39343D;">Avec la phase d'exploration</span></p>
+      </div>
+
+      <div style="flex:1 1 280px; box-sizing:border-box; background:#ffffff; border:1px solid #DAD7DB; border-radius:16px; padding:28px; display:flex; flex-direction:column;">
+        <p style="margin:0 0 8px; font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; font-weight:600; color:#A25379;">Voyages d'étude</p>
+        <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 10px;">Un programme sur mesure pour votre délégation</h3>
+        <p style="line-height:1.6; margin:0 0 14px;">Pour les institutions, collectivités et entreprises coréennes en visite en France.</p>
+        <ul style="margin:0 0 18px; padding-left:20px; line-height:1.7;">
+          <li>conception du programme selon vos thématiques</li>
+          <li>choix et réservation des visites et prestataires</li>
+          <li>accompagnement linguistique et culturel sur place</li>
+          <li>bilan de fin de séjour</li>
+        </ul>
+        <p style="margin:auto 0 0; padding-top:14px; border-top:1px solid #DAD7DB; font-weight:600; color:#3D0022;">Sur devis<br><span style="font-weight:400; font-size:0.9rem; color:#39343D;">Selon la durée, la taille du groupe et le programme</span></p>
+      </div>
+
+    </div>
+
+
+    <div style="background:#F7EAF0; border-radius:16px; padding:20px 26px;
+    margin:0 0 20px; display:flex; flex-wrap:wrap; gap:8px 24px;
+    align-items:center; justify-content:space-between;">
+      <p style="margin:0; line-height:1.5;"><strong style="color:#3D0022;">Atelier « Travailler avec des partenaires coréens »</strong><br><span style="font-size:0.95rem;">Codes des affaires, prise de contact, outils utilisés en Corée. En entreprise ou en ligne.</span></p>
+      <p style="margin:0; font-weight:600; color:#3D0022; white-space:nowrap;">450 € la demi-journée</p>
+    </div>
+
+
+    <p style="font-size:0.85rem; color:#39343D; margin:0 0 24px;">Prix nets, TVA
+    non applicable (art. 293 B du CGI).</p>
+
+
+    <div style="background:#3D0022; border-radius:16px; padding:24px 28px;
+    display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center;
+    justify-content:space-between;">
+      <p style="margin:0; color:#ffffff; font-size:1.1rem; line-height:1.5;"><strong>Premier échange de 30 minutes offert</strong><br><span style="color:#F7EAF0; font-size:0.95rem;">Nous vous disons honnêtement si nous pouvons vous aider, et comment.</span></p>
+      <a href="mailto:contact@blablakorea.com" style="background:#A25379; color:#ffffff; padding:12px 22px; border-radius:12px; text-decoration:none; font-weight:600; white-space:nowrap;">Nous contacter</a>
+    </div>
 contact:
   title: Contact | Blabla Korea, parlons de votre projet
   item_0: >-
