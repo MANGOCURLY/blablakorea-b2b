@@ -110,16 +110,15 @@ about:
     <p style="font-size:0.8rem; letter-spacing:0.18em; text-transform:uppercase;
     color:#A25379; margin:0 0 12px;">Qui sommes-nous</p>
 
-    <h1 class="ta-left" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
-    line-height:1.15; margin:0;">Un duo franco-coréen pour vos projets entre la
-    France et la Corée du Sud</h1>
+    <h1 class="ta-left" style="font-size:2.3rem; line-height:1.2; margin:0;">Un
+    duo franco-coréen pour vos projets</h1>
   item_1: >-
-    <p style="font-size:1.1rem; line-height:1.65; margin:20px 0 18px;">Blabla
-    Korea, c'est <span class="accent"><strong>l'association de deux
-    regards</strong></span> sur les relations professionnelles entre la France
-    et la Corée du Sud. Nous ne sommes pas experts de chaque filière : nous
-    mettons en relation les bons interlocuteurs des deux pays et levons les
-    obstacles de langue et de culture.</p>
+    <p style="line-height:1.65; margin:20px 0 16px;">Blabla Korea, c'est <span
+    class="accent"><strong>l'association de deux regards</strong></span> sur les
+    relations professionnelles entre la France et la Corée du Sud. Nous ne
+    sommes pas experts de chaque filière : nous mettons en relation les bons
+    interlocuteurs des deux pays et levons les obstacles de langue et de
+    culture.</p>
 
     <p style="line-height:1.65; margin:0;">Nous accompagnons aussi bien les
     <strong>entreprises françaises</strong> qui cherchent des interlocuteurs en
