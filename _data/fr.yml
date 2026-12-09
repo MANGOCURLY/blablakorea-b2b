@@ -214,10 +214,14 @@ about:
         Découvrez l'offre B2B
       
   contact_text: >-
-    <h3>Échangeons ensemble sur votre projet</h3><p>Un premier échange,
-    <span><strong>offert </strong></span>et <span><strong>sans
-    engagement</strong></span>, pour comprendre votre projet et voir ensemble
-    comment nous pouvons vous aider. </p>
+    <h2 style="font-size:clamp(1.8rem, 3vw, 2.4rem); line-height:1.2; margin:0 0
+    12px;">Échangeons sur votre projet</h2>
+
+    <p style="line-height:1.65; margin:0;">Un premier échange <strong>offert et
+    sans engagement</strong>, pour comprendre votre projet et voir ensemble
+    comment nous pouvons vous aider. Vous pouvez aussi nous écrire à <a
+    href="mailto:contact@blablakorea.com" style="color:#A25379;
+    font-weight:600;">contact@blablakorea.com</a>.</p>
   card_text: >-
     <p class="ta-center" style="font-size:0.8rem; letter-spacing:0.18em;
     text-transform:uppercase; color:#A25379; margin:0 0 10px;">Expertise B2B</p>
