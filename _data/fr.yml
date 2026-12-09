@@ -425,58 +425,75 @@ service:
     <span style="display:inline-block; padding:6px 14px; border-radius:999px;
     background:#F7EAF0; color:#A25379; font-size:0.85rem;
     font-weight:600;">Premier échange offert</span>
-  item_28: <h2 class="ta-center">Pourquoi notre duo fait la différence? </h2>
+  item_28: >-
+    <h2 class="ta-center" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
+    line-height:1.15; margin:0;"><span class="accent">Pourquoi notre duo fait la
+    différence</span></h2>
   item_29: >-
-    <p class="ta-center">Un consultant interculturel vous parlera de codes. Une
-    agence de traduction vous parlera de mots. </p><p class="ta-center"><span
-    class="accent"><strong>Nous, on vous parle des deux en même temps, parce que
-    nous sommes deux à porter cette expertise.</strong></span></p>
+    <p class="ta-center" style="font-size:1.1rem; line-height:1.6; margin:14px 0
+    6px;">Un consultant interculturel vous parle de codes. Une agence de
+    traduction vous parle de mots.</p>
+
+    <p class="ta-center" style="font-size:1.2rem; line-height:1.5;
+    font-weight:600; color:#A25379; margin:0;">Nous couvrons les deux, parce que
+    nous sommes deux à porter cette expertise.</p>
   item_30: >-
-    <p class="ta-center">Jonghyuk identifie les interlocuteurs coréens, sait
-    quels outils sont réellement utilisés là-bas (souvent très différents des
-    standards occidentaux) et repère immédiatement ce qui, dans une approche,
-    risque de mal passer culturellement. </p><p class="ta-center">Jeanne
-    structure le projet, traduit les enjeux business dans les deux sens, et
-    s&#x27;assure que chaque étape reste claire, cadrée et réalisable.</p><p
-    class="ta-center">Mais avant tout, nous <span
-    class="accent"><strong>continuons d’apprendre</strong></span>. Nous allons
-    régulièrement à la rencontre de celles et ceux qui font vivre les liens
-    entre la France et la Corée depuis des années : entrepreneurs, institutions,
-    acteurs de terrain. En 2026, nous avons ainsi participé au K-Founders
-    Connect in Paris et au colloque des 140 ans des relations franco-coréennes,
-    à l’Assemblée nationale. Chaque échange avec des personnes plus
-    expérimentées enrichit l’accompagnement que nous vous proposons.</p>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,
+    minmax(220px, 1fr)); gap:16px; margin:0 0 22px; text-align:left;">
+      <div style="background:#ffffff; border-radius:16px; padding:22px;">
+        <p style="margin:0 0 8px; font-weight:600; color:#3D0022;">Jonghyuk, côté coréen</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.6;">Il identifie les bons interlocuteurs, connaît les outils réellement utilisés en Corée et repère ce qui risque de mal passer dans une approche.</p>
+      </div>
+      <div style="background:#ffffff; border-radius:16px; padding:22px;">
+        <p style="margin:0 0 8px; font-weight:600; color:#3D0022;">Jeanne, côté français</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.6;">Elle structure le projet, traduit les enjeux business dans les deux sens et veille à ce que chaque étape reste claire et réalisable.</p>
+      </div>
+    </div>
+
+    <p style="font-weight:600; color:#3D0022; margin:0 0 6px;
+    text-align:left;">Un réseau des deux côtés</p>
+
+    <p style="line-height:1.65; margin:0; text-align:left;">Nous restons au
+    contact de celles et ceux qui font vivre les relations franco-coréennes :
+    entreprises, institutions, réseaux d'affaires. En 2026, nous avons notamment
+    participé au <strong>K-Founders Connect in Paris</strong>, au
+    <strong>colloque des 140 ans des relations franco-coréennes</strong> à
+    l'Assemblée nationale et au <strong>Korea-EU Policy Partnership
+    Forum</strong> à Bruxelles. Ce réseau nous permet de relayer les bonnes
+    opportunités vers nos clients.</p>
   b31_photo: /assets/images/7ff5d0b751c675.jpg
-  b31_alt: >-
-    Groupe de personnes posant pour une photo lors d'une conférence, avec un
-    panneau en arrière-plan indiquant '2026 K-Founders Connect in Paris'.
+  b31_alt: Photo de groupe du K-Founders Connect in Paris 2026
   b32_photo: /assets/images/2b3285a414b0a0.jpg
-  b32_alt: >-
-    Deux hommes en costume posent ensemble lors d'un événement. Ils sont au
-    centre de la photo, dans une salle ornée de bois, avec d'autres personnes en
-    arrière-plan travaillant ou parlant.
+  b32_alt: Jonghyuk Lee lors du K-Founders Connect in Paris 2026
   b33_photo: /assets/images/f8fc4da482939d.jpg
+  b33_alt: >-
+    Jeanne Lethielleux et Jonghyuk Lee devant l'Assemblée nationale, colloque
+    des 140 ans des relations franco-coréennes
   b34_photo: /assets/images/f959cd29212fcb.webp
   b34_alt: >-
-    Jonghyuk et la présidente de Kimchi Château posent pour une photo lors d'une
-    conférence à Paris. Elles font un geste de cœur avec leur main, et la femme
-    porte un manteau à carreaux. Le jeune homme porte une chemise blanche et un
-    badge autour du cou.
+    Jonghyuk Lee avec la présidente de Kimchi Château au K-Founders Connect in
+    Paris 2026
   b35_photo: /assets/images/1bca314fdf0fe1.jpg
+  b35_alt: >-
+    Colloque des 140 ans des relations franco-coréennes à l'Assemblée nationale,
+    octobre 2026
   item_36: >-
-    <h2>Le constat qui a tout déclenché</h2><p>Jonghyuk le voit depuis toujours,
-    sans même y penser au départ : en Corée, on ne cherche pas une information
-    de la même façon, on ne contacte pas un partenaire de la même façon, on
-    n’utilise pas les mêmes outils. Naver plutôt que Google, KakaoTalk plutôt
-    qu’un email, une hiérarchie de contact qui n’a rien à voir avec les usages
-    français. Ce qui semble évident pour lui ne l’est pour personne
-    ici.</p><p>Jeanne, elle, l’a appris à ses dépens. Quatre ans à l’étranger,
-    dont deux ans en Corée du Sud, et la certitude qu’on peut être rigoureux,
-    bien préparé, parfaitement intentionné et tout de même se heurter à un
-    mur.</p><p>C’est ce double constat qui nous a poussés à construire ce
-    <strong>pont</strong> nous-mêmes : pas pour vendre une méthode toute faite,
-    mais pour éviter à d’autres les détours et les malentendus auxquels nous
-    avons nous-mêmes dû faire face.</p>
+    <h2 style="font-size:clamp(2rem, 3.4vw, 2.9rem); line-height:1.15; margin:0
+    0 18px;"><span class="accent">Le constat qui a tout déclenché</span></h2>
+
+    <p style="line-height:1.65; margin:0 0 14px;">Jonghyuk le voit depuis
+    toujours : en Corée, on ne cherche pas l'information, on ne contacte pas un
+    partenaire et on n'utilise pas les outils de la même façon qu'en France.
+    Naver plutôt que Google, KakaoTalk plutôt que l'e-mail.</p>
+
+    <p style="line-height:1.65; margin:0 0 14px;">Jeanne l'a constaté pendant
+    ses deux années en Corée du Sud : on peut être rigoureux et bien préparé, et
+    se heurter malgré tout à des codes qu'on ne voit pas.</p>
+
+    <p style="line-height:1.65; margin:0;">Blabla Korea est né de ce double
+    constat. Notre but n'est pas de vendre une méthode toute faite, mais
+    d'éviter à nos clients les détours et les malentendus que nous avons
+    connus.</p>
 contact:
   title: Contact | Blabla Korea, parlons de votre projet
   item_0: >-
