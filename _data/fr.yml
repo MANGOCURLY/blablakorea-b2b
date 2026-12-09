@@ -88,8 +88,8 @@ home:
     text-decoration:underline; text-underline-offset:3px;">LinkedIn</a></p>
   b16_photo: /assets/images/b2efcd90676044.jpg
   b16_alt: >-
-    Délégation institutionnelle du comté de Bonghwa en voyage d'étude en France,
-    visite de la ferme de Gally
+    Délégation de fonctionnaires du comté de Bonghwa (Gyeongbuk) en voyage
+    d'étude en France, visite de la ferme de Gally
   b17_photo: /assets/images/ebb33a2590f893.jpg
   b17_alt: >-
     Repas d'affaires dans le cadre d'une collaboration avec l'université
@@ -106,21 +106,40 @@ home:
       
 about:
   title: "Qui sommes-nous\_? | Blabla Korea, le duo franco-coréen"
-  item_0: <h3 class="ta-left">Votre porte d&#x27;entrée vers la Corée</h3>
+  item_0: >-
+    <p style="font-size:0.8rem; letter-spacing:0.18em; text-transform:uppercase;
+    color:#A25379; margin:0 0 12px;">Qui sommes-nous</p>
+
+    <h1 class="ta-left" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
+    line-height:1.15; margin:0;">Un duo franco-coréen pour vos projets entre la
+    France et la Corée du Sud</h1>
   item_1: >-
-    <p><strong>Un duo franco-coréen</strong></p><p>Blabla Korea, c’est <span
-    class="accent"><strong>l’association de deux regards</strong></span> sur les
-    relations professionnelles entre la France et la Corée du
-    Sud.</p><p><strong>Jonghyuk</strong>, originaire de Daegu, connaît de
-    l’intérieur les usages professionnels coréens : qui contacter, avec quels
-    outils, et ce qui risque de mal passer dans une
-    approche.</p><p><strong>Jeanne</strong> a cinq ans d’expérience en
-    communication et promotion internationale, dont l’organisation de salons et
-    d’événements. Elle structure chaque projet et veille à ce que chaque étape
-    reste claire et réalisable.</p><p>Ensemble, nous agissons comme votre <span
-    class="accent"><strong>pont entre la France et la Corée</strong></span> :
-    que vous soyez une entreprise française à la recherche d’interlocuteurs
-    coréens, ou une entreprise coréenne qui souhaite se lancer en France.</p>
+    <p style="font-size:1.1rem; line-height:1.65; margin:20px 0 26px;">Blabla
+    Korea, c'est <span class="accent"><strong>l'association de deux
+    regards</strong></span> sur les relations professionnelles entre la France
+    et la Corée du Sud. Nous ne sommes pas experts de chaque filière : nous
+    mettons en relation les bons interlocuteurs des deux pays et levons les
+    obstacles de langue et de culture.</p>
+
+
+    <div style="border-left:3px solid #A25379; padding:2px 0 2px 18px; margin:0
+    0 22px;">
+      <p style="margin:0 0 6px; font-weight:600; color:#3D0022;">Jonghyuk Lee, fondateur</p>
+      <p style="margin:0; line-height:1.6;">Originaire de Daegu, diplômé de l'université nationale de Kyungpook et d'ICN Business School, il a plusieurs années d'expérience en développement commercial B2B en Corée. Il sait qui contacter, avec quels outils, et ce qui risque de mal passer dans une approche.</p>
+    </div>
+
+
+    <div style="border-left:3px solid #A25379; padding:2px 0 2px 18px; margin:0
+    0 26px;">
+      <p style="margin:0 0 6px; font-weight:600; color:#3D0022;">Jeanne Lethielleux, co-fondatrice</p>
+      <p style="margin:0; line-height:1.6;">Cinq ans d'expérience en communication et en promotion internationale, dont l'organisation de salons et d'événements. Elle structure chaque projet et veille à ce que chaque étape reste claire et réalisable.</p>
+    </div>
+
+
+    <p style="line-height:1.65; margin:0;">Nous accompagnons aussi bien les
+    <strong>entreprises françaises</strong> qui cherchent des interlocuteurs en
+    Corée que les <strong>entreprises et institutions coréennes</strong> qui
+    veulent se développer en France.</p>
   b02_photo: /assets/images/52a6b6a56b7037.jpg
   b02_alt: >-
     Un jeune homme souriant regarde vers la droite, debout sur un toit avec une
