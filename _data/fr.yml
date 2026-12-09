@@ -314,54 +314,70 @@ service:
 
         Contactez nous
       
-  item_12: <h2>Ils nous ont fait confiance </h2>
+  item_12: >-
+    <h2 style="font-size:clamp(2rem, 3.4vw, 2.9rem); line-height:1.15;
+    margin:0;"><span class="accent">Ils nous ont fait confiance</span></h2>
   item_13: >-
-    <p class="ta-justify">Depuis deux ans, nous accompagnons des institutions et
-    entrepreneurs coréens dans leurs projets en France. Ces premières missions
-    réussies nous ont convaincus de proposer ce service dans l&#x27;autre sens :
-    accompagner les entreprises françaises vers la Corée du Sud.</p>
+    <p style="line-height:1.65; margin:14px 0 0; max-width:46em;">Nous avons
+    d'abord accompagné des <strong>institutions et entreprises
+    coréennes</strong> dans leurs projets en France. Ces missions nous ont
+    convaincus de proposer le même accompagnement dans l'autre sens, pour les
+    <strong>entreprises françaises</strong> qui visent la Corée du Sud.</p>
   b14_photo: /assets/images/4bc548d214922c.jpg
   b14_alt: >-
-    Groupe de personnes tenant une banderole lors d'une sortie en plein air,
-    avec des moutons en arrière-plan, en France ou en Angleterre, par une
-    journée ensoleillée.
+    Délégation de fonctionnaires du comté de Bonghwa en voyage d'étude en
+    France, visite de la ferme de Gally
   b15_photo: /assets/images/a3dbe1ca3a70ec.jpg
-  b15_alt: >-
-    Groupe de personnes en train d'écouter une femme qui parle lors d'une visite
-    guidée dans un espace intérieur avec des murs en bois et des étagères.
-  item_16: >-
-    <p class="ta-justify"><strong>Marque coréenne de lunetterie - Salon SILMO
-    Paris, septembre 2026</strong></p><p class="ta-justify">Présence aux côtés
-    d&#x27;une marque coréenne de lunetterie pendant les trois jours du salon :
-    présentation de la gamme aux visiteurs, identification des prospects sérieux
-    et préparation des rencontres avec la dirigeante, pour qu&#x27;elle consacre
-    son temps aux échanges qui comptent.</p>
+  b15_alt: Présentation d'une ferme pédagogique à la délégation du comté de Bonghwa
+  item_16: |-
+    <div style="background:#ffffff; border-radius:16px; padding:26px;">
+      <p style="font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:#A25379; margin:0 0 8px;">Septembre 2026 · SILMO Paris</p>
+      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 12px;">Marque coréenne de lunetterie</h3>
+      <p style="line-height:1.6; margin:0 0 12px;">Trois jours sur le stand, pour que la fondatrice consacre son temps aux échanges qui comptent :</p>
+      <ul style="margin:0; padding-left:20px; line-height:1.7;">
+        <li>présentation de la gamme aux visiteurs</li>
+        <li>identification des prospects sérieux</li>
+        <li>préparation des rendez-vous avec la fondatrice</li>
+      </ul>
+    </div>
   b17_photo: /assets/images/9164a37452e189.jpg
-  item_18: >-
-    <p class="ta-justify"><strong>Délégation institutionnelle - Région
-    d&#x27;Andong (Corée du Sud), avril 2025</strong></p><p
-    class="ta-justify">Organisation complète d&#x27;une visite d&#x27;étude
-    thématique en France pour une délégation : conception du programme,
-    réservation et coordination des prestataires français, interprétariat
-    français-coréen pendant toute la durée du séjour.</p>
+  b17_alt: Entrée du SIAL Paris 2026 au parc des expositions Paris Nord Villepinte
+  item_18: |-
+    <div style="background:#ffffff; border-radius:16px; padding:26px;">
+      <p style="font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:#A25379; margin:0 0 8px;">Avril 2025 · Voyage d'étude en France</p>
+      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 12px;">Délégation institutionnelle du comté de Bonghwa (Gyeongbuk, Corée du Sud)</h3>
+      <p style="line-height:1.6; margin:0 0 12px;">Organisation complète d'une visite d'étude thématique pour une délégation de fonctionnaires coréens :</p>
+      <ul style="margin:0; padding-left:20px; line-height:1.7;">
+        <li>conception du programme</li>
+        <li>réservation et coordination des prestataires français</li>
+        <li>accompagnement linguistique et culturel pendant tout le séjour</li>
+      </ul>
+    </div>
   b19_photo: /assets/images/5488aa37124393.jpg
   b19_alt: >-
-    Une salle d'exposition avec des lunettes de soleil sur un comptoir en
-    premier plan, deux hommes discutant en arrière-plan, un environnement
-    moderne avec d'autres personnes et des stands d'exposition.
+    Jonghyuk Lee présente la gamme d'une marque de lunettes coréenne à un
+    visiteur du SILMO Paris 2026
   b20_photo: /assets/images/f2d431a023cd00.jpg
+  b20_alt: >-
+    Jonghyuk Lee aux côtés d'une coopérative agroalimentaire coréenne lors d'un
+    rendez-vous au SIAL Paris 2026
   b21_photo: /assets/images/2bfda47d25cec2.jpg
   b21_alt: >-
     Groupe de personnes discutant autour d'un stand de vente de lunettes dans un
     centre d'exposition ou un salon. Plusieurs lunettes sont exposées sur le
     comptoir et deux hommes, dont l'un porte des lunettes, sont engagés dans une
     conversation.
-  item_22: >-
-    <p class="ta-justify"><strong>Entreprises agroalimentaires coréennes - Salon
-    SIAL Paris, octobre 2026</strong></p><p class="ta-justify">Interprétariat
-    pendant les cinq jours du salon pour une coopérative agroalimentaire
-    coréenne : accompagnement de ses échanges avec les visiteurs et les
-    acheteurs européens, en coréen, en français et en anglais.</p>
+  item_22: |-
+    <div style="background:#ffffff; border-radius:16px; padding:26px;">
+      <p style="font-size:0.8rem; letter-spacing:0.15em; text-transform:uppercase; color:#A25379; margin:0 0 8px;">Octobre 2026 · SIAL Paris</p>
+      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 12px;">Coopérative agroalimentaire coréenne</h3>
+      <p style="line-height:1.6; margin:0 0 12px;">Cinq jours aux côtés de la coopérative, face aux visiteurs et acheteurs européens :</p>
+      <ul style="margin:0; padding-left:20px; line-height:1.7;">
+        <li>accompagnement linguistique en coréen, français et anglais</li>
+        <li>facilitation des échanges commerciaux sur le stand</li>
+        <li>lien avec les acheteurs rencontrés pendant le salon</li>
+      </ul>
+    </div>
   b23_1: |2-
 
         Suivre nos actualités sur LinkedIn
