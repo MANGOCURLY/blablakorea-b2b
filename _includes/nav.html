@@ -1,4 +1,4 @@
-{% assign ko_title = site.data.ko.home.title | default: "" | strip %}<header><a class="brand" href="{{ base }}">{{ t.common.brand | escape }}</a>{% capture navitems %}<a href="{{ base }}about/">{{ t.common.about | escape }}</a>
+{% assign ko_home = site.pages | where: "lang", "ko" | where: "key", "home" | first %}{% assign ko_title = ko_home.title | default: "" | strip %}<header><a class="brand" href="{{ base }}">{{ t.common.brand | escape }}</a>{% capture navitems %}<a href="{{ base }}about/">{{ t.common.about | escape }}</a>
 <a href="{{ base }}accompagnement-b2b/">{{ t.common.service | escape }}</a>
 {% assign collection_key = "articles_" | append: page.lang %}
 {% assign article_count = site[collection_key] | size %}
