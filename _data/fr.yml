@@ -189,9 +189,10 @@ about:
     </div>
 
 
-    <div style="border-left:3px solid #A25379; padding:6px 0 6px 22px; margin:0
-    0 22px;">
-      <p style="margin:0; font-family:'Libre Baskerville', serif; font-style:italic; font-size:1.25rem; line-height:1.5; color:#3D0022;">Chez nous, le « blabla », c'est la conversation qui ouvre la porte. Tout commence par un échange pour comprendre votre projet.</p>
+    <div style="background:#3D0022; border-radius:16px; padding:28px 32px;
+    margin:0 0 22px;">
+      <p style="margin:0; font-size:1.25rem; line-height:1.45; font-weight:600; color:#ffffff;">Chez nous, le <span style="color:#E2B6CB;">« blabla »</span>, c'est la conversation qui ouvre la porte.</p>
+      <p style="margin:8px 0 0; line-height:1.6; color:#F7EAF0;">Tout commence par un échange pour comprendre votre projet.</p>
     </div>
 
 
