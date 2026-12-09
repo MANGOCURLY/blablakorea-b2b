@@ -286,32 +286,37 @@ service:
     Une grande roue de fête foraine vue depuis en dessous, avec des personnes
     marchant ou se tenant sur une passerelle en haut. Le ciel est bleu clair et
     il y a des arbres en bas.
-  item_5: "<h1 class=\"ta-center\"><span>Comment ça se passe\_?</span></h1>"
+  item_5: >-
+    <h2 class="ta-center" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
+    line-height:1.15; margin:0; color:#ffffff;">Comment ça se passe ?</h2>
   item_6: >-
-    <h4 class="ta-center">Un pont tient parce qu&#x27;il a deux rives. </h4><h4
-    class="ta-center">C&#x27;est la combinaison de <span
-    class="accent"><strong>nos deux regards</strong></span> qui nous permet de
-    vous faire traverser ce pont dans les deux sens</h4>
-  item_7: >-
-    <h4 class="ta-center">01<br><strong>Échanger</strong></h4><p
-    class="ta-center">Un appel de 30 minutes, offert. </p><p
-    class="ta-center">Vous nous racontez votre projet, nous vous disons
-    honnêtement si nous pouvons vous aider</p>
-  item_8: >-
-    <h4 class="ta-center">02<br><strong>Une proposition sur
-    mesure</strong></h4><p class="ta-center">Vous recevez une proposition écrite
-    et chiffrée : objectifs, étapes, calendrier et budget, construits pour votre
-    projet, sans formule toute faite.</p>
-  item_9: >-
-    <h4 class="ta-center">03<strong><br>Préparer et accompagner</strong></h4><p
-    class="ta-center">Nous formons vos équipes aux codes des affaires, prise de
-    rendez-vous. Nous sommes également présents à vos côtés pour vos éventuels
-    déplacements ou évènements.</p>
-  item_10: >-
-    <h4 class="ta-center">04<br><strong>Un suivi après la
-    rencontre</strong></h4><p class="ta-center">Relances, comptes rendus,
-    prochains rendez-vous : en Corée, la relation se construit surtout après la
-    première rencontre.</p>
+    <p class="ta-center" style="font-size:1.25rem; line-height:1.5;
+    font-weight:600; color:#3D0022; margin:14px 0 0;">Quatre étapes, du premier
+    appel au suivi de vos rendez-vous.</p>
+  item_7: |-
+    <div style="text-align:center;">
+      <span style="display:inline-flex; width:46px; height:46px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; align-items:center; justify-content:center; margin:0 0 14px;">01</span>
+      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 10px;">Échanger</h3>
+      <p style="margin:0; font-size:0.95rem; line-height:1.6;">Un appel de 30 minutes, offert. Vous nous présentez votre projet, et nous vous disons honnêtement si nous pouvons vous aider.</p>
+    </div>
+  item_8: |-
+    <div style="text-align:center;">
+      <span style="display:inline-flex; width:46px; height:46px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; align-items:center; justify-content:center; margin:0 0 14px;">02</span>
+      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 10px;">Analyser et proposer</h3>
+      <p style="margin:0; font-size:0.95rem; line-height:1.6;">Nous évaluons le potentiel de votre projet en Corée ou en France, puis vous recevez une proposition écrite et chiffrée : objectifs, étapes, calendrier et budget.</p>
+    </div>
+  item_9: |-
+    <div style="text-align:center;">
+      <span style="display:inline-flex; width:46px; height:46px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; align-items:center; justify-content:center; margin:0 0 14px;">03</span>
+      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 10px;">Préparer et accompagner</h3>
+      <p style="margin:0; font-size:0.95rem; line-height:1.6;">Nous préparons vos équipes aux codes des affaires et organisons vos rendez-vous. Nous sommes à vos côtés lors de vos déplacements et sur les salons.</p>
+    </div>
+  item_10: |-
+    <div style="text-align:center;">
+      <span style="display:inline-flex; width:46px; height:46px; border-radius:50%; background:#F7EAF0; color:#A25379; font-weight:600; align-items:center; justify-content:center; margin:0 0 14px;">04</span>
+      <h3 style="font-size:1.35rem; line-height:1.3; margin:0 0 10px;">Assurer le suivi</h3>
+      <p style="margin:0; font-size:0.95rem; line-height:1.6;">Relances, comptes rendus, prochains rendez-vous : en Corée, la relation se construit surtout après la première rencontre.</p>
+    </div>
   b11_1: |2-
 
         Contactez nous
