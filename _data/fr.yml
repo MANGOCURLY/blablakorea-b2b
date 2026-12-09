@@ -249,15 +249,30 @@ about:
       </div>
     </div>
 service:
-  title: >-
-    Accompagnement B2B Corée du Sud : préparation et visites d'affaires | Blabla
-    Korea
-  item_0: <h1>Quand deux mondes professionnels ne se parlent pas naturellement</h1>
+  title: Accompagnement B2B France-Corée du Sud | Blabla Korea
+  item_0: >-
+    <p style="font-size:0.8rem; letter-spacing:0.18em; text-transform:uppercase;
+    color:#A25379; margin:0 0 12px;">Accompagnement entreprise</p>
+
+    <h1 class="ta-left" style="font-size:2.3rem; line-height:1.2;
+    margin:0;">Développer votre activité entre la France et la Corée du Sud</h1>
   item_1: >-
-    <h4 class="ta-justify"><span>La France et la Corée du Sud entretiennent des
-    relations économiques et culturelles anciennes, mais ce sont deux mondes
-    professionnels qui fonctionnent selon des logiques profondément
-    différentes.</span></h4>
+    <p style="line-height:1.65; margin:20px 0 16px;">La France et la Corée du
+    Sud entretiennent des relations économiques anciennes, mais leurs mondes
+    professionnels <strong>ne fonctionnent pas selon les mêmes logiques</strong>
+    : on ne cherche pas l'information de la même façon, on ne prend pas contact
+    de la même façon, on ne décide pas au même rythme.</p>
+
+    <p style="line-height:1.65; margin:0 0 22px;">Nous accompagnons les
+    <strong>entreprises françaises</strong> qui visent la Corée comme les
+    <strong>acteurs coréens</strong> qui veulent se développer en France.</p>
+
+    <div style="display:flex; flex-wrap:wrap; gap:8px;">
+      <span style="padding:6px 14px; border:1px solid #A25379; border-radius:999px; font-size:0.85rem; color:#3D0022;">Analyse de marché</span>
+      <span style="padding:6px 14px; border:1px solid #A25379; border-radius:999px; font-size:0.85rem; color:#3D0022;">Rendez-vous acheteurs</span>
+      <span style="padding:6px 14px; border:1px solid #A25379; border-radius:999px; font-size:0.85rem; color:#3D0022;">Salons et missions</span>
+      <span style="padding:6px 14px; border:1px solid #A25379; border-radius:999px; font-size:0.85rem; color:#3D0022;">Suivi commercial</span>
+    </div>
   b02_photo: /assets/images/9279ebc6242864.jpg
   b02_alt: >-
     Un château historique avec un toit en ardoise et une tour centrale, entouré
