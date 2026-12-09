@@ -76,7 +76,16 @@ home:
   b08_photo: /assets/images/37220ca62dcb77.jpg
   b09_photo: /assets/images/bc257de7acab10.jpg
   b12_photo: /assets/images/6a863e6810d34f.jpg
-  item_15: <h2 class="ta-center">Suivez nos aventures</h2>
+  item_15: >-
+    <h2 class="ta-center" style="font-size:clamp(2rem, 3.4vw, 2.9rem);
+    line-height:1.15; margin:0;"><span class="accent">Nos dernières
+    missions</span></h2>
+
+    <p class="ta-center" style="font-size:1rem; color:#39343D; margin:10px 0
+    0;">Retrouvez nos actualités sur <a
+    href="https://www.linkedin.com/company/blabla-korea" target="_blank"
+    rel="noopener" style="color:#A25379; font-weight:600;
+    text-decoration:underline; text-underline-offset:3px;">LinkedIn</a></p>
   b16_photo: /assets/images/b2efcd90676044.jpg
   b16_alt: >-
     Visite de l'entreprise coréenne à Paris - excursion à la ferme de Gally près
