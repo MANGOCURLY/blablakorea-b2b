@@ -165,7 +165,41 @@ about:
     et comment formuler les choses pour que chacun se comprenne vraiment.</p>
   item_12: <h4>Jonghyuk Lee</h4>
   item_23: <h2><span>À propos de notre projet</span></h2>
-  item_24: "<p class=\"ta-justify\">Nous avons chacun vécu dans le pays de l&#x27;autre. Jonghyuk en France, Jeanne en Corée. Au fil de ces années, nous avons tous les deux touché du doigt la même réalité : la langue bloque, mais la culture isole encore plus. Ne pas savoir à qui s&#x27;adresser, comment formuler une demande, quels outils utiliser, quels codes respecter : ce sont notamment ces difficultés là qui poussent certains à abandonner leurs projets.</p><p>C&#x27;est de cette expérience commune qu&#x27;est né Blabla Korea. Nous nous positionnons comme : une personne ressource à vos côtés, quelle que soit la nature de votre projet avec la Corée. Nous intervenons là où la barrière se dresse.</p><p class=\"ta-justify\">Notre force\_? Une connaissance intime des deux cultures et une <span><strong>complémentarité </strong></span>qui nous permet de couvrir ensemble ce qu&#x27;aucun de nous deux ne pourrait faire seul.</p><p class=\"ta-justify\">Notre mot d&#x27;ordre, c&#x27;est l&#x27;<span><strong>échange</strong></span>. Avant toute chose, nous prenons le temps de comprendre votre projet et de vous écouter vraiment. Parce qu&#x27;un bon accompagnement commence par une <span><strong>conversation </strong></span>et que chaque projet mérite une <span><strong>réponse sur mesure.</strong></span></p>"
+  item_24: >-
+    <p style="font-size:1.2rem; line-height:1.6; margin:18px 0 28px;
+    max-width:42em;">Nous avons chacun vécu dans le pays de l'autre, Jonghyuk en
+    France et Jeanne en Corée. Nous y avons appris la même chose : <strong>la
+    langue freine un projet, mais la culture peut l'arrêter net.</strong></p>
+
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,
+    minmax(220px, 1fr)); gap:16px; margin:0 0 32px;">
+      <div style="background:#F7EAF0; border-radius:16px; padding:22px;">
+        <p style="margin:0 0 8px; font-weight:600; color:#3D0022;">Qui contacter ?</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55;">Les bons interlocuteurs ne sont pas toujours ceux qu'on trouve en premier, ni dans les annuaires.</p>
+      </div>
+      <div style="background:#F7EAF0; border-radius:16px; padding:22px;">
+        <p style="margin:0 0 8px; font-weight:600; color:#3D0022;">Comment se présenter ?</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55;">Une première approche mal formulée peut fermer une porte avant même le premier rendez-vous.</p>
+      </div>
+      <div style="background:#F7EAF0; border-radius:16px; padding:22px;">
+        <p style="margin:0 0 8px; font-weight:600; color:#3D0022;">Avec quels outils ?</p>
+        <p style="margin:0; font-size:0.95rem; line-height:1.55;">En Corée, on cherche sur Naver et on échange sur KakaoTalk. En France, c'est Google et l'e-mail.</p>
+      </div>
+    </div>
+
+
+    <div style="border-left:3px solid #A25379; padding:6px 0 6px 22px; margin:0
+    0 22px;">
+      <p style="margin:0; font-family:'Libre Baskerville', serif; font-style:italic; font-size:1.25rem; line-height:1.5; color:#3D0022;">Chez nous, le « blabla », c'est la conversation qui ouvre la porte. Tout commence par un échange pour comprendre votre projet.</p>
+    </div>
+
+
+    <p style="line-height:1.65; margin:0;">Ensuite, nous agissons. C'est ce que
+    nous avons fait au <strong>SILMO</strong> et au <strong>SIAL Paris</strong>
+    aux côtés d'exposants coréens, et pour une <strong>délégation
+    institutionnelle coréenne</strong> en voyage d'étude en France : comprendre
+    ce que chacun attend, puis trouver les bons interlocuteurs.</p>
   b25_photo: /assets/images/b514d03c583279.jpg
   b25_alt: Pont suspendu de Pohang sur lequel des gens sont en train de marcher.
   item_26: >-
