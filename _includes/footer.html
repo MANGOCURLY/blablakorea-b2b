@@ -12,6 +12,8 @@ footer.bkf{display:block;background:#3D0022;color:#F7EAF0;font-family:'Poppins',
 .bkf li+li{margin-top:8px;}
 .bkf-bas{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;margin-top:48px;padding-top:22px;border-top:1px solid rgba(247,234,240,0.2);font-size:0.82rem;opacity:0.8;}
 .bkf-bas p{margin:0;}
+.bkf .bkf-reseau{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-top:20px;border-radius:50%;border:1.5px solid rgba(247,234,240,0.5);font-weight:600;font-size:1rem;line-height:1;color:#fff;transition:all .2s ease;}
+.bkf .bkf-reseau:hover{background:#fff;color:#3D0022;border-color:#fff;}
 .bkf-liens{display:flex;flex-wrap:wrap;gap:8px 20px;}
 @media (max-width:760px){
   footer.bkf{padding:48px 0 24px;}
@@ -24,6 +26,7 @@ footer.bkf{display:block;background:#3D0022;color:#F7EAF0;font-family:'Poppins',
       <div>
         <a class="brand bkf-brand" href="{{ base }}">{{ t.common.brand | escape }}</a>
         <p class="bkf-accroche">{% if page.lang == 'en' %}A French-Korean duo for your projects between France and South Korea.{% elsif page.lang == 'ko' %}프랑스와 한국을 잇는 한불 듀오, 여러분의 비즈니스를 함께합니다.{% else %}Un duo franco-coréen pour vos projets entre la France et la Corée du Sud.{% endif %}</p>
+        <a class="bkf-reseau" href="https://www.linkedin.com/company/blabla-korea" target="_blank" rel="noopener" aria-label="{{ t.common.linkedin | escape }}">in</a>
       </div>
       <div>
         <p class="bkf-titre">{% if page.lang == 'ko' %}메뉴{% else %}Navigation{% endif %}</p>
@@ -38,7 +41,6 @@ footer.bkf{display:block;background:#3D0022;color:#F7EAF0;font-family:'Poppins',
         <p class="bkf-titre">{% if page.lang == 'ko' %}연락처{% else %}Contact{% endif %}</p>
         <ul>
           <li><a href="mailto:contact@blablakorea.com">contact@blablakorea.com</a></li>
-          <li><a class="social" href="https://www.linkedin.com/company/blabla-korea" target="_blank" rel="noopener">{{ t.common.linkedin | escape }}</a></li>
           <li>{% if page.lang == 'en' %}French, English, Korean{% elsif page.lang == 'ko' %}프랑스어, 영어, 한국어{% else %}Français, anglais, coréen{% endif %}</li>
         </ul>
       </div>
