@@ -4,7 +4,7 @@
   {% assign seo_key = page.key %}
 {% endif %}
 {% assign metadata = t.seo[seo_key] %}
-{% assign heading = metadata.title | default: page.title %}
+{% assign heading = page.title | default: metadata.title %}
 {% if heading == nil or heading == empty %}
   {% if page.key == 'blog' %}{% assign heading = t.common.blog %}{% else %}{% assign heading = t[page.key].title %}{% endif %}
 {% endif %}
@@ -16,6 +16,9 @@
     {% if alternate_page.key == page.key and alternate_page.lang %}
       {% unless alternate_page.lang == 'ko' and ko_title == empty %}
 <link rel="alternate" hreflang="{{ alternate_page.lang }}" href="{{ alternate_page.url | absolute_url | escape }}">
+        {% if alternate_page.lang == 'fr' %}
+<link rel="alternate" hreflang="x-default" href="{{ alternate_page.url | absolute_url | escape }}">
+        {% endif %}
       {% endunless %}
     {% endif %}
   {% endfor %}
@@ -24,19 +27,19 @@
 <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
 <meta property="og:title" content="{{ heading | escape }}">
 <meta property="og:site_name" content="{{ t.common.brand | escape }}">
+<meta property="og:locale" content="{% if page.lang == 'en' %}en_GB{% elsif page.lang == 'ko' %}ko_KR{% else %}fr_FR{% endif %}">
 <meta name="twitter:title" content="{{ heading | escape }}">
-{% assign description = metadata.description | default: '' | strip %}
+{% assign description = page.description | default: metadata.description | default: '' | strip %}
 {% if description != empty %}
 <meta name="description" content="{{ description | escape }}">
 <meta property="og:description" content="{{ description | escape }}">
 <meta name="twitter:description" content="{{ description | escape }}">
 {% endif %}
-{% assign share_image = metadata.image | default: '' | strip %}
-{% if share_image != empty %}
+{% assign share_image = page.image | default: metadata.image | default: '/assets/images/903a14d3fa7edd.jpg' | strip %}
 <meta property="og:image" content="{{ share_image | absolute_url | escape }}">
 <meta name="twitter:image" content="{{ share_image | absolute_url | escape }}">
 <meta name="twitter:card" content="summary_large_image">
-{% else %}
-<meta name="twitter:card" content="summary">
-{% endif %}
 {% endunless %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Blabla Korea","url":"{{ '/' | absolute_url }}","email":"contact@blablakorea.com","sameAs":["https://www.linkedin.com/company/blabla-korea"]}
+</script>
