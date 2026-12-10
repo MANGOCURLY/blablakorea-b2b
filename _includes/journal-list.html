@@ -1,11 +1,40 @@
-<section class="story journal-list"><h1>{{ t.common.blog | escape }}</h1>
-{% assign cid = "articles_" | append: page.lang %}{% assign articles = site[cid] | sort: "date" | reverse %}
-<div class="journal-cards">{% for article in articles %}
-  {% assign card_key = article.url | split: '/' | last | replace: '-', '_' %}
-  {% assign card_image = t.seo[card_key].image | default: '' %}
-  <article class="journal-card">
-    {% if card_image != empty %}<a href="{{ article.url | relative_url }}" aria-label="{{ article.title | escape }}"><img src="{{ card_image | relative_url | escape }}" alt="" loading="lazy"></a>{% endif %}
-    <time datetime="{{ article.date | date_to_xmlschema }}">{{ article.date | date: "%d/%m/%Y" }}</time>
-    <h2><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></h2>
-  </article>
-{% endfor %}</div></section>
+<style>
+.bkj{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);max-width:1140px;margin:0 auto;padding:56px 24px 88px;}
+.bkj *{box-sizing:border-box;}
+.bkj-sur{margin:0 0 12px;font-size:0.8rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--rose);}
+.bkj h1{margin:0;font-family:'Libre Baskerville',serif;font-weight:400;color:var(--bordeaux);font-size:clamp(2.2rem,3.6vw,2.8rem);line-height:1.2;}
+.bkj-intro{margin:14px 0 0;max-width:620px;font-size:1.05rem;line-height:1.7;}
+.bkj-cartes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px;}
+.bkj-carte{display:flex;flex-direction:column;}
+.bkj-image{display:block;text-decoration:none;border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:var(--pale);}
+.bkj-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease;}
+.bkj-carte:hover .bkj-image img{transform:scale(1.04);}
+.bkj-vide{display:flex;align-items:center;justify-content:center;height:100%;font-family:'Libre Baskerville',serif;color:var(--rose);font-size:1.2rem;}
+.bkj-carte time{display:block;margin-top:18px;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--rose);}
+.bkj-carte h2{margin:8px 0 0;font-family:'Libre Baskerville',serif;font-weight:400;font-size:1.25rem;line-height:1.4;text-align:left;}
+.bkj-carte h2 a{color:var(--bordeaux);text-decoration:none;}
+.bkj-carte h2 a:hover{color:var(--rose);}
+.bkj-resume{margin:10px 0 0;font-size:0.93rem;line-height:1.65;}
+.bkj-lire{margin-top:12px;font-size:0.88rem;font-weight:500;color:var(--rose);text-decoration:none;}
+.bkj-lire:hover{text-decoration:underline;}
+@media (max-width:960px){.bkj-cartes{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.bkj{padding:28px 20px 64px;}.bkj-cartes{grid-template-columns:1fr;gap:36px;margin-top:32px;}}
+@media (prefers-reduced-motion:reduce){.bkj *{transition:none !important;}}
+</style>
+<section class="bkj">
+  <p class="bkj-sur">{% if page.lang == 'ko' %}블로그{% else %}Blog{% endif %}</p>
+  <h1>{{ t.common.blog | escape }}</h1>
+  <p class="bkj-intro">{% if page.lang == 'en' %}Our news, field reports and advice for doing business between France and South Korea.{% elsif page.lang == 'ko' %}프랑스와 한국 사이의 비즈니스를 위한 소식, 현장 이야기, 실용적인 팁을 전합니다.{% else %}Nos actualités, retours de terrain et conseils pour faire des affaires entre la France et la Corée du Sud.{% endif %}</p>
+  {% assign cid = "articles_" | append: page.lang %}{% assign articles = site[cid] | sort: "date" | reverse %}
+  <div class="bkj-cartes">{% for article in articles %}
+    {% assign card_key = article.url | split: '/' | last | replace: '-', '_' %}
+    {% assign card_image = t.seo[card_key].image | default: '' %}
+    <article class="bkj-carte">
+      <a class="bkj-image" href="{{ article.url | relative_url }}" aria-label="{{ article.title | escape }}">{% if card_image != empty %}<img src="{{ card_image | relative_url | escape }}" alt="" loading="lazy">{% else %}<span class="bkj-vide">Blabla Korea</span>{% endif %}</a>
+      <time datetime="{{ article.date | date_to_xmlschema }}">{{ article.date | date: "%d/%m/%Y" }}</time>
+      <h2><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></h2>
+      {% assign resume = article.excerpt | strip_html | strip_newlines | truncatewords: 24 %}{% if resume != empty %}<p class="bkj-resume">{{ resume }}</p>{% endif %}
+      <a class="bkj-lire" href="{{ article.url | relative_url }}">{% if page.lang == 'en' %}Read the article →{% elsif page.lang == 'ko' %}글 읽기 →{% else %}Lire l'article →{% endif %}</a>
+    </article>
+  {% endfor %}</div>
+</section>
