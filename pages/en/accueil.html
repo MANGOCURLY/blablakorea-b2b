@@ -1,266 +1,185 @@
----
-title: Your French-Korean Duo for Success in Korea
-layout: default
-lang: en
-key: home
-permalink: /en/
----
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
-.bkb{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
-.bkb *{box-sizing:border-box;}
-.bkb h1,.bkb h2,.bkb h3{font-family:'Libre Baskerville',serif;color:var(--bordeaux);font-weight:400;line-height:1.3;}
-:where(.bkb) :where(h1,h2,h3,p,ul){margin:0;}
-.bkb a{color:inherit;}
-.bkb strong{color:var(--bordeaux);font-weight:600;}
-.bkb-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
-.bkb-section{padding:88px 0;}
-.bkb-pale{background:var(--pale);}
-.bkb-sur{font-size:0.8rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--rose);margin-bottom:12px !important;}
-.bkb-entete{text-align:center;max-width:680px;margin:0 auto 48px;}
-.bkb-entete h2{font-size:clamp(1.8rem,3.2vw,2.5rem);}
-.bkb-entete p:not(.bkb-sur){margin-top:14px;font-size:1.05rem;}
-.bkb-btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:500;font-size:0.95rem;text-decoration:none;text-align:center;transition:all .2s ease;}
-.bkb-btn-plein{background:var(--rose);color:#fff !important;border:1.5px solid var(--rose);}
-.bkb-btn-plein:hover{background:var(--bordeaux);border-color:var(--bordeaux);}
-.bkb-btn-vide{background:transparent;color:var(--bordeaux) !important;border:1.5px solid var(--bordeaux);}
-.bkb-btn-vide:hover{background:var(--bordeaux);color:#fff !important;}
-.bkb-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;}
-.bkb-centre{text-align:center;margin-top:44px;}
+.bkc{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
+.bkc *{box-sizing:border-box;}
+.bkc h1,.bkc h2,.bkc h3{font-family:'Libre Baskerville',serif;color:var(--bordeaux);font-weight:400;line-height:1.3;}
+:where(.bkc) :where(h1,h2,h3){margin:0;}
+:where(.bkc) :where(p){margin:0;}
+.bkc a{color:inherit;text-decoration:none;}
+.bkc-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+.bkc-section{padding:88px 0;}
+.bkc-pale{background:var(--pale);}
+.bkc-btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:500;font-size:0.95rem;text-align:center;transition:all .2s ease;}
+.bkc-btn-plein{background:var(--rose);color:#fff !important;border:1.5px solid var(--rose);}
+.bkc-btn-plein:hover{background:var(--bordeaux);border-color:var(--bordeaux);}
+.bkc-btn-vide{background:transparent;color:var(--bordeaux) !important;border:1.5px solid var(--bordeaux);}
+.bkc-btn-vide:hover{background:var(--bordeaux);color:#fff !important;}
+.bkc-btns{display:flex;flex-wrap:wrap;gap:12px;}
+.bkc-entete{text-align:center;max-width:640px;margin:0 auto 48px;}
+.bkc-entete h2{font-size:clamp(1.8rem,3.2vw,2.5rem);}
+.bkc-entete p{margin-top:12px;font-size:1.05rem;}
+.bkc-centre{text-align:center;margin-top:36px;}
 
 /* Introduction */
-.bkb-hero{padding:56px 0 88px;overflow:hidden;}
-.bkb-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
-.bkb-hero h1{font-size:clamp(2.2rem,3.6vw,2.8rem);}
-.bkb-intro{margin-top:24px;}
-.bkb-intro p+p{margin-top:14px;}
-.bkb-duo{position:relative;width:100%;max-width:540px;aspect-ratio:1/1;margin:0 auto;}
-.bkb-duo::before{content:"";position:absolute;inset:8% 6%;border-radius:50%;background:var(--pale);}
-.bkb-bulle{position:absolute;width:58%;margin:0;animation:bkb-flotte 7s ease-in-out infinite;}
-.bkb-bulle img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;border:8px solid #fff;box-shadow:0 18px 40px rgba(61,0,34,0.18);transition:transform .5s ease;}
-.bkb-bulle:first-child{left:0;top:2%;}
-.bkb-bulle:first-child img{object-position:80% 30%;}
-.bkb-bulle:last-child{right:0;bottom:2%;animation-delay:-3.5s;}
-.bkb-bulle:last-child img{object-position:45% 30%;}
-.bkb-bulle:hover img{transform:scale(1.04);}
-.bkb-bulle figcaption{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);background:#fff;border-radius:999px;padding:7px 16px;font-size:0.82rem;white-space:nowrap;color:var(--bordeaux);box-shadow:0 6px 18px rgba(61,0,34,0.12);}
-.bkb-bulle:first-child figcaption{bottom:auto;top:-6px;}
-.bkb-bulle figcaption span{color:var(--rose);}
-@keyframes bkb-flotte{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+.bkc-hero{padding:56px 0 88px;}
+.bkc-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.bkc-hero h1{font-size:clamp(2.3rem,4.6vw,3.6rem);line-height:1.12;margin:0 0 28px;}
+.bkc-accroche{font-family:'Libre Baskerville',serif;font-size:clamp(1.15rem,1.8vw,1.35rem);line-height:1.55;color:var(--bordeaux);}
+.bkc-accroche strong{color:var(--rose);font-weight:400;font-style:italic;}
+.bkc-suite{margin-top:16px !important;font-size:1rem;}
+.bkc-suite strong{color:var(--rose);font-weight:600;}
+.bkc-hero .bkc-btns{margin-top:32px;}
+.bkc-photo{position:relative;}
+.bkc-photo img{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:28px;display:block;}
+.bkc-pastille{position:absolute;left:-24px;bottom:28px;background:#fff;border-radius:18px;padding:14px 20px;box-shadow:0 12px 32px rgba(61,0,34,0.14);}
+.bkc-pastille strong{display:block;font-family:'Libre Baskerville',serif;font-weight:400;font-size:1.7rem;color:var(--rose);line-height:1.1;}
+.bkc-pastille span{font-size:0.82rem;}
 
-/* Cartes */
-.bkb-grille{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
-.bkb-grille-2{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
-.bkb-carte{background:#fff;border-radius:24px;padding:36px;transition:transform .25s ease,box-shadow .25s ease;}
-.bkb-carte:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(61,0,34,0.08);}
-.bkb-pale-carte{background:var(--pale);}
-.bkb-carte h3{font-size:1.25rem;margin-bottom:10px !important;}
-.bkb-carte p{font-size:0.95rem;}
+/* Classes */
+.bkc-cartes{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+.bkc-carte{display:block;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 8px 28px rgba(61,0,34,0.08);transition:transform .25s ease,box-shadow .25s ease;}
+.bkc-carte:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(61,0,34,0.14);}
+.bkc-carte img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;}
+.bkc-carte-texte{padding:26px 28px 30px;}
+.bkc-carte h3{font-size:1.45rem;margin:0 0 6px;}
+.bkc-carte p{font-size:0.95rem;}
+.bkc-carte-lien{display:inline-block;margin-top:16px;color:var(--rose);font-weight:500;}
+.bkc-test{margin-top:28px;background:var(--bordeaux);border-radius:24px;padding:28px 36px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;color:#F7EAF0;}
+.bkc-test p{font-family:'Libre Baskerville',serif;font-size:1.2rem;color:#fff;}
+.bkc-test .bkc-btn-plein:hover{background:#fff;color:var(--bordeaux) !important;border-color:#fff;}
 
-/* Profils */
-.bkb-profil-tete{display:flex;align-items:center;gap:18px;margin-bottom:20px;}
-.bkb-profil-tete img{width:76px;height:76px;object-fit:cover;border-radius:18px;background:var(--pale);flex-shrink:0;}
-.bkb-profil-tete h3{margin-bottom:4px !important;}
-.bkb-role{font-size:0.78rem !important;letter-spacing:0.1em;text-transform:uppercase;color:var(--rose);line-height:1.5;}
-.bkb-profil p+p{margin-top:12px;}
-
-/* Citation */
-.bkb-citation{background:var(--bordeaux);border-radius:24px;padding:36px 40px;margin-top:24px;}
-.bkb-citation p{color:#fff;}
-.bkb-citation p:first-child{font-family:'Libre Baskerville',serif;font-size:1.35rem;line-height:1.5;}
-.bkb-citation p+p{margin-top:10px;color:var(--pale);font-size:0.95rem;}
-.bkb-citation span{color:#E2B6CB;}
-
-/* Bandeau */
-.bkb-bandeau{position:relative;border-radius:24px;overflow:hidden;min-height:380px;display:flex;align-items:center;justify-content:center;padding:24px;}
-.bkb-bandeau>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
-.bkb-bandeau-boite{position:relative;background:rgba(255,255,255,0.92);border-radius:24px;padding:36px 44px;max-width:620px;text-align:center;}
-.bkb-bandeau-boite h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:12px !important;}
-
-/* Réalisations */
-.bkb-etiquette{font-size:0.8rem !important;letter-spacing:0.15em;text-transform:uppercase;font-weight:600;color:var(--rose);margin-bottom:20px !important;}
-.bkb-item+.bkb-item{margin-top:18px;padding-top:18px;border-top:1px solid var(--trait);}
-.bkb-item strong{display:block;font-weight:500;}
-.bkb-item span{font-size:0.92rem;}
-
-/* Contact */
-.bkb-contact{display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:start;background:#fff;border-radius:24px;padding:48px;}
-.bkb-contact h2{font-size:clamp(1.8rem,3.2vw,2.4rem);margin-bottom:16px !important;}
-.bkb-contact a:not(.bkb-btn){color:var(--rose);font-weight:500;}
-.bkb-pastille{display:inline-block;margin-top:20px;padding:8px 16px;border-radius:999px;background:var(--pale);color:var(--rose);font-size:0.88rem;font-weight:500;}
+/* Reviews */
+.bkr-une{display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:end;margin-bottom:32px;}
+.bkr-une img{width:100%;display:block;}
+.bkr-vedette{background:var(--bordeaux);border-radius:24px;padding:40px 44px;color:#F7EAF0;margin-bottom:40px;}
+.bkr-vedette .bkr-texte{font-family:'Libre Baskerville',serif;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.5;color:#fff;}
+.bkr-vedette .bkr-qui{margin-top:20px;font-size:0.9rem;}
+.bkr-etoiles{color:#E9B8CF;letter-spacing:3px;margin-right:10px;}
+.bkr-grille{columns:3 260px;column-gap:20px;}
+.bkr-carte{break-inside:avoid;background:var(--pale);border-radius:20px;padding:26px;margin:0 0 20px;}
+.bkr-carte .bkr-etoiles{color:var(--rose);display:block;margin-bottom:10px;}
+.bkr-carte p{font-size:0.93rem;line-height:1.65;}
+.bkr-auteur{display:flex;align-items:center;gap:12px;margin-top:16px;padding-top:14px;border-top:1px solid var(--trait);font-size:0.82rem;}
+.bkr-ini{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--rose);display:flex;align-items:center;justify-content:center;font-family:'Libre Baskerville',serif;flex-shrink:0;}
+.bkr-auteur strong{display:block;color:var(--bordeaux);font-weight:500;font-size:0.9rem;}
 
 @media (max-width:860px){
-  .bkb-section{padding:64px 0;}
-  .bkb-hero{padding:28px 0 64px;}
-  .bkb-hero-grid,.bkb-grille,.bkb-grille-2,.bkb-contact{grid-template-columns:1fr;gap:28px;}
-  .bkb-duo{order:-1;max-width:360px;}
-  .bkb-carte{padding:28px;}
-  .bkb-contact{padding:28px;}
-  .bkb-citation{padding:28px;}
-  .bkb-bandeau{min-height:300px;}
-  .bkb-bandeau-boite{padding:28px 24px;}
-  .bkb-btns .bkb-btn{flex:1 1 100%;}
-  .bkb-entete{margin-bottom:32px;}
+  .bkc-section{padding:64px 0;}
+  .bkc-hero{padding:24px 0 64px;}
+  .bkc-hero-grid,.bkc-cartes{grid-template-columns:1fr;gap:28px;}
+  .bkc-photo{order:-1;}
+  .bkc-photo img{aspect-ratio:4/3.4;}
+  .bkc-pastille{left:14px;bottom:14px;padding:10px 16px;}
+  .bkc-pastille strong{font-size:1.35rem;}
+  .bkc-btns .bkc-btn{flex:1 1 100%;}
+  .bkc-test{padding:24px;text-align:center;justify-content:center;}
+  .bkc-test .bkc-btn{width:100%;}
+  .bkr-une{grid-template-columns:1fr;gap:0;}
+  .bkr-une img{max-width:180px;margin:0 auto;}
+  .bkr-vedette{padding:28px 24px;margin-bottom:24px;}
+  .bkr-grille{columns:auto;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;}
+  .bkr-carte{flex:0 0 82%;margin:0;scroll-snap-align:center;}
 }
-@media (prefers-reduced-motion:reduce){.bkb *{transition:none !important;animation:none !important;}}
-/* Filigrane cartes France et Corée */
-.bkb-duo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 540'%3E%3Cg fill='%23A25379' fill-opacity='.09' stroke='%23A25379' stroke-opacity='.38' stroke-width='1.3' stroke-linejoin='round'%3E%3Cpath transform='translate%2812 322%29' d='M198.9,171.7L198.5,174.4L198.8,175.3L199.3,175.9L199.5,176.5L200,183.9L199.8,184.5L198.1,187.4L197.8,188.3L197.7,191.9L197.4,192.9L196.8,193.9L195.7,197.0L194.8,198.4L192.2,196.7L190.7,196.0L190.0,195.2L189.5,194.6L189.8,193.9L190.5,193.1L190.6,192.5L189.0,191.8L188.2,191.4L188.2,190.6L188.8,189.3L188.5,188.3L187.6,188.4L186.9,188.2L186.8,187.7L187.3,187.0L188.0,186.1L188.0,185.1L187.2,184.7L186.4,183.9L186.1,182.8L186.7,182.0L187.6,181.5L187.0,180.4L186.5,180.4L186.1,180.2L186.4,179.6L187.1,178.8L188.2,176.5L189.6,175.4L192.1,174.7L192.8,174.4L193.4,173.6L194.1,173.0L194.9,173.1L195.7,173.4L196.2,173.8L196.6,173.4L196.9,172.4L196.7,171.5L196.8,169.0L197.2,167.6L198.0,167.5L198.6,168.3L198.6,169.0L198.8,170.6ZM172.8,76.7L171.1,77.6L170.8,78.4L170.1,79.5L169.0,80.0L168.0,80.1L167.1,80.0L166.6,79.5L166.6,79.1L166.2,78.8L165.0,78.8L163.8,79.6L162.8,80.8L163.1,81.5L164.0,81.6L164.2,81.9L164.2,82.3L163.9,82.7L163.6,83.4L161.7,85.5L159.9,87.7L159.6,88.3L159.0,88.8L156.7,89.9L156.4,90.4L156.2,92.3L156.0,93.9L154.2,95.3L152.5,96.8L152.1,97.7L151.8,98.7L151.2,99.9L151.1,100.5L152.0,101.5L151.9,102.4L151.6,103.5L150.8,104.4L149.9,104.8L149.9,106.1L150.4,106.3L151.5,106.2L153.1,105.3L154.1,104.1L153.5,103.0L153.4,102.7L153.5,102.5L154.8,101.2L156.2,100.5L158.4,100.4L160.9,100.8L161.1,100.9L161.0,101.7L161.2,102.8L161.7,103.6L161.1,105.9L161.5,106.5L162.2,107.4L162.8,108.1L163.6,108.8L164.3,110.0L164.5,110.6L163.4,111.8L161.5,112.9L161.3,113.6L161.3,114.4L161.5,115.0L162.6,115.8L163.7,117.6L164.4,119.2L166.0,120.7L166.4,121.2L166.3,121.5L165.9,122.2L165.4,124.4L164.7,124.7L164.0,124.9L162.0,126.4L161.2,126.2L159.9,126.3L159.1,126.8L159.1,127.7L159.9,128.7L160.4,129.6L160.6,130.7L161.5,131.4L162.7,131.9L163.4,131.9L163.8,132.2L164.1,132.5L164.6,134.7L164.3,135.2L163.7,135.5L163.3,136.4L162.5,137.7L162.0,138.7L162.5,139.7L162.7,140.3L162.5,141.1L162.8,142.1L163.8,143.2L166.3,144.8L168.7,146.0L169.4,146.2L172.6,145.4L173.1,145.5L173.5,146.4L173.7,147.1L173.3,148.0L172.5,149.4L171.5,150.4L171.0,151.3L171.1,152.1L171.1,153.2L170.4,153.5L170.3,153.3L170.0,153.1L169.8,153.2L169.6,153.5L169.5,153.9L167.9,154.6L166.8,155.3L162.3,159.5L160.3,160.8L159.9,161.5L159.5,162.9L158.3,164.1L157.2,164.7L154.5,165.3L151.9,166.6L150.7,166.0L147.6,166.1L145.7,164.5L142.0,163.6L140.8,161.3L139.1,161.2L138.0,161.3L137.3,160.9L137.1,160.2L137.1,159.4L136.0,159.8L135.1,159.8L134.5,160.1L134.1,160.4L133.6,160.2L133.3,160.3L133.4,160.7L132.3,160.8L131.1,160.5L128.0,159.4L127.6,159.2L125.5,158.8L124.6,158.3L123.9,157.1L123.4,156.8L123.1,156.6L121.1,157.1L120.4,158.0L119.3,159.1L112.0,164.3L110.6,166.4L109.1,169.6L109.0,171.0L109.6,175.7L111.1,178.2L111.3,178.8L110.5,178.8L109.1,178.5L107.9,178.1L106.9,178.3L105.8,178.8L104.9,179.1L104.2,179.2L103.7,179.5L103.5,180.1L103.5,180.5L102.3,180.4L99.6,179.5L97.2,178.9L95.8,179.6L94.8,180.2L94.2,180.1L93.7,179.5L93.4,178.8L92.4,178.3L90.3,177.4L90.4,177.0L90.8,176.4L90.8,176.0L90.3,175.5L88.4,174.9L87.5,174.8L86.9,175.2L86.4,175.7L85.3,173.8L84.5,173.5L83.3,173.4L82.0,172.9L80.6,172.2L77.1,171.0L76.2,170.9L75.8,171.1L75.6,171.8L75.4,173.6L75.3,173.9L73.7,173.9L71.7,173.7L70.8,173.8L70.0,173.8L69.2,173.3L65.9,173.9L65.3,173.6L64.5,172.7L63.6,172.0L62.9,171.7L62.3,171.3L61.7,171.2L60.9,171.6L59.7,171.8L58.8,171.7L58.3,171.8L56.1,169.7L55.8,169.1L54.7,168.9L53.4,168.9L50.0,167.6L48.5,166.8L48.3,166.4L48.3,166.0L48.0,166.1L47.6,166.7L47.3,167.2L47.0,167.3L46.5,167.3L46.1,167.0L45.8,166.6L46.1,165.9L46.6,165.1L46.8,164.2L46.8,163.4L45.9,162.8L44.7,162.6L43.8,162.5L42.5,162.1L41.9,161.7L41.4,160.8L41.4,160.1L43.7,159.6L45.7,157.1L47.7,148.3L49.1,137.8L50.1,135.8L51.4,135.2L50.3,133.8L49.7,134.5L49.4,135.3L49.1,135.7L49.8,125.9L50.4,122.3L51.3,118.5L53.3,120.0L54.9,121.5L55.8,122.9L56.8,127.3L57.6,128.2L58.8,129.1L58.3,128.1L57.5,127.3L56.2,121.5L55.4,119.8L54.2,118.4L50.1,115.5L49.7,114.9L49.5,113.8L50.9,113.8L52.1,114.4L51.9,113.7L51.5,113.1L51.0,110.7L50.6,105.1L50.6,104.1L50.4,102.9L49.1,102.6L48.1,102.6L47.0,102.1L41.5,98.8L39.6,95.3L37.7,92.8L37.2,91.6L37.3,90.5L38.3,88.1L37.4,86.6L36.5,86.3L35.8,85.5L36.5,84.3L37.0,83.5L38.1,83.3L39.6,83.5L41.0,84.3L42.1,84.4L38.9,82.5L33.6,83.2L32.4,82.9L31.5,82.5L31.1,81.0L31.9,80.4L32.5,79.2L31.8,78.4L30.8,78.0L29.2,78.1L27.8,78.3L27.4,77.8L28.3,76.5L27.5,76.0L26.5,76.2L25.0,76.5L23.6,76.1L22.3,74.6L21.5,74.6L20.9,74.8L20.0,74.2L19.0,74.0L18.4,74.2L17.5,73.3L12.0,71.6L9.6,71.4L7.4,72.2L6.2,71.9L5.3,70.7L4.6,68.9L1.1,67.4L1.8,66.4L3.4,66.2L5.3,65.5L6.0,64.7L4.5,63.6L3.4,63.4L3.0,63.0L2.5,62.1L3.2,61.7L3.6,61.9L4.9,62.1L7.2,61.9L6.4,60.9L5.5,60.7L5.1,60.5L3.3,60.4L2.4,60.7L0.6,60.6L0.1,59.6L0,58.8L0.5,56.9L3.2,55.2L9.8,53.3L12.6,53.6L14.6,53.3L16.9,52.1L18.0,51.1L21.3,50.5L24.5,51.6L27.5,55.6L28.9,56.9L32.3,54.6L37.4,54.6L38.5,56.0L38.9,54.9L39.8,53.5L40.6,54.1L41.0,54.9L46.4,54.7L47.2,54.5L45.8,53.5L44.6,51.3L44.4,42.8L42.8,40.4L41.1,36.6L40.3,34.4L40.3,33.6L40.5,32.5L42.6,32.5L44.3,32.8L47.4,31.9L48.9,32.5L48.8,34.3L49.2,36.5L49.8,37.6L50.5,38.8L53.1,38.7L55.8,39.4L59.2,39.5L64.2,40.8L66.3,40.0L68.3,38.5L72.3,37.5L72.6,37.0L70.4,37.2L68.2,36.2L68.0,35.2L68.2,34.2L69.0,32.1L75.1,28.6L79.4,27.5L83.8,25.7L86.1,23.7L87.6,21.1L88.1,20.6L88.7,20.1L88.1,19.2L88.5,9.4L89.0,7.7L89.8,6.2L91.2,5.1L93.2,3.9L100.6,2.2L101.7,1.5L101.9,2.5L102.4,3.9L102.8,4.6L102.5,5.6L102.7,6.4L103.7,7.8L105.0,9.2L106.1,10.0L106.5,9.9L107.3,9.7L108.7,8.8L109.9,8.5L110.5,9.2L110.9,9.6L111.6,11.1L111.8,12.7L112.2,14.0L112.8,14.5L115.0,14.7L116.7,15.2L117.1,15.6L117.7,18.5L118.0,18.9L118.4,18.6L118.8,18.1L119.4,18.1L120.3,18.2L121.7,18.3L123.0,18.6L124.8,20.3L124.7,20.8L124.4,21.7L124.2,22.5L124.5,22.8L125.0,23.5L124.9,24.5L124.4,25.1L124.3,25.6L124.3,26.0L124.4,26.2L124.8,26.5L127.5,26.8L129.9,26.5L131.5,25.5L131.8,24.6L132.2,23.5L133.1,22.6L133.8,22.3L134.4,22.6L133.4,26.5L134.1,27.5L134.2,28.9L134.5,30.2L135.3,30.2L136.4,30.4L137.1,30.9L138.0,31.6L139.3,32.4L140.2,32.6L140.5,33.2L141.3,33.9L142.4,35.2L143.4,36.2L143.9,36.2L144.8,35.8L146.2,35.6L147.3,35.6L147.8,36.3L148.9,36.6L149.3,36.9L149.7,37.4L150.4,37.6L151.3,37.4L151.9,36.7L152.8,36.4L153.6,36.5L154.1,36.9L155.1,37.4L155.6,37.3L156.7,37.7L157.8,38.7L158.2,39.7L158.3,40.3L158.8,40.9L160.5,43.7L161.1,43.8L161.7,43.4L162.1,42.8L162.7,42.7L163.6,42.9L164.2,43.3L164.5,44.5L164.7,44.7L165.2,44.5L165.9,44.4L167.0,44.7L168.6,44.4L169.9,43.8L170.5,43.9L171.6,45.3L172.8,45.8L175.4,46.2L178.2,46.9L179.3,47.4L180.1,47.7L180.2,49.5L179.9,49.8L177.1,53.5L176.0,54.8L175.4,56.7L174.9,59.6L174.1,62.3L172.8,64.9L172.4,66.9L172.7,68.1L172.5,70.2L171.8,72.9L171.6,75.0L172.1,76.4ZM50.0,111.1L49.5,112.8L48.6,111.2L47.3,109.8L47.1,108.5L47.1,108.2L48.5,109.1Z'/%3E%3Cpath transform='translate%28352 26%29' d='M55.6,27.1L56.4,26.5L56.4,25.6L56.4,22.8L58.7,20.8L61.8,16.7L63.3,14.5L65.2,12.3L67.2,10.9L69.2,10.3L72.4,10.0L78.4,10.2L79.6,10.0L83.8,9.8L84.8,10.2L87.8,10.4L91.3,10.1L92.9,9.5L94.6,8.5L96.0,6.7L97.3,3.2L98.9,0.5L99.8,0L106.0,14.5L111.9,23.7L117.0,30.5L124.2,43.4L126.3,50.2L126.5,54.5L127.7,60.3L126.7,63.6L126.9,68.9L126.5,71.5L125.6,73.5L125.6,77.3L125.8,79.4L125.9,82.0L126.5,83.1L127.3,83.4L128.6,82.5L130.2,82.1L129.9,85.3L127.9,93.4L126.3,99.3L124.0,104.5L121.1,109.2L117.6,111.0L115.1,111.7L110.5,111.9L106.6,111.1L103.3,111.7L101.9,112.7L100.9,114.3L101.6,116.9L101.5,118.9L100.1,118.7L97.2,117.6L94.1,117.5L92.7,116.9L91.2,114.1L89.7,114.2L87.0,115.9L83.0,116.2L81.6,117.1L81.2,118.3L81.7,119.7L83.7,121.5L83.1,123.5L81.0,124.4L79.2,122.1L78.1,119.8L77.0,119.7L75.1,120.3L74.8,122.8L75.7,124.5L77.0,126.4L75.0,128.7L74.6,130.3L73.1,131.4L69.3,128.9L69.8,127.1L71.5,125.3L71.7,123.5L71.2,122.4L65.6,127.0L62.2,132.1L60.5,131.8L59.7,130.4L58.7,129.9L55.0,133.3L54.3,135.9L53.0,136.0L52.4,134.9L52.4,132.5L51.7,130.5L48.0,127.5L46.3,124.9L47.2,123.5L50.3,124.3L52.8,124.2L52.3,122.9L51.5,122.3L53.2,121.7L54.6,120.3L53.4,119.9L51.7,120.7L50.2,120.3L49.6,116.9L47.8,113.4L46.9,110.0L48.6,108.1L49.5,105.1L51.2,100.7L52.0,99.2L54.3,98.2L55.1,97.1L53.8,96.5L51.8,96.0L51.9,94.7L53.3,94.0L54.8,92.6L57.7,90.9L58.6,87.7L57.8,86.9L55.9,86.1L56.4,84.5L57.1,83.2L56.9,82.5L54.7,80.4L53.2,78.4L53.7,76.2L53.3,73.0L53.5,70.2L53.4,68.6L52.4,65.2L51.9,61.8L50.5,62.3L49.4,63.2L45.3,61.9L44.1,61.9L43.6,59.3L45.0,56.2L48.5,53.4L50.4,53.1L51.8,51.9L54.2,51.5L56.9,53.4L59.4,53.7L60.8,57.0L61.6,57.7L61.8,56.4L63.8,55.1L64.3,54.0L63.9,53.4L61.6,52.9L59.5,48.8L59.2,47.1L58.4,46.0L59.6,42.7L57.2,39.0L56.0,37.8L56.2,34.5L54.9,32.4L54.2,31.2L53.8,29.2L54.2,28.3L55.3,28.0ZM109.1,121.1L106.6,123.0L103.5,120.4L102.7,119.0L105.1,116.9L107.2,114.6L108.6,114.4ZM91.9,120.8L91.7,123.8L89.8,124.0L88.8,122.1L87.6,123.0L87.1,123.0L86.2,120.6L86.0,118.7L88.1,117.3L89.4,118.2L91.2,118.6ZM45.4,134.3L43.8,134.8L42.9,133.7L42.2,133.4L42.6,132.0L45.3,129.3L45.8,128.3L48.3,128.9L49.2,130.3L48.0,132.6ZM52.7,28.6L52.6,32.8L51.2,32.6L50.3,32.2L49.8,31.4L48.9,27.4L49.9,25.8L52.0,27.1ZM58.6,135.1L59.1,136.5L57.0,136.3L55.9,134.9L56.0,133.6L57.3,133.5ZM85.2,126.7L84.9,127.7L83.6,126.3L84.9,124.7ZM50.1,68.1L49.7,70.2L48.1,68.9L47.6,64.4L49.4,65.7ZM43.9,123.2L43.5,123.9L42.4,123.7L41.3,121.5L40.9,119.9L39.7,118.9L41.5,117.5L43.8,120.1ZM47.8,169.3L46.6,170L45.6,169.5L45.3,169.2L44.1,167.5L43.7,166.6L44.6,164.9L48.1,162.1L57.1,159.4L58.8,159.3L62.3,160.4L63.2,162.6L62.5,164.5L61.7,165.7L57.5,167.8L54.3,168.8Z'/%3E%3C/g%3E%3Cpath d='M70.8 401.3 Q 300 300 457.5 113.8' fill='none' stroke='%23A25379' stroke-opacity='.35' stroke-width='1.3' stroke-dasharray='3 6' stroke-linecap='round'/%3E%3Cg fill='%23A25379'%3E%3Ccircle cx='70.8' cy='401.3' r='4'/%3E%3Ccircle cx='457.5' cy='113.8' r='4'/%3E%3C/g%3E%3Cg fill='none' stroke='%23A25379' stroke-opacity='.4'%3E%3Ccircle cx='70.8' cy='401.3' r='9'/%3E%3Ccircle cx='457.5' cy='113.8' r='9'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat;}
-.bkb-bulle{z-index:2;}
 </style>
 
-<div class="bkb">
+<div class="bkc">
 
   <!-- 1. INTRODUCTION -->
-  <section class="bkb-hero">
-    <div class="bkb-wrap bkb-hero-grid">
+  <section class="bkc-hero">
+    <div class="bkc-wrap bkc-hero-grid">
       <div>
-        <p class="bkb-sur">About us</p>
-        <h1>A French-Korean duo for your projects</h1>
-        <div class="bkb-intro">
-          <p>Blabla Korea brings together <strong>two perspectives</strong> on business relations between France and South Korea. We are not experts in every industry: we connect the right people in both countries and remove the language and cultural barriers.</p>
-          <p>We work with <strong>French companies</strong> looking for partners in Korea as well as <strong>Korean companies and institutions</strong> looking to grow in France.</p>
-        </div>
-        <div class="bkb-btns">
-          <a class="bkb-btn bkb-btn-plein" href="/en/accompagnement-b2b/#offres">See our services</a>
-          <a class="bkb-btn bkb-btn-vide" href="#contact">Contact us</a>
+        <h1>Learn Korean with me!</h1>
+        <p class="bkc-accroche">After three years with students of all levels and nationalities, I offer classes designed with one goal in mind: to get you <strong>speaking</strong>.</p>
+        <p class="bkc-suite">No passive memorization, but <strong>oral practice</strong>, <strong>exchange</strong>, and the belief that learning a language is primarily about building connections.</p>
+        <div class="bkc-btns">
+          <a class="bkc-btn bkc-btn-plein" href="#classes">Discover the classes</a>
+          <a class="bkc-btn bkc-btn-vide" href="{{ '/en/test-coreen/' | relative_url }}">Test your level</a>
         </div>
       </div>
-      <div class="bkb-duo">
-        <figure class="bkb-bulle">
-          <img src="/assets/images/52a6b6a56b7037.jpg" alt="Jonghyuk Lee, founder of Blabla Korea">
-          <figcaption>Jonghyuk <span>· Daegu</span></figcaption>
-        </figure>
-        <figure class="bkb-bulle">
-          <img src="/assets/images/d4c48df47a490a.jpg" alt="Jeanne Lethielleux, co-founder of Blabla Korea">
-          <figcaption>Jeanne <span>· Angers</span></figcaption>
-        </figure>
+      <div class="bkc-photo">
+        <img src="{{ '/assets/images/Jonghyuk_France-BlablaKorea-2b2cfb4b.jpg' | relative_url }}" alt="Jonghyuk, Korean teacher" loading="lazy">
+        <a class="bkc-pastille" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener"><strong>483</strong><span>lessons taught on Preply</span></a>
       </div>
     </div>
   </section>
 
-  <!-- 2. LE DUO -->
-  <section class="bkb-section bkb-pale">
-    <div class="bkb-wrap">
-      <div class="bkb-entete">
-        <p class="bkb-sur">The duo</p>
-        <h2>Two backgrounds, one project</h2>
+  <!-- 2. CLASSES -->
+  <section class="bkc-section bkc-pale" id="classes">
+    <div class="bkc-wrap">
+      <div class="bkc-entete">
+        <h2>Korean language classes</h2>
+        <p>We teach Korean to both individuals and professionals.</p>
       </div>
-      <div class="bkb-grille-2">
-        <div class="bkb-carte bkb-profil">
-          <div class="bkb-profil-tete">
-            <img src="/assets/images/map-daegu.svg" alt="Map of South Korea with Daegu">
-            <div>
-              <h3>Jonghyuk Lee</h3>
-              <p class="bkb-role">Founder · France-Korea business development</p>
-            </div>
+      <div class="bkc-cartes">
+        <a class="bkc-carte" href="{{ '/en/nos-cours-de-coren/' | relative_url }}">
+          <img src="{{ '/assets/images/imgg-tu9-9bofwq0l-89bb6652.png' | relative_url }}" alt="Jonghyuk preparing hangeul cards" loading="lazy">
+          <div class="bkc-carte-texte">
+            <h3>Private lessons</h3>
+            <p>Tailored to your pace and skill level.</p>
+            <span class="bkc-carte-lien">Discover →</span>
           </div>
-          <p>Born and raised in Daegu, I graduated from Kyungpook National University and ICN Business School. I have several years of B2B business development experience in Korea and have been living in France for several years.</p>
-          <p>At Blabla Korea, I connect people in both countries: I know where to look, who to contact and how to phrase things so that both sides truly understand each other.</p>
-        </div>
-        <div class="bkb-carte bkb-profil">
-          <div class="bkb-profil-tete">
-            <img src="/assets/images/map-angers.svg" alt="Map of France with Angers">
-            <div>
-              <h3>Jeanne Lethielleux</h3>
-              <p class="bkb-role">Co-founder · Project management and communication</p>
-            </div>
+        </a>
+        <a class="bkc-carte" href="{{ '/en/cours-collectifs/' | relative_url }}">
+          <img src="{{ '/assets/images/Marign--_Jonghyuk3-BlablaKorea-d4cc78d8.jpg' | relative_url }}" alt="Jonghyuk leading a Korean workshop in a classroom" loading="lazy">
+          <div class="bkc-carte-texte">
+            <h3>Group lessons</h3>
+            <p>Tailored to your pace and skill level.</p>
+            <span class="bkc-carte-lien">Discover →</span>
           </div>
-          <p>I have five years of experience in communication and international promotion, including organising trade shows and international events. I have lived abroad for four years, two of them in South Korea.</p>
-          <p>At Blabla Korea, I structure each project, from the first contact to the follow-up, and make sure every step stays clear and achievable for our clients.</p>
-        </div>
+        </a>
+      </div>
+      <div class="bkc-test">
+        <p>Test your Korean level</p>
+        <a class="bkc-btn bkc-btn-plein" href="{{ '/en/test-coreen/' | relative_url }}">Test your level</a>
       </div>
     </div>
   </section>
 
-  <!-- 3. POURQUOI BLABLA KOREA -->
-  <section class="bkb-section">
-    <div class="bkb-wrap">
-      <div class="bkb-entete">
-        <p class="bkb-sur">Our approach</p>
-        <h2>Why Blabla Korea</h2>
-        <p>We have each lived in the other's country, Jonghyuk in France and Jeanne in Korea. We learned the same lesson: <strong>language slows a project down, but culture can stop it in its tracks.</strong></p>
+  <!-- 3. REVIEWS -->
+  <section class="bkc-section">
+    <div class="bkc-wrap">
+      <div class="bkc-entete">
+        <h2>My students' reviews</h2>
       </div>
-      <div class="bkb-grille">
-        <div class="bkb-carte bkb-pale-carte">
-          <h3>Who to contact?</h3>
-          <p>The right people are not always the first ones you find, nor the ones listed in directories.</p>
-        </div>
-        <div class="bkb-carte bkb-pale-carte">
-          <h3>How to introduce yourself?</h3>
-          <p>A poorly worded first approach can close a door before the first meeting even takes place.</p>
-        </div>
-        <div class="bkb-carte bkb-pale-carte">
-          <h3>Which tools to use?</h3>
-          <p>In Korea, people search on Naver and talk on KakaoTalk. In France, it's Google and email.</p>
-        </div>
-      </div>
-      <div class="bkb-citation">
-        <p>For us, <span>“blabla”</span> is the conversation that opens the door.</p>
-        <p>Everything starts with a conversation to understand your project. Then we act: identifying the right people, preparing the meetings and following up.</p>
-      </div>
-    </div>
-  </section>
 
-  <!-- 4. BANDEAU EXPERTISE -->
-  <section>
-    <div class="bkb-wrap">
-      <div class="bkb-bandeau">
-        <img src="/assets/images/b514d03c583279.jpg" alt="Space Walk, a walkable sculpture overlooking Pohang, South Korea">
-        <div class="bkb-bandeau-boite">
-          <h2>Our expertise</h2>
-          <p>From the first contact to meeting follow-up, on both the French and the Korean side.</p>
+      <div class="bkr-une">
+        <img src="{{ '/assets/images/Design-sans-titre-35c62a38.png' | relative_url }}" alt="Jonghyuk" loading="lazy">
+        <div class="bkr-vedette">
+          <p class="bkr-texte">"If you're looking for a friendly tutor who'll boost your confidence and kindly and carefully guide you through your Korean learning journey, Jonghyuk is definitely the one."</p>
+          <p class="bkr-qui"><span class="bkr-etoiles">★★★★★</span>Mariia · January 2026</p>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- 5. RÉALISATIONS -->
-  <section class="bkb-section">
-    <div class="bkb-wrap">
-      <div class="bkb-entete">
-        <p class="bkb-sur">Assignments, networks, field work</p>
-        <h2>What we already do</h2>
-      </div>
-      <div class="bkb-grille">
-        <div class="bkb-carte bkb-pale-carte">
-          <p class="bkb-etiquette">Assignments</p>
-          <div class="bkb-item"><strong>SILMO Paris 2026</strong><span>Alongside a Korean eyewear brand</span></div>
-          <div class="bkb-item"><strong>SIAL Paris 2026</strong><span>With a Korean agri-food cooperative, meeting European buyers</span></div>
-          <div class="bkb-item"><strong>Study visit, March 2025</strong><span>Organising a visit to France for an institutional delegation from Gyeongbuk</span></div>
+      <div class="bkr-grille">
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>Jonghyuk est un professeur de coréen remarquable. Dès les premiers cours, il met très à l'aise grâce à sa bonne humeur et à son approche bienveillante. Ses leçons sont toujours dynamiques, variées et ludiques […] Je le recommande très fortement !</p>
+          <div class="bkr-auteur"><div class="bkr-ini">S</div><div><strong>Sarah</strong>December 2025</div></div>
         </div>
-        <div class="bkb-carte bkb-pale-carte">
-          <p class="bkb-etiquette">Sharing opportunities</p>
-          <div class="bkb-item"><strong>The Bridge 2026</strong><span>Promoting in France the business meetings of the Jeonnam and Gwangju technoparks</span></div>
-          <div class="bkb-item"><strong>VIBE 2027</strong><span>Sharing the SIVAL (Angers) business convention with Korean agricultural players</span></div>
-          <div class="bkb-item"><strong>Daegu-Gyeongbuk delegation</strong><span>Connecting it with French industrial networks in robotics and AI</span></div>
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>Awesome teacher! His classes are engaging and dynamic. He always considers my personal goals and interests to make classes more personalized. Has very good energy and is very polite. I'm developing really fast.</p>
+          <div class="bkr-auteur"><div class="bkr-ini">M</div><div><strong>Marco</strong>November 2025</div></div>
         </div>
-        <div class="bkb-carte bkb-pale-carte">
-          <p class="bkb-etiquette">In the field in 2026</p>
-          <div class="bkb-item"><strong>Symposium on 140 years of French-Korean relations</strong><span>French National Assembly, Paris</span></div>
-          <div class="bkb-item"><strong>Korea-EU Policy Partnership Forum</strong><span>Brussels</span></div>
-          <div class="bkb-item"><strong>K-Founders Connect in Paris</strong><span>Meeting Korean and French entrepreneurs</span></div>
-          <div class="bkb-item"><strong>K-Startup Europe</strong><span>Korean startup night, Station F</span></div>
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>J'ai déjà pris deux leçons avec Jonghyuk, et je peux le recommander les yeux fermés ! Il est attentif, patient et vraiment gentil. Il vous met à l'aise tout de suite et explique tout clairement et efficacement.</p>
+          <div class="bkr-auteur"><div class="bkr-ini">K</div><div><strong>Kady</strong>November 2025</div></div>
+        </div>
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>Avec Jonghyuk, je travaille autant la théorie pour parler coréen que la prononciation ou l'écriture. C'est super pour progresser aisément et rapidement.</p>
+          <div class="bkr-auteur"><div class="bkr-ini">S</div><div><strong>Shirin</strong>January 2026</div></div>
+        </div>
+        <div class="bkr-carte">
+          <span class="bkr-etoiles">★★★★★</span>
+          <p>A great teacher! Very patient and explains everything so well!</p>
+          <div class="bkr-auteur"><div class="bkr-ini">I</div><div><strong>Isabel</strong>January 2026</div></div>
         </div>
       </div>
-      <div class="bkb-centre">
-        <a class="bkb-btn bkb-btn-plein" href="/en/accompagnement-b2b/#offres">See our services and rates</a>
-      </div>
-    </div>
-  </section>
 
-  <!-- 6. CONTACT -->
-  <section class="bkb-section bkb-pale" id="contact" style="scroll-margin-top:100px;">
-    <div class="bkb-wrap">
-      <div class="bkb-contact">
-        <div>
-          <p class="bkb-sur">Contact</p>
-          <h2>Let's talk about your project</h2>
-          <p>A first conversation, <strong>free and without obligation</strong>, to understand your project and see how we can help. You can also email us at <a href="mailto:contact@blablakorea.com">contact@blablakorea.com</a>.</p>
-          <span class="bkb-pastille">Free 30-minute first call</span>
-        </div>
-        <div>
-<!-- FORMULAIRE -->
-        </div>
+      <div class="bkc-centre">
+        <a class="bkc-btn bkc-btn-vide" href="https://preply.com/fr/tuteur/7028997#reviews" target="_blank" rel="noopener">Read more reviews</a>
       </div>
     </div>
   </section>
