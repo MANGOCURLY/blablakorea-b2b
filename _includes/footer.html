@@ -1,1 +1,54 @@
-<footer><a class="brand" href="{{ base }}">{{ t.common.brand | escape }}</a><a class="social" href="https://www.linkedin.com/company/blabla-korea">{{ t.common.linkedin | escape }}</a><p><a href="{{ base }}mentions-lgales/">{{ t.common.legal | escape }}</a></p><p><a href="{{ base }}politique-de-confidentialite/">{{ t.common.privacy | escape }}</a></p></footer>
+<style>
+footer.bkf{display:block;background:#3D0022;color:#F7EAF0;font-family:'Poppins',sans-serif;font-size:0.92rem;line-height:1.7;padding:64px 0 28px;margin-top:0;}
+.bkf *{box-sizing:border-box;}
+.bkf-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+.bkf-grille{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;}
+.bkf a{color:#F7EAF0;text-decoration:none;transition:color .2s ease;}
+.bkf a:hover{color:#E2B6CB;}
+.bkf .bkf-brand{font-family:'Libre Baskerville',serif;font-size:1.7rem;color:#fff;line-height:1.2;}
+.bkf-accroche{margin:12px 0 0;max-width:320px;opacity:0.85;}
+.bkf-titre{margin:0 0 14px;font-size:0.75rem;letter-spacing:0.18em;text-transform:uppercase;color:#E2B6CB;}
+.bkf ul{list-style:none;margin:0;padding:0;}
+.bkf li+li{margin-top:8px;}
+.bkf-bas{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;margin-top:48px;padding-top:22px;border-top:1px solid rgba(247,234,240,0.2);font-size:0.82rem;opacity:0.8;}
+.bkf-bas p{margin:0;}
+.bkf-liens{display:flex;flex-wrap:wrap;gap:8px 20px;}
+@media (max-width:760px){
+  footer.bkf{padding:48px 0 24px;}
+  .bkf-grille{grid-template-columns:1fr;gap:32px;}
+}
+</style>
+<footer class="bkf">
+  <div class="bkf-wrap">
+    <div class="bkf-grille">
+      <div>
+        <a class="brand bkf-brand" href="{{ base }}">{{ t.common.brand | escape }}</a>
+        <p class="bkf-accroche">{% if page.lang == 'en' %}A French-Korean duo for your projects between France and South Korea.{% elsif page.lang == 'ko' %}프랑스와 한국을 잇는 한불 듀오, 여러분의 비즈니스를 함께합니다.{% else %}Un duo franco-coréen pour vos projets entre la France et la Corée du Sud.{% endif %}</p>
+      </div>
+      <div>
+        <p class="bkf-titre">{% if page.lang == 'ko' %}메뉴{% else %}Navigation{% endif %}</p>
+        <ul>
+          <li><a href="{{ base }}about/">{% if page.lang == 'en' %}About us{% elsif page.lang == 'ko' %}소개{% else %}Qui sommes-nous ?{% endif %}</a></li>
+          <li><a href="{{ base }}accompagnement-b2b/">{% if page.lang == 'en' %}Business support{% elsif page.lang == 'ko' %}기업 지원{% else %}Accompagnement entreprise{% endif %}</a></li>
+          <li><a href="{{ base }}accompagnement-b2b/#faq">{% if page.lang == 'ko' %}자주 묻는 질문{% else %}FAQ{% endif %}</a></li>
+          <li><a href="{{ base }}contact/">{% if page.lang == 'en' %}Contact us{% elsif page.lang == 'ko' %}문의하기{% else %}Nous contacter{% endif %}</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="bkf-titre">{% if page.lang == 'ko' %}연락처{% else %}Contact{% endif %}</p>
+        <ul>
+          <li><a href="mailto:contact@blablakorea.com">contact@blablakorea.com</a></li>
+          <li><a class="social" href="https://www.linkedin.com/company/blabla-korea" target="_blank" rel="noopener">{{ t.common.linkedin | escape }}</a></li>
+          <li>{% if page.lang == 'en' %}French, English, Korean{% elsif page.lang == 'ko' %}프랑스어, 영어, 한국어{% else %}Français, anglais, coréen{% endif %}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bkf-bas">
+      <p>© {{ 'now' | date: '%Y' }} Blabla Korea</p>
+      <div class="bkf-liens">
+        <a href="{{ base }}mentions-lgales/">{{ t.common.legal | escape }}</a>
+        <a href="{{ base }}politique-de-confidentialite/">{{ t.common.privacy | escape }}</a>
+      </div>
+    </div>
+  </div>
+</footer>
