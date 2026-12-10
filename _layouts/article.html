@@ -1,4 +1,36 @@
 ---
 layout: default
 ---
-<article class="story"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time><h1>{{ page.title | escape }}</h1>{{ content }}</article>
+{% assign bka_lang = page.collection | remove: 'articles_' %}{% if bka_lang == 'fr' %}{% assign bka_base = '/' %}{% else %}{% assign bka_base = '/' | append: bka_lang | append: '/' %}{% endif %}
+<style>
+.bka{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins',sans-serif;color:var(--gris);max-width:760px;margin:0 auto;padding:48px 24px 88px;font-size:1.05rem;line-height:1.8;}
+.bka *{box-sizing:border-box;}
+.bka-retour{display:inline-block;margin-bottom:28px;font-size:0.88rem;font-weight:500;color:var(--rose);text-decoration:none;}
+.bka-retour:hover{text-decoration:underline;}
+.bka time{display:block;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--rose);}
+.bka h1{margin:10px 0 36px;font-family:'Libre Baskerville',serif;font-weight:400;color:var(--bordeaux);font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.25;}
+.bka-texte h2{margin:44px 0 14px;font-family:'Libre Baskerville',serif;font-weight:400;color:var(--bordeaux);font-size:1.5rem;line-height:1.35;}
+.bka-texte h3{margin:32px 0 10px;font-family:'Libre Baskerville',serif;font-weight:400;color:var(--bordeaux);font-size:1.2rem;}
+.bka-texte p{margin:0 0 18px;}
+.bka-texte ul,.bka-texte ol{margin:0 0 18px;padding-left:22px;}
+.bka-texte li+li{margin-top:6px;}
+.bka-texte a{color:var(--rose);font-weight:500;}
+.bka-texte strong{color:var(--bordeaux);}
+.bka-texte img{display:block;width:100%;height:auto;border-radius:20px;margin:28px 0;}
+.bka-texte blockquote{margin:28px 0;padding:20px 26px;background:var(--pale);border-radius:18px;font-family:'Libre Baskerville',serif;color:var(--bordeaux);}
+.bka-appel{margin-top:56px;background:var(--bordeaux);border-radius:24px;padding:36px;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between;}
+.bka-appel p{margin:0;font-family:'Libre Baskerville',serif;font-size:1.3rem;line-height:1.4;color:#fff;}
+.bka-appel a{display:inline-block;padding:13px 26px;border-radius:999px;background:var(--rose);color:#fff;font-size:0.95rem;font-weight:500;text-decoration:none;transition:all .2s ease;}
+.bka-appel a:hover{background:#fff;color:var(--bordeaux);}
+@media (max-width:620px){.bka{padding:28px 20px 64px;font-size:1rem;}.bka-appel{padding:28px 24px;}}
+</style>
+<article class="bka">
+  <a class="bka-retour" href="{{ bka_base }}notre-blog/">{% if bka_lang == 'en' %}← All articles{% elsif bka_lang == 'ko' %}← 모든 글{% else %}← Tous les articles{% endif %}</a>
+  <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time>
+  <h1>{{ page.title | escape }}</h1>
+  <div class="bka-texte">{{ content }}</div>
+  <div class="bka-appel">
+    <p>{% if bka_lang == 'en' %}A project with Korea? Let's talk.{% elsif bka_lang == 'ko' %}한국 또는 프랑스 진출을 준비 중이신가요?{% else %}Un projet avec la Corée ? Parlons-en.{% endif %}</p>
+    <a href="{{ bka_base }}contact/">{% if bka_lang == 'en' %}Contact us{% elsif bka_lang == 'ko' %}문의하기{% else %}Nous contacter{% endif %}</a>
+  </div>
+</article>
