@@ -1,42 +1,56 @@
 ---
-title: "Comment prendre contact avec un partenaire commercial coréen sans faire d'erreur"
+title: "Prendre contact avec un partenaire coréen sans faux pas"
+description: "Hiérarchie, mise en relation, e-mail, carte de visite, repas, KakaoTalk : les codes à connaître pour approcher un partenaire commercial en Corée du Sud."
 date: 2026-06-29T15:04:12+00:00
 ---
 
-<em>Par Jonghyuk</em>
+*Par Jonghyuk Lee, co-fondateur de Blabla Korea*
 
-<em>Vous avez identifié une entreprise coréenne avec laquelle vous aimeriez travailler. Mais comment approcher cet interlocuteur sans faire de faux pas ? La Corée a ses propres codes  et ils sont très différents de ceux en France.</em>
+Vous avez identifié une entreprise coréenne avec laquelle vous aimeriez travailler. Mais comment approcher cet interlocuteur sans faire de faux pas ? La Corée du Sud a ses propres codes de la relation d'affaires, et ils sont très différents de ceux de la France.
 
-#### <strong>La hiérarchie avant tout</strong>
+> **En bref**
+> - Adressez-vous au bon niveau hiérarchique, idéalement grâce à une mise en relation par un tiers de confiance.
+> - La carte de visite et le repas partagé sont des étapes à part entière de la relation.
+> - Les échanges passent par KakaoTalk et les recherches par Naver, bien plus que par LinkedIn ou Google.
 
-En Corée, le rang et la position occupent une place centrale dans toute relation professionnelle. Avant même d'envoyer un email, posez-vous la question : est-ce que je m'adresse à la bonne personne ? Contacter quelqu'un de trop bas dans la hiérarchie peut bloquer le projet d'emblée. Contacter le dirigeant directement sans introduction peut être perçu comme irrespectueux.
+## Pourquoi la hiérarchie compte avant tout
 
-L'idéal : être introduit par un intermédiaire de confiance. En Corée, la mise en relation par un tiers \[ ce qu'on appelle 소개 (sogae) \] est bien plus efficace qu'un simple email ou une prise de contact spontanée.
+En Corée, le rang et la position occupent une place centrale dans toute relation professionnelle. Avant même d'envoyer un e-mail, posez-vous la question : est-ce que je m'adresse à la bonne personne ? Contacter quelqu'un de trop bas dans la hiérarchie peut bloquer le projet d'emblée. Contacter directement le dirigeant sans introduction peut être perçu comme irrespectueux.
 
-#### <strong>L'email, une arme à double tranchant</strong>
+L'idéal est d'être introduit par un intermédiaire de confiance. En Corée, la mise en relation par un tiers, appelée 소개 (*sogae*), est bien plus efficace qu'un simple e-mail ou qu'une prise de contact spontanée.
 
-Un mail en anglais non sollicité a peu de chances d'aboutir. Les entreprises coréennes reçoivent beaucoup de sollicitations étrangères et les filtrent rapidement. Quelques règles si vous n'avez pas d'autre choix : soyez formel, allez droit au but, présentez votre entreprise en premier, et évitez l'humour ou le small talk. Dernier petit conseil : si vous pouvez écrire quelques mots en coréen en introduction, c'est un signal fort de respect et d'intention sérieuse.
+## L'e-mail à froid : une arme à double tranchant
 
-#### <strong>La carte de visite, un rituel</strong>
+Un e-mail en anglais non sollicité a peu de chances d'aboutir. Les entreprises coréennes reçoivent beaucoup de sollicitations étrangères et les filtrent rapidement. Si vous n'avez pas d'autre choix, quelques règles :
 
-En France, la carte de visite a tendance a relativement disparu. En Corée, elle reste néanmoins un élément central de toute première rencontre. La 명함 (myeongham) se tend et se reçoit à deux mains, on la regarde avec attention avant de la poser devant soi sur la table. Ne la rangez jamais directement dans votre poche, c'est perçu comme un manque de respect.
+- soyez formel et allez droit au but ;
+- présentez votre entreprise en premier ;
+- évitez l'humour et les banalités d'introduction.
 
-Si vous envisagez un projet avec la Corée, notre conseil : anticipez et faites imprimer une carte de visite. Idéalement bilingue français-coréen, avec votre titre, votre entreprise et vos coordonnées. C'est un investissement de quelques euros qui envoie un signal fort de sérieux et de respect de la culture de votre interlocuteur.
+Dernier conseil : si vous pouvez écrire quelques mots en coréen en introduction, c'est un signal fort de respect et d'intention sérieuse.
 
-<strong>Et en visioconférence ?</strong> Le rituel physique n'existe évidemment pas, mais l'équivalent virtuel existe : on partage son écran quelques secondes pour présenter sa carte, ou on l'envoie en PDF au début de l'échange via KakaoTalk ou par email. Certains coréens utilisent également des cartes de visite numériques via l'application <strong>Linq</strong> ou <strong>Toss</strong>. Dans tous les cas, la logique reste la même : se présenter formellement avant d'entrer dans le vif du sujet.
+## La carte de visite, un véritable rituel
 
-#### <strong>Le repas, un passage obligé</strong>
+En France, la carte de visite a eu tendance à disparaître. En Corée, elle reste un élément central de toute première rencontre. La 명함 (*myeongham*) se tend et se reçoit à deux mains ; on la regarde avec attention avant de la poser devant soi sur la table. Ne la rangez jamais directement dans votre poche : c'est perçu comme un manque de respect.
 
-En Corée, la relation commerciale se construit souvent autour de la table. Un repas partagé est une étape à part entière du processus. C'est là qu'on juge votre sérieux, votre curiosité pour la culture, et votre capacité à être un partenaire fiable sur la durée.
+Si vous envisagez un projet avec la Corée, anticipez et faites imprimer des cartes de visite, idéalement bilingues français-coréen, avec votre titre, votre entreprise et vos coordonnées. C'est un investissement de quelques euros qui envoie un signal fort de sérieux et de respect envers la culture de votre interlocuteur.
 
-#### <strong>Les outils : oubliez LinkedIn et WhatsApp</strong>
+**Et en visioconférence ?** Le rituel physique n'existe évidemment pas, mais il a son équivalent virtuel : on partage son écran quelques secondes pour présenter sa carte, ou on l'envoie en PDF au début de l'échange, par KakaoTalk ou par e-mail. Beaucoup de professionnels coréens utilisent aussi des cartes de visite numériques, notamment via l'application **Remember (리멤버)**. Dans tous les cas, la logique reste la même : se présenter formellement avant d'entrer dans le vif du sujet.
 
-La plupart des professionnels coréens ne sont pas actifs sur LinkedIn. Les échanges passent par KakaoTalk (l'équivalent coréen de WhatsApp), et les recherches se font sur Naver, pas Google. Si vous cherchez une entreprise coréenne sur Google vous rsiquez de ne rien trouver et pourtant elle peut très bien exister.
+## Le repas d'affaires, un passage obligé
 
-#### <strong>En résumé </strong>
+En Corée, la relation commerciale se construit souvent autour de la table. Un repas partagé est une étape à part entière du processus : c'est là qu'on juge votre sérieux, votre curiosité pour la culture et votre capacité à être un partenaire fiable sur la durée.
 
-La culture des affaires coréenne valorise le long terme. On ne signe pas après un email. On construit une relation, on démontre sa fiabilité, et la confiance vient ensuite. Vouloir aller trop vite est l'erreur la plus fréquente des entreprises françaises.
+## Quels outils utiliser ? Oubliez LinkedIn et WhatsApp
 
-<strong>Et si vous avez besoin d'un relais ?</strong>
+La plupart des professionnels coréens ne sont pas actifs sur LinkedIn. Les échanges passent par KakaoTalk, l'équivalent coréen de WhatsApp, et les recherches se font sur Naver plutôt que sur Google. Si vous cherchez une entreprise coréenne sur Google, vous risquez de ne rien trouver, alors qu'elle existe bel et bien. Nous détaillons ce point dans notre article [Naver ou Google en Corée du Sud : comprendre les deux]({{ '/naver-ou-google-pourquoi-le-bon-reflexe-en-coree-nest-pas-de-choisir-mais-de-comprendre-les-deux/' | relative_url }}).
 
-C'est exactement là qu'intervient <strong>Blabla Korea</strong>. Nous pouvons vous aider à identifier les bons interlocuteurs, préparer votre approche, et servir d'intermédiaire pour que votre première prise de contact soit une réussite. N’hésitez pas à nous contacter via le [formulaire de contact]({{ '/contact/' | relative_url }}) pour programmer un premier appel (gratuit) afin que nous discutions de votre projet.
+## En résumé : miser sur le long terme
+
+La culture des affaires coréenne valorise le long terme. On ne signe pas après un e-mail : on construit une relation, on démontre sa fiabilité, et la confiance vient ensuite. Vouloir aller trop vite est l'erreur la plus fréquente des entreprises françaises.
+
+## Besoin d'un relais en Corée ?
+
+C'est exactement là qu'intervient Blabla Korea. Nous vous aidons à identifier les bons interlocuteurs, à préparer votre approche et à servir d'intermédiaire, pour que votre première prise de contact soit une réussite.
+
+Découvrez [notre accompagnement des entreprises et institutions]({{ '/accompagnement-b2b/' | relative_url }}), ou [contactez-nous]({{ '/contact/' | relative_url }}) pour programmer un premier appel, offert et sans engagement.
