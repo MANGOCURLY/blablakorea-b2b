@@ -1,6 +1,7 @@
 {
   "url": "https://www.blablakorea.com",
   "baseurl": "",
+  "plugins": ["jekyll-redirect-from"],
   "form_endpoint": "https://script.google.com/macros/s/AKfycbz4OL7xo0rRdV9X1IxbOaDDxvJZxupdojOYl6lV6LIbOff4ObmOiAihwVYjLMUI8tWb/exec",
   "collections": {
     "articles_fr": {
@@ -18,37 +19,16 @@
   },
   "defaults": [
     {
-      "scope": {
-        "path": "",
-        "type": "articles_fr"
-      },
-      "values": {
-        "layout": "article",
-        "lang": "fr",
-        "key": "blog"
-      }
+      "scope": { "path": "", "type": "articles_fr" },
+      "values": { "layout": "article", "lang": "fr", "key": "blog" }
     },
     {
-      "scope": {
-        "path": "",
-        "type": "articles_en"
-      },
-      "values": {
-        "layout": "article",
-        "lang": "en",
-        "key": "blog"
-      }
+      "scope": { "path": "", "type": "articles_en" },
+      "values": { "layout": "article", "lang": "en", "key": "blog" }
     },
     {
-      "scope": {
-        "path": "",
-        "type": "articles_ko"
-      },
-      "values": {
-        "layout": "article",
-        "lang": "ko",
-        "key": "blog"
-      }
+      "scope": { "path": "", "type": "articles_ko" },
+      "values": { "layout": "article", "lang": "ko", "key": "blog" }
     }
   ]
 }
