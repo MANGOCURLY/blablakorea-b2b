@@ -4,7 +4,7 @@ description: "Le 19 novembre 2026, Blabla Korea était au Korea-EU Policy Partne
 date: 2026-11-25T09:30:00+00:00
 ---
 
-*Par [Jonghyuk Lee](https://www.linkedin.com/in/jonghyuklee-blablakorea/), co-fondateur de Blabla Korea*
+*Par [Jonghyuk Lee](https://www.linkedin.com/in/jonghyuklee-blablakorea/), fondateur de Blabla Korea*
 
 Le 19 novembre 2026, je me suis rendu à Bruxelles pour le Korea-EU Policy Partnership Forum, organisé par la KITA (Korea International Trade Association, l'association coréenne du commerce international), KBA Europe (Korea Business Association Europe, qui réunit les entreprises coréennes installées en Europe) et le CEPS (Centre for European Policy Studies, centre de recherche bruxellois sur les politiques européennes).
 
