@@ -2,6 +2,8 @@
 title: "K-Founders Connect in Paris : l'écosystème franco-coréen réuni"
 description: "Le 8 septembre 2026, Blabla Korea participait à K-Founders Connect in Paris, forum des fondateurs coréens en Europe. Contexte franco-coréen, rencontres et retour d'expérience."
 date: 2026-09-16T12:51:30+00:00
+redirect_from:
+  - /en/notre-blog/blabla-korea-k-founders-connect-paris
 ---
 
 *Par [Jonghyuk Lee](https://www.linkedin.com/in/jonghyuklee-blablakorea/), fondateur de Blabla Korea*
