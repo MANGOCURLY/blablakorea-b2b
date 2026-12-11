@@ -31,6 +31,11 @@
 @media (max-width:900px){.bkn{padding:12px 20px;}.bkn .wide-nav{display:none;}.bkn .compact-nav{display:block;}}
 @media (prefers-reduced-motion:reduce){.bkn *,.bkn *::before,.bkn *::after{transition:none !important;}}
 </style>
+{% if page.lang == 'ko' %}<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600&display=swap');
+body *:not(.brand):not(.bkf-brand){font-family:'Poppins','Noto Sans KR',sans-serif !important;}
+.bkb h1,.bkb h2,.bkb h3,.bkq h2,.bkq h3{font-weight:500 !important;}
+</style>{% endif %}
 {% include noel.html %}
 <header class="bkn"><a class="brand" href="{{ base }}">{{ t.common.brand | escape }}</a>{% capture navitems %}<a href="{{ base }}about/"{% if bkn_key == 'about' %} aria-current="page"{% endif %}>{{ t.common.about | escape }}</a>
 <a href="{{ base }}accompagnement-b2b/"{% if bkn_key == 'service' %} aria-current="page"{% endif %}>{{ t.common.service | escape }}</a>
