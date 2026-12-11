@@ -2,6 +2,8 @@
 title: "Naver or Google in South Korea: understanding both"
 description: "Naver or Google in South Korea? Differences between Seoul and the regions, Naver Blog, Naver Café, KakaoTalk: what a market study must not miss."
 date: 2026-06-30T15:25:18+00:00
+redirect_from:
+  - /en/notre-blog/naver-google-etude-marche-coree
 ---
 
 *By Jonghyuk Lee, founder of Blabla Korea*
