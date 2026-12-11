@@ -4,7 +4,7 @@ description: "Le 16 octobre 2026, Blabla Korea était au colloque « 140 ans d'a
 date: 2026-10-20T12:30:15+00:00
 ---
 
-*Par Jonghyuk Lee et Jeanne Lethielleux, co-fondateurs de Blabla Korea*
+*Par Jonghyuk Lee, fondateur, et Jeanne Lethielleux, co-fondatrice de Blabla Korea*
 
 Le 16 octobre 2026, nous étions à l'Assemblée nationale pour le colloque « 140 ans d'amitié entre la France et la Corée ». Cette journée était organisée par la [FKCCI](https://www.fkcci.com/) (Chambre de commerce et d'industrie franco-coréenne), avec la [CCI France Corée](https://www.ccifrance-international.org/notre-reseau/les-cci-fi/asie-oceanie/exporter-s-implanter-coreesud.html), [KEY](https://www.key-society.com/), le [Centre Monclar](https://monclarcenter.com/fr/accueil/) et le Bataillon de Corée, autour d'une question simple : comment aller plus loin ensemble ?
 
