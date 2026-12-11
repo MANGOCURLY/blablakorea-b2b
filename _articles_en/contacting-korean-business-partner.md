@@ -2,6 +2,8 @@
 title: "Contacting a Korean business partner without a misstep"
 description: "Hierarchy, introductions, email, business cards, business meals, KakaoTalk: the codes to know before approaching a business partner in South Korea."
 date: 2026-06-29T15:04:12+00:00
+redirect_from:
+  - /en/notre-blog/prendre-contact-partenaire-commercial-coreen
 ---
 
 *By Jonghyuk Lee, founder of Blabla Korea*
