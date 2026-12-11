@@ -45,7 +45,7 @@ Une entreprise coréenne qui s'intéresse au marché français raisonne souvent 
 
 Au-delà des panels, ce sont les conversations qui ont fait la valeur de la journée. J'ai rencontré des personnes venues de Belgique, du Luxembourg, de Pologne, de France, d'Allemagne, du Canada et du Royaume-Uni : institutions, grands groupes, start-up, cabinets de conseil, accélérateurs et journalistes. Entendre des personnes de secteurs très différents, et voir comment leurs points de vue se rejoignent, a rendu les discussions très concrètes.
 
-![Jonghyuk Lee, co-fondateur de Blabla Korea, au Korea-EU Policy Partnership Forum à Bruxelles]({{ '/assets/images/forum-coree-ue-bruxelles-jonghyuk-lee.jpg' | relative_url }})
+![Jonghyuk Lee, fondateur de Blabla Korea, au Korea-EU Policy Partnership Forum à Bruxelles]({{ '/assets/images/forum-coree-ue-bruxelles-jonghyuk-lee.jpg' | relative_url }})
 
 Ce forum s'inscrit dans une série de rendez-vous qui nous ont permis, cette année, de mieux connaître l'écosystème franco-coréen : le [forum K-Founders Connect in Paris]({{ '/k-founders-connect-in-paris-blabla-korea-parmi-les-acteurs-de-lecosysteme-franco-coreen/' | relative_url }}) en septembre, puis le [colloque « 140 ans d'amitié entre la France et la Corée »]({{ '/colloque-140-ans-damitie-entre-la-france-et-la-coree/' | relative_url }}) en octobre.
 
