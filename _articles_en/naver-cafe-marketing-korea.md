@@ -2,6 +2,8 @@
 title: "Naver Café: South Korea's overlooked marketing channel"
 description: "Naver Café hosts targeted, highly engaged Korean online communities. How a foreign brand can position itself there, and the rules to follow on reviews."
 date: 2026-07-30T09:51:41+00:00
+redirect_from:
+  - /en/notre-blog/naver-cafe-marketing-coree
 ---
 
 *By Jonghyuk Lee, founder of Blabla Korea*
