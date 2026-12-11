@@ -4,7 +4,7 @@ description: "Une trentaine de jumelages lient collectivités françaises et cor
 date: 2026-05-12T14:48:41+00:00
 ---
 
-*Par Jonghyuk Lee et Jeanne Lethielleux, co-fondateurs de Blabla Korea*
+*Par Jonghyuk Lee, fondateur, et Jeanne Lethielleux, co-fondatrice de Blabla Korea*
 
 Les liens entre villes françaises et coréennes se multiplient. Mais concrètement, qu'est-ce qu'un jumelage avec la Corée du Sud implique, et comment en tirer le meilleur parti ?
 
