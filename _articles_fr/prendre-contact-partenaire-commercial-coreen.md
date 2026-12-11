@@ -4,7 +4,7 @@ description: "Hiérarchie, mise en relation, e-mail, carte de visite, repas, Kak
 date: 2026-06-29T15:04:12+00:00
 ---
 
-*Par Jonghyuk Lee, co-fondateur de Blabla Korea*
+*Par Jonghyuk Lee, fondateur de Blabla Korea*
 
 Vous avez identifié une entreprise coréenne avec laquelle vous aimeriez travailler. Mais comment approcher cet interlocuteur sans faire de faux pas ? La Corée du Sud a ses propres codes de la relation d'affaires, et ils sont très différents de ceux de la France.
 
