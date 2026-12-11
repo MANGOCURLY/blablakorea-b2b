@@ -4,7 +4,7 @@ description: "Naver Café, ce sont des communautés coréennes ciblées et très
 date: 2026-07-30T09:51:41+00:00
 ---
 
-*Par Jonghyuk Lee, co-fondateur de Blabla Korea*
+*Par Jonghyuk Lee, fondateur de Blabla Korea*
 
 Quand une entreprise française pense « atteindre les Coréens en ligne », elle imagine Instagram, YouTube, peut-être Facebook. Elle passe souvent à côté de l'endroit où se jouent réellement une grande partie des décisions d'achat : **Naver Café**. Ce canal est quasi invisible depuis la France, et c'est précisément ce qui le rend intéressant.
 
