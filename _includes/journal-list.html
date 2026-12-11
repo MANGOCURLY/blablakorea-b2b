@@ -33,7 +33,7 @@
       <a class="bkj-image" href="{{ article.url | relative_url }}" aria-label="{{ article.title | escape }}">{% if card_image != empty %}<img src="{{ card_image | relative_url | escape }}" alt="" loading="lazy">{% else %}<span class="bkj-vide">Blabla Korea</span>{% endif %}</a>
       <time datetime="{{ article.date | date_to_xmlschema }}">{{ article.date | date: "%d/%m/%Y" }}</time>
       <h2><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></h2>
-      {% assign resume = article.excerpt | strip_html | strip_newlines | truncatewords: 24 %}{% if resume != empty %}<p class="bkj-resume">{{ resume }}</p>{% endif %}
+      {% if article.description %}{% assign resume = article.description | strip_html | truncatewords: 28 %}{% else %}{% assign resume = article.excerpt | strip_html | strip_newlines | truncatewords: 24 %}{% endif %}{% if resume != empty %}<p class="bkj-resume">{{ resume }}</p>{% endif %}
       <a class="bkj-lire" href="{{ article.url | relative_url }}">{% if page.lang == 'en' %}Read the article →{% elsif page.lang == 'ko' %}글 읽기 →{% else %}Lire l'article →{% endif %}</a>
     </article>
   {% endfor %}</div>
