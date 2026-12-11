@@ -2,6 +2,8 @@
 title: "140 ans d'amitié France-Corée : notre retour du colloque"
 description: "Le 16 octobre 2026, Blabla Korea était au colloque « 140 ans d'amitié entre la France et la Corée » à l'Assemblée nationale. Histoire, coopérations et ce que nous en retenons."
 date: 2026-10-20T12:30:15+00:00
+redirect_from:
+  - /en/notre-blog/colloque-140-ans-relations-france-coree
 ---
 
 *Par Jonghyuk Lee, fondateur, et Jeanne Lethielleux, co-fondatrice de Blabla Korea*
