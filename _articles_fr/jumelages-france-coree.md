@@ -2,6 +2,8 @@
 title: "Jumelages France-Corée : villes partenaires et coopérations"
 description: "Une trentaine de jumelages lient collectivités françaises et coréennes. Exemples, actions concrètes et clés pour réussir une coopération avec la Corée du Sud."
 date: 2026-05-12T14:48:41+00:00
+redirect_from:
+  - /en/notre-blog/jumelages-france-coree
 ---
 
 *Par Jonghyuk Lee, fondateur, et Jeanne Lethielleux, co-fondatrice de Blabla Korea*
