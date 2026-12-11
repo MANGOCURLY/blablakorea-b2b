@@ -4,7 +4,7 @@ description: "Naver ou Google en Corée du Sud ? Écarts entre Séoul et les ré
 date: 2026-06-30T15:25:18+00:00
 ---
 
-*Par Jonghyuk Lee, co-fondateur de Blabla Korea*
+*Par Jonghyuk Lee, fondateur de Blabla Korea*
 
 Quand on prépare une étude de marché ou un projet d'implantation en Corée du Sud, une idée reçue revient presque systématiquement : « Naver est omniprésent, Google n'existe pas. »
 
