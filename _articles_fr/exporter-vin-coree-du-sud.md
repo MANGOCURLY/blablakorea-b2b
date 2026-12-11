@@ -2,6 +2,8 @@
 title: "Exporter son vin en Corée du Sud : par où commencer ?"
 description: "Marché, consommateurs, réglementation, importateurs : les étapes clés pour exporter son vin en Corée du Sud, avec des conseils pour les producteurs bordelais."
 date: 2026-06-29T15:28:58+00:00
+redirect_from:
+  - /en/notre-blog/exporter-vin-coree-du-sud
 ---
 
 *Par Jonghyuk Lee, co-fondateur de Blabla Korea*
