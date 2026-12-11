@@ -2,6 +2,411 @@
 layout: default
 lang: ko
 key: home
-title: ''
+title: 'Blabla Korea | 한불 비즈니스 개발'
 permalink: /ko/
 ---
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+.bkb{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins','Noto Sans KR',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
+.bkb *{box-sizing:border-box;}
+.bkb h1,.bkb h2,.bkb h3{font-family:'Libre Baskerville','Noto Serif KR',serif;color:var(--bordeaux);font-weight:400;line-height:1.3;}
+:where(.bkb) :where(h1,h2,h3,p,ul){margin:0;}
+.bkb a{color:inherit;}
+.bkb strong{color:var(--bordeaux);font-weight:600;}
+.bkb-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+.bkb-section{padding:88px 0;}
+.bkb-pale{background:var(--pale);}
+.bkb-sur{font-size:0.8rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--rose);margin-bottom:12px !important;}
+.bkb-entete{text-align:center;max-width:680px;margin:0 auto 48px;}
+.bkb-entete h2{font-size:clamp(1.8rem,3.2vw,2.5rem);}
+.bkb-entete p:not(.bkb-sur){margin-top:14px;font-size:1.05rem;}
+.bkb-btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:500;font-size:0.95rem;text-decoration:none;text-align:center;transition:all .2s ease;}
+.bkb-btn-plein{background:var(--rose);color:#fff !important;border:1.5px solid var(--rose);}
+.bkb-btn-plein:hover{background:var(--bordeaux);border-color:var(--bordeaux);}
+.bkb-btn-vide{background:transparent;color:var(--bordeaux) !important;border:1.5px solid var(--bordeaux);}
+.bkb-btn-vide:hover{background:var(--bordeaux);color:#fff !important;}
+.bkb-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;}
+.bkb-centre{text-align:center;margin-top:44px;}
+
+/* Introduction */
+.bkb-hero{padding:56px 0 88px;}
+.bkb-hero-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:center;}
+.bkb-hero h1{font-size:clamp(2.2rem,3.8vw,3rem);}
+.bkb-accroche{font-family:'Libre Baskerville','Noto Serif KR',serif;font-size:1.2rem;color:var(--bordeaux);margin-top:20px !important;line-height:1.5;}
+.bkb-intro{margin-top:14px;}
+.bkb-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;}
+.bkb-tags span{padding:7px 16px;border-radius:999px;background:var(--pale);color:var(--bordeaux);font-size:0.85rem;}
+.bkb-hero-photo{position:relative;}
+.bkb-hero-photo::before{content:"";position:absolute;inset:24px -18px -18px 24px;border-radius:28px;background:var(--pale);}
+.bkb-hero-photo img{position:relative;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px;display:block;box-shadow:0 18px 40px rgba(61,0,34,0.14);}
+
+/* Expertise */
+.bkb-axes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.bkb-axe{background:var(--pale);border-radius:24px;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease;}
+.bkb-axe:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(61,0,34,0.08);}
+.bkb-axe img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+.bkb-axe div{padding:28px 30px 32px;}
+.bkb-num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#fff;color:var(--rose);font-weight:500;font-size:0.85rem;margin-bottom:14px;}
+.bkb-axe h3{font-size:1.2rem;margin-bottom:10px !important;}
+.bkb-axe p{font-size:0.95rem;}
+
+/* Offres */
+.bkb-offres{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.bkb-offre{background:#fff;border-radius:24px;padding:32px;display:flex;flex-direction:column;text-decoration:none;border:1.5px solid transparent;transition:all .25s ease;}
+.bkb-offre:hover{border-color:var(--rose);transform:translateY(-4px);}
+.bkb-offre h3{font-size:1.2rem;margin-bottom:8px !important;}
+.bkb-offre p{font-size:0.93rem;}
+.bkb-offre .bkb-prix{margin-top:auto !important;padding-top:18px;font-family:'Libre Baskerville','Noto Serif KR',serif;font-size:1.25rem;color:var(--bordeaux);}
+.bkb-offre .bkb-voir{margin-top:6px !important;font-size:0.85rem;color:var(--rose);font-weight:500;}
+
+/* Missions */
+.bkb-galerie{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.bkb-galerie figure{margin:0;}
+.bkb-galerie img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;display:block;transition:transform .4s ease;}
+.bkb-galerie figure:hover img{transform:scale(1.03);}
+.bkb-galerie figcaption{margin-top:12px;font-size:0.88rem;line-height:1.5;}
+.bkb-galerie figcaption strong{display:block;font-weight:500;}
+.bkb-lien{color:var(--rose) !important;font-weight:500;}
+
+/* Appel */
+.bkb-appel{background:var(--bordeaux);border-radius:28px;padding:48px;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between;}
+.bkb-appel h2{color:#fff !important;font-size:clamp(1.6rem,2.8vw,2.1rem);}
+.bkb-appel p{color:var(--pale);margin-top:8px !important;}
+.bkb-appel .bkb-btn-plein:hover{background:#fff;color:var(--bordeaux) !important;border-color:#fff;}
+
+@media (max-width:960px){
+  .bkb-offres{grid-template-columns:1fr;max-width:560px;margin:0 auto;}
+  .bkb-galerie{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:860px){
+  .bkb-section{padding:64px 0;}
+  .bkb-hero{padding:28px 0 64px;}
+  .bkb-hero-grid,.bkb-axes{grid-template-columns:1fr;gap:28px;}
+  .bkb-hero-photo{order:-1;max-width:420px;margin:0 auto 12px;width:calc(100% - 18px);}
+  .bkb-hero-photo img{aspect-ratio:4/3;}
+  .bkb-appel{padding:32px 28px;}
+  .bkb-btns .bkb-btn{flex:1 1 100%;}
+  .bkb-entete{margin-bottom:32px;}
+}
+@media (prefers-reduced-motion:reduce){.bkb *{transition:none !important;animation:none !important;}}
+.bkb,.bkq{word-break:keep-all;}
+</style>
+
+<div class="bkb">
+
+  <!-- 1. INTRODUCTION -->
+  <section class="bkb-hero">
+    <div class="bkb-wrap bkb-hero-grid">
+      <div>
+        <p class="bkb-sur">프랑스 · 한국</p>
+        <h1>한국과 프랑스를 잇는 비즈니스에 함께합니다</h1>
+        <p class="bkb-accroche">대구 출신 해외영업 전문가와 프로젝트 매니지먼트 전문가로 구성된 한불 팀입니다.</p>
+        <p class="bkb-intro">시장 분석부터 연락처 후속 관리까지, 프랑스와 한국의 기업과 기관을 지원합니다.</p>
+        <div class="bkb-tags">
+          <span>시장 분석</span><span>바이어 미팅</span><span>전시회 참가 기획 및 현장 동행</span><span>후속 영업</span>
+        </div>
+        <div class="bkb-btns">
+          <a class="bkb-btn bkb-btn-plein" href="/ko/accompagnement-b2b/">서비스 소개</a>
+          <a class="bkb-btn bkb-btn-vide" href="/ko/accompagnement-b2b/#offres">서비스 및 요금</a>
+        </div>
+      </div>
+      <div class="bkb-hero-photo">
+        <img src="/assets/images/903a14d3fa7edd.jpg" alt="한국의 해안 도시와 다리">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. EXPERTISE -->
+  <section class="bkb-section">
+    <div class="bkb-wrap">
+      <div class="bkb-entete">
+        <p class="bkb-sur">B2B 비즈니스 개발</p>
+        <h2>주요 서비스</h2>
+        <p>한국과 프랑스에서 다음 세 가지 방식으로 프로젝트를 돕습니다.</p>
+      </div>
+      <div class="bkb-axes">
+        <div class="bkb-axe">
+          <img src="/assets/images/bc257de7acab10.jpg" alt="한불 수교 140주년 심포지엄, 프랑스 국민의회 앞의 쟌 르티엘뢰와 이종혁">
+          <div>
+            <span class="bkb-num">01</span>
+            <h3>현지 파트너와의 만남을 주선합니다</h3>
+            <p>현지 시장에서 프로젝트의 가능성을 살펴보고, 해당 분야의 핵심 관계자를 찾아 첫 미팅을 주선합니다.</p>
+          </div>
+        </div>
+        <div class="bkb-axe">
+          <img src="/assets/images/6a863e6810d34f.jpg" style="object-position:50% 0%;" alt="SIAL Paris 2026에서 한국 장류협동조합 부스를 지키는 이종혁">
+          <div>
+            <span class="bkb-num">02</span>
+            <h3>현장에서 함께합니다</h3>
+            <p>전시회, 바이어 미팅, 현장 방문에 동행해 한국어, 영어, 프랑스어로 소통을 돕습니다. 일정이 끝난 뒤에도 후속 관리까지 이어갑니다.</p>
+          </div>
+        </div>
+        <div class="bkb-axe">
+          <img src="/assets/images/37220ca62dcb77.jpg" alt="SILMO Paris 2026 한국 브랜드 부스에서 바이어 응대">
+          <div>
+            <span class="bkb-num">03</span>
+            <h3>새로운 협력과 파트너십, 비즈니스 기회를 공유합니다</h3>
+            <p>전시회, 대표단 방문, 파트너 모집 등 프랑스와 한국 네트워크 사이에서 정보를 전달합니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. OFFRES -->
+  <section class="bkb-section bkb-pale">
+    <div class="bkb-wrap">
+      <div class="bkb-entete">
+        <p class="bkb-sur">서비스</p>
+        <h2>서비스별 구성 및 요금</h2>
+        <p>한국 기업·기관의 프랑스 전시회 참가와 현지 기업·기관 방문을 돕습니다. 한국 시장에 관심 있는 프랑스 기업에는 시장성 검토부터 파트너 미팅까지 지원합니다.</p>
+      </div>
+      <div class="bkb-offres">
+        <a class="bkb-offre" href="/ko/accompagnement-b2b/#offres">
+          <p class="bkb-sur">프랑스 전시회 참가 기획 및 현장 동행</p>
+          <h3>참가 준비부터 현장 부스 운영, 전시회 이후 후속 영업까지 함께합니다.</h3>
+          <p>프랑스 전시회에 참가하는 한국 기업을 위한 서비스입니다.</p>
+          <p class="bkb-prix">1일 400유로부터</p>
+          <p class="bkb-voir">자세히 보기</p>
+        </a>
+        <a class="bkb-offre" href="/ko/accompagnement-b2b/#offres">
+          <p class="bkb-sur">프랑스 기업·기관 방문 프로그램</p>
+          <h3>대표단의 방문 목적에 맞춰 현지 기업·기관을 섭외하고 미팅 일정을 조율합니다.</h3>
+          <p>프랑스를 방문하는 한국 기관, 지방자치단체, 기업을 위한 서비스입니다.</p>
+          <p class="bkb-prix">견적 문의</p>
+          <p class="bkb-voir">자세히 보기</p>
+        </a>
+        <a class="bkb-offre" href="/ko/accompagnement-b2b/#offres">
+          <p class="bkb-sur">한국 시장 진출의 첫걸음</p>
+          <h3>시장성 검토부터 현지 소규모 테스트, 업계 관계자 소개, 파트너 미팅과 후속 관리까지</h3>
+          <p>한국 시장에 관심 있는 프랑스 기업을 위한 서비스입니다.</p>
+          <p class="bkb-prix">1,000유로부터</p>
+          <p class="bkb-voir">자세히 보기</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+<!-- QUIZ -->
+<style>
+.bkq{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins','Noto Sans KR',sans-serif;color:var(--gris);font-size:16px;line-height:1.6;padding:0 0 88px;background:var(--pale);overflow:hidden;}
+.bkq *{box-sizing:border-box;}
+.bkq input{position:absolute;opacity:0;pointer-events:none;}
+.bkq-wrap{max-width:1140px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:0.8fr 1.2fr;gap:56px;align-items:start;}
+.bkq-titre{padding-top:12px;}
+.bkq-sur{font-size:0.8rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--rose);margin:0 0 12px;}
+.bkq h2{font-family:'Libre Baskerville','Noto Serif KR',serif;font-weight:400;color:var(--bordeaux);font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1.25;margin:0;}
+.bkq-titre>p:not(.bkq-sur){margin:16px 0 0;font-size:1.02rem;}
+
+.bkq-flux{display:flex;flex-direction:column;align-items:center;}
+.bkq-q{width:100%;max-width:560px;background:#fff;border:1.5px solid var(--trait);border-radius:20px;padding:22px 26px 20px;text-align:center;box-shadow:0 10px 28px rgba(61,0,34,0.06);animation:bkq-entre .45s ease both;}
+.bkq-q p{margin:0 0 16px;color:var(--bordeaux);font-weight:500;}
+.bkq-choix{display:flex;justify-content:center;gap:10px;}
+.bkq-choix label{cursor:pointer;min-width:86px;padding:8px 22px;border-radius:999px;border:1.5px solid var(--rose);color:var(--rose);font-weight:500;font-size:0.9rem;transition:all .2s ease;user-select:none;}
+.bkq-choix label:hover{background:var(--pale);}
+.bkq-trait{width:0;height:36px;border-left:2px dashed var(--rose);opacity:0.5;animation:bkq-entre .45s ease both;}
+
+.bkq-res{width:100%;max-width:560px;background:var(--bordeaux);color:#fff;border-radius:24px;padding:30px 32px;animation:bkq-entre .5s ease both;}
+.bkq-res .bkq-etoile{display:inline-block;color:#E2B6CB;font-size:1.6rem;line-height:1;margin-bottom:8px;}
+.bkq-res h3{font-family:'Libre Baskerville','Noto Serif KR',serif;font-weight:400;font-size:1.35rem;color:#fff;margin:0 0 8px;}
+.bkq-res p{margin:0;color:var(--pale);font-size:0.95rem;}
+.bkq-res .bkq-prix{margin-top:14px;font-family:'Libre Baskerville','Noto Serif KR',serif;font-size:1.15rem;color:#fff;}
+.bkq-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:22px;}
+.bkq-btn{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--rose);color:#fff !important;text-decoration:none;font-weight:500;font-size:0.92rem;transition:all .2s ease;}
+.bkq-btn:hover{background:#fff;color:var(--bordeaux) !important;}
+.bkq-reset{background:none;border:0;padding:0;font:inherit;font-size:0.88rem;color:#E2B6CB;text-decoration:underline;cursor:pointer;}
+@keyframes bkq-entre{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:none;}}
+
+/* Logique : tout est masqué, puis affiché selon les réponses */
+.bkq-n,.bkq-r{display:none;flex-direction:column;align-items:center;width:100%;}
+#q1o:checked~.bkq-wrap .n2a,#q1n:checked~.bkq-wrap .n2b,
+#q1o:checked~#q2an:checked~.bkq-wrap .n3a,
+#q1n:checked~#q2bo:checked~.bkq-wrap .n3b,
+#q1o:checked~#q2ao:checked~.bkq-wrap .r-salon,
+#q1o:checked~#q2an:checked~#q3ao:checked~.bkq-wrap .r-voyage,
+#q1o:checked~#q2an:checked~#q3an:checked~.bkq-wrap .r-parlons,
+#q1n:checked~#q2bn:checked~.bkq-wrap .r-explo,
+#q1n:checked~#q2bo:checked~#q3bn:checked~.bkq-wrap .r-atelier,
+#q1n:checked~#q2bo:checked~#q3bo:checked~.bkq-wrap .r-relation{display:flex;}
+/* Bouton choisi */
+#q1o:checked~.bkq-wrap label[for=q1o],#q1n:checked~.bkq-wrap label[for=q1n],
+#q2ao:checked~.bkq-wrap label[for=q2ao],#q2an:checked~.bkq-wrap label[for=q2an],
+#q3ao:checked~.bkq-wrap label[for=q3ao],#q3an:checked~.bkq-wrap label[for=q3an],
+#q2bo:checked~.bkq-wrap label[for=q2bo],#q2bn:checked~.bkq-wrap label[for=q2bn],
+#q3bo:checked~.bkq-wrap label[for=q3bo],#q3bn:checked~.bkq-wrap label[for=q3bn]{background:var(--rose);color:#fff;}
+
+@media (max-width:860px){
+  .bkq{padding:0 0 64px;}
+  .bkq-wrap{grid-template-columns:1fr;gap:32px;}
+  .bkq-titre{position:static;text-align:center;}
+  .bkq-q{padding:20px 18px 18px;}
+  .bkq-res{padding:26px 22px;}
+}
+@media (prefers-reduced-motion:reduce){.bkq *{animation:none !important;transition:none !important;}}
+</style>
+
+<form class="bkq" onsubmit="return false;">
+  <input type="radio" name="q1" id="q1o"><input type="radio" name="q1" id="q1n">
+  <input type="radio" name="q2a" id="q2ao"><input type="radio" name="q2a" id="q2an">
+  <input type="radio" name="q3a" id="q3ao"><input type="radio" name="q3a" id="q3an">
+  <input type="radio" name="q2b" id="q2bo"><input type="radio" name="q2b" id="q2bn">
+  <input type="radio" name="q3b" id="q3bo"><input type="radio" name="q3b" id="q3bn">
+
+  <div class="bkq-wrap">
+    <div class="bkq-titre">
+      <p class="bkq-sur">맞춤 서비스 찾기</p>
+      <h2>어떤 서비스가 맞을지 고민되시나요?</h2>
+      <p>간단한 질문에 답하시면 상황에 맞는 서비스를 안내해 드립니다. 질문은 최대 3개입니다.</p>
+    </div>
+
+    <div class="bkq-flux">
+      <div class="bkq-q">
+        <p>한국 기업 또는 한국 기관이신가요?</p>
+        <div class="bkq-choix"><label for="q1o">예</label><label for="q1n">아니요</label></div>
+      </div>
+
+      <!-- Branche coréenne -->
+      <div class="bkq-n n2a">
+        <div class="bkq-trait"></div>
+        <div class="bkq-q">
+          <p>곧 프랑스 전시회에 참가하시나요?</p>
+          <div class="bkq-choix"><label for="q2ao">예</label><label for="q2an">아니요</label></div>
+        </div>
+      </div>
+      <div class="bkq-n n3a">
+        <div class="bkq-trait"></div>
+        <div class="bkq-q">
+          <p>프랑스 방문을 준비하고 계신가요?</p>
+          <div class="bkq-choix"><label for="q3ao">예</label><label for="q3an">아니요</label></div>
+        </div>
+      </div>
+
+      <!-- Branche française -->
+      <div class="bkq-n n2b">
+        <div class="bkq-trait"></div>
+        <div class="bkq-q">
+          <p>한국에서 만나고 싶은 기업이나 담당자가 이미 정해져 있나요?</p>
+          <div class="bkq-choix"><label for="q2bo">예</label><label for="q2bn">아니요</label></div>
+        </div>
+      </div>
+      <div class="bkq-n n3b">
+        <div class="bkq-trait"></div>
+        <div class="bkq-q">
+          <p>팀원들이 한국의 비즈니스 문화에 익숙한가요?</p>
+          <div class="bkq-choix"><label for="q3bo">예</label><label for="q3bn">아니요</label></div>
+        </div>
+      </div>
+
+      <!-- Résultats -->
+      <div class="bkq-r r-salon">
+        <div class="bkq-trait"></div>
+        <div class="bkq-res">
+          <span class="bkq-etoile">✳</span>
+          <h3>프랑스 전시회 참가 기획 및 현장 동행</h3>
+          <p>전시회 참가를 기획하고 바이어 미팅을 준비합니다. 현장에서는 부스를 함께 운영하며 바이어를 응대합니다. 전시회에서 맺은 인연이 실제 계약으로 이어질 수 있도록, 행사 후에도 바이어와 연락을 이어가며 후속 협의를 돕습니다.</p>
+          <p class="bkq-prix">1일 400유로부터</p>
+          <div class="bkq-actions"><a class="bkq-btn" href="/ko/accompagnement-b2b/#offres">자세히 보기</a><button class="bkq-reset" type="reset">다시 시작</button></div>
+        </div>
+      </div>
+      <div class="bkq-r r-voyage">
+        <div class="bkq-trait"></div>
+        <div class="bkq-res">
+          <span class="bkq-etoile">✳</span>
+          <h3>프랑스 기업·기관 방문 프로그램</h3>
+          <p>대표단의 목적에 맞춰 프랑스 기업·기관 방문과 미팅을 준비합니다. 체류 기간 동안 방문 목적 달성을 위해 맞춤형 언어·문화 프로그램을 지원합니다.</p>
+          <p class="bkq-prix">견적 문의</p>
+          <div class="bkq-actions"><a class="bkq-btn" href="/ko/contact/">견적 요청하기</a><button class="bkq-reset" type="reset">다시 시작</button></div>
+        </div>
+      </div>
+      <div class="bkq-r r-parlons">
+        <div class="bkq-trait"></div>
+        <div class="bkq-res">
+          <span class="bkq-etoile">✳</span>
+          <h3>프로젝트 상담</h3>
+          <p>다른 방식의 서비스가 필요하신가요? 준비 중인 프로젝트를 알려주시면 적합한 서비스를 구성해드리겠습니다.</p>
+          <p class="bkq-prix">무료 첫 상담</p>
+          <div class="bkq-actions"><a class="bkq-btn" href="/ko/contact/">문의하기</a><button class="bkq-reset" type="reset">다시 시작</button></div>
+        </div>
+      </div>
+      <div class="bkq-r r-explo">
+        <div class="bkq-trait"></div>
+        <div class="bkq-res">
+          <span class="bkq-etoile">✳</span>
+          <h3>한국 시장 진출의 첫걸음</h3>
+          <p>한국 시장에서 귀사 제품·서비스의 가능성을 테스트 및 평가하고, 접촉해야 할 상대를 찾고 연결해드립니다.</p>
+          <p class="bkq-prix">1,000유로부터</p>
+          <div class="bkq-actions"><a class="bkq-btn" href="/ko/accompagnement-b2b/#offres">자세히 보기</a><button class="bkq-reset" type="reset">다시 시작</button></div>
+        </div>
+      </div>
+      <div class="bkq-r r-atelier">
+        <div class="bkq-trait"></div>
+        <div class="bkq-res">
+          <span class="bkq-etoile">✳</span>
+          <h3>‘한국 파트너와 일하기’ 워크숍</h3>
+          <p>한국 파트너와 일할 때 알아두면 좋은 비즈니스 예절과 실무 도구, 피하면 좋을 행동 등을 반나절 동안 함께 살펴봅니다.</p>
+          <p class="bkq-prix">반나절 450유로</p>
+          <div class="bkq-actions"><a class="bkq-btn" href="/ko/accompagnement-b2b/#offres">자세히 보기</a><button class="bkq-reset" type="reset">다시 시작</button></div>
+        </div>
+      </div>
+      <div class="bkq-r r-relation">
+        <div class="bkq-trait"></div>
+        <div class="bkq-res">
+          <span class="bkq-etoile">✳</span>
+          <h3>연결 및 후속 관리</h3>
+          <p>만나고 싶은 기업이나 담당자가 정해져 있다면, 저희가 한국어로 연락해 미팅을 주선하고 이후 협의까지 도와드립니다.</p>
+          <p class="bkq-prix">견적 문의</p>
+          <div class="bkq-actions"><a class="bkq-btn" href="/ko/contact/">견적 요청하기</a><button class="bkq-reset" type="reset">다시 시작</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</form>
+<!-- FIN QUIZ -->
+
+  <!-- 4. DERNIÈRES MISSIONS -->
+  <section class="bkb-section">
+    <div class="bkb-wrap">
+      <div class="bkb-entete">
+        <p class="bkb-sur">현장 소식</p>
+        <h2>최근 활동</h2>
+        <p><a class="bkb-lien" href="https://www.linkedin.com/company/blabla-korea" target="_blank" rel="noopener">LinkedIn</a>에서 더 많은 소식을 확인하세요.</p>
+      </div>
+      <div class="bkb-galerie">
+        <figure>
+          <img src="/assets/images/b2efcd90676044.jpg" alt="프랑스 갈리 농장(Ferme de Gally)을 방문한 경북 봉화군 대표단">
+          <figcaption><strong>봉화군 대표단 프랑스 방문</strong>2025년 3월</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/images/ebb33a2590f893.jpg" alt="대구 섬유기업 대표와의 비즈니스 만찬">
+          <figcaption><strong>대구 비즈니스 만찬</strong>섬유기업 대표와의 만남</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/images/eee7af0e11e743.jpg" alt="대구 문화센터 개관식">
+          <figcaption><strong>문화센터 개관식</strong>대구</figcaption>
+        </figure>
+        <figure>
+          <img src="/assets/images/13771d18d66924.jpg" alt="SIAL Paris 2026에서 한국 장류협동조합 부스를 찾은 바이어와 상담하는 모습">
+          <figcaption><strong>SIAL Paris 2026</strong>한국 협동조합과 함께</figcaption>
+        </figure>
+      </div>
+      <div class="bkb-centre">
+        <a class="bkb-btn bkb-btn-vide" href="/ko/about/">한불 팀 소개</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. APPEL À L'ACTION -->
+  <section style="padding:0 0 88px;">
+    <div class="bkb-wrap">
+      <div class="bkb-appel">
+        <div>
+          <h2>프랑스와 관련된 프로젝트가 있으신가요?</h2>
+          <p>30분 첫 상담은 무료로 진행됩니다. 부담 없이 문의해 주세요.</p>
+        </div>
+        <a class="bkb-btn bkb-btn-plein" href="/ko/contact/">문의하기</a>
+      </div>
+    </div>
+  </section>
+
+</div>
