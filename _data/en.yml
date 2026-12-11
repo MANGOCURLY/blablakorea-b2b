@@ -17,6 +17,14 @@ common:
   message: Message
   send: Send
 seo:
+  korea_eu_policy_partnership_forum_brussels:
+    image: /assets/images/forum-coree-ue-bruxelles-panel.jpg
+  contacting_korean_business_partner:
+    image: /assets/images/share-prendre-contact-partenaire-commercial-coreen.jpg
+  naver_cafe_marketing_korea:
+    image: /assets/images/share-naver-cafe-marketing-coree.jpg
+  naver_or_google_korea:
+    image: /assets/images/share-naver-google-etude-marche-coree.jpg
   home:
     description: Your Franco-Korean partner for your projects between France and South Korea
     image: ''
