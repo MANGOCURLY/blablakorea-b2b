@@ -4,7 +4,7 @@ description: "Le 8 septembre 2026, Blabla Korea participait à K-Founders Connec
 date: 2026-09-16T12:51:30+00:00
 ---
 
-*Par [Jonghyuk Lee](https://www.linkedin.com/in/jonghyuklee-blablakorea/), co-fondateur de Blabla Korea*
+*Par [Jonghyuk Lee](https://www.linkedin.com/in/jonghyuklee-blablakorea/), fondateur de Blabla Korea*
 
 Le 8 septembre 2026, je me suis rendu, en tant que fondateur de Blabla Korea, au forum K-Founders Connect in Paris, qui réunissait les entrepreneurs coréens d'Europe et les acteurs qui font le lien avec la France.
 
