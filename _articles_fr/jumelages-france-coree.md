@@ -1,28 +1,45 @@
 ---
-title: "Jumelages France-Corée"
+title: "Jumelages France-Corée : villes partenaires et coopérations"
+description: "Une trentaine de jumelages lient collectivités françaises et coréennes. Exemples, actions concrètes et clés pour réussir une coopération avec la Corée du Sud."
 date: 2026-05-12T14:48:41+00:00
 ---
 
-<em>Par Jonghyuk et Jeanne</em>
+*Par Jonghyuk Lee et Jeanne Lethielleux, co-fondateurs de Blabla Korea*
 
-<em>Les liens entre villes françaises et coréennes se multiplient. Mais concrètement, qu'est-ce que ça implique et comment en tirer le meilleur parti ?</em>
+Les liens entre villes françaises et coréennes se multiplient. Mais concrètement, qu'est-ce qu'un jumelage avec la Corée du Sud implique, et comment en tirer le meilleur parti ?
 
-<strong>Une trentaine de partenariats actifs</strong>
+> **En bref**
+> - Une trentaine de partenariats lient aujourd'hui des collectivités françaises et coréennes, et d'autres sont en préparation.
+> - Ils couvrent la culture, le tourisme, la jeunesse, la formation, la transition écologique et l'innovation.
+> - La principale difficulté reste la barrière culturelle et linguistique.
 
-Une trentaine de partenariats entre collectivités territoriales françaises et coréennes est aujourd'hui recensée, et plusieurs rapprochements sont en cours. C'est plus qu'on ne le croit  et le mouvement s'accélère (source :  [diplomatie](<https://kr.diplomatie.gouv.fr/fr/relations-bilaterales/cooperation-entre-collectivites-locales>)).
+## Combien de jumelages entre la France et la Corée ?
 
-Parmi les jumelages les plus emblématiques : Paris et Séoul (depuis 1991), Versailles et Gyeongju (1987), Nantes et Suncheon (2009), ou encore plus récemment Tours et Suwon (2023) et Grenoble Alpes Métropole avec Gumi (2023).
+Une trentaine de partenariats entre collectivités territoriales françaises et coréennes sont aujourd'hui recensés, et plusieurs rapprochements sont en cours. C'est plus qu'on ne le croit, et le mouvement s'accélère (source : [site de l'Ambassade de France en Corée](https://kr.diplomatie.gouv.fr/fr/relations-bilaterales/cooperation-entre-collectivites-locales)).
 
-Ce ne sont pas que de grandes métropoles. Des villes comme Sanary-sur-Mer sont jumelées avec Hongcheon depuis 1987, ou Saint-Mandé avec le district de Yanggu depuis 2010.
+Parmi les jumelages et partenariats les plus emblématiques :
 
-<strong>Que font concrètement ces collectivités ?</strong>
+- **Paris et Séoul**, depuis 1991 ;
+- **Versailles et Gyeongju**, depuis 1987 ;
+- **Nantes et Suncheon**, depuis 2009 ;
+- **Tours et Suwon**, depuis 2023 ;
+- **Grenoble Alpes Métropole et Gumi**, depuis 2023.
 
-De nombreux événements sont organisés chaque année par les collectivités des deux pays portant sur la culture, le tourisme, la gastronomie, la formation, la transition écologique, mais aussi l'innovation et les coopérations technologiques.
+Il ne s'agit pas seulement de grandes métropoles. Sanary-sur-Mer est jumelée avec Hongcheon depuis 1987, et Saint-Mandé avec le district de Yanggu depuis 2010.
 
-En pratique : échanges de délégations, festivals culturels, voyages d'études, accueil de fonctionnaires, programmes jeunesse. [Issy-les-Moulineaux](<https://www.issy.com/guro>) et le district de Guro accueillent en alternance un groupe de 12 jeunes chaque mois de juillet, pour un week-end chez l'habitant.
+## Que font concrètement ces collectivités ?
 
-<strong>Le vrai défi : la barrière culturelle et linguistique</strong>
+Chaque année, les collectivités des deux pays organisent de nombreux événements autour de la culture, du tourisme, de la gastronomie, de la formation et de la transition écologique, mais aussi de l'innovation et des coopérations technologiques.
 
-C'est là que beaucoup de collectivités achoppent. Organiser un voyage en Corée, accueillir une délégation coréenne, coordonner un événement bilatéral. Tout cela demande bien plus qu'un billet d'avion. Il faut comprendre les codes de communication coréens, savoir à qui s'adresser localement, maîtriser les outils utilisés en Corée (pas Google, pas WhatsApp), et anticiper les différences culturelles qui peuvent transformer une bonne intention en malentendu.
+En pratique, cela prend la forme d'échanges de délégations, de festivals culturels, de voyages d'études, d'accueil de fonctionnaires ou de programmes pour la jeunesse. Par exemple, [Issy-les-Moulineaux et le district de Guro](https://www.issy.com/guro) accueillent en alternance, chaque mois de juillet, un groupe de 12 jeunes pour un week-end chez l'habitant.
 
-C'est exactement ce type de situation où Blabla Korea intervient : comme facilitateur entre la collectivité française et ses interlocuteurs coréens, de la préparation à la réalisation.
+## Le vrai défi : la barrière culturelle et linguistique
+
+C'est là que beaucoup de collectivités achoppent. Organiser un voyage en Corée, accueillir une délégation coréenne, coordonner un événement bilatéral : tout cela demande bien plus qu'un billet d'avion. Il faut :
+
+- comprendre les codes de communication coréens ;
+- savoir à qui s'adresser localement ;
+- maîtriser les outils utilisés en Corée, qui ne sont ni Google ni WhatsApp ;
+- anticiper les différences culturelles qui peuvent transformer une bonne intention en malentendu.
+
+Pour aller plus loin sur ces codes, lisez notre article [Prendre contact avec un partenaire coréen sans faux
