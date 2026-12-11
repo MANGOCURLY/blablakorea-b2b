@@ -1,39 +1,39 @@
 common:
-  brand: ''
-  about: ''
-  service: ''
-  blog: ''
-  contact: ''
-  fr: ''
-  en: ''
-  ko: ''
-  legal: ''
-  privacy: ''
-  email: ''
-  linkedin: ''
-  name: ''
-  company: ''
-  email_label: ''
-  message: ''
-  send: ''
+  brand: Blabla Korea
+  about: 회사 소개
+  service: 기업 지원
+  blog: 블로그
+  contact: 문의하기
+  fr: Français
+  en: English
+  ko: 한국어
+  legal: 법적 고지
+  privacy: 개인정보 처리방침
+  email: contact@blablakorea.com
+  linkedin: LinkedIn
+  name: 이름
+  company: 회사명
+  email_label: 이메일
+  message: 메시지
+  send: 보내기
 seo:
   home:
-    description: ''
+    description: 저희는 한국과 프랑스를 잇는 한불 팀입니다. 시장 분석부터 바이어 미팅, 전시회 참가 기획, 후속 관리까지 양국 간 비즈니스 개발을 함께합니다.
     image: ''
   service:
-    description: ''
+    description: 프랑스 전시회 참가 기획, 프랑스 기업·기관 방문 프로그램, 한국 시장 진출 준비까지. 한국과 프랑스를 잇는 맞춤형 B2B 비즈니스 개발 서비스입니다.
     image: ''
   about:
-    description: ''
+    description: 대구 출신 이종혁과 한국에서 2년을 거주한 쟌 르티엘뢰가 함께하는 한불 팀, Blabla Korea를 소개합니다.
     image: ''
   contact:
-    description: ''
+    description: 한국 또는 프랑스 관련 프로젝트에 대해 알려주세요. 첫 상담은 무료입니다. 웹사이트 내 문의 양식이나 contact@blablakorea.com으로 연락해 주시기 바랍니다.
     image: ''
   legal:
-    description: ''
+    description: Blabla Korea 웹사이트의 발행인, 호스팅 업체, 지식재산권 및 개인정보 관련 법적 고지입니다.
     image: ''
   privacy:
-    description: ''
+    description: Blabla Korea의 개인정보 처리방침입니다. 수집하는 정보, 이용 목적, 보관 기간, 이용자의 권리를 안내합니다.
     image: ''
   blog:
     title: ''
