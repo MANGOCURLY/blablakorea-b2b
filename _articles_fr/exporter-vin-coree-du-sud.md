@@ -1,47 +1,70 @@
 ---
-title: "Exporter son vin vers la Corée du Sud : par où commencer ?"
+title: "Exporter son vin en Corée du Sud : par où commencer ?"
+description: "Marché, consommateurs, réglementation, importateurs : les étapes clés pour exporter son vin en Corée du Sud, avec des conseils pour les producteurs bordelais."
 date: 2026-06-29T15:28:58+00:00
 ---
 
-<em>Par Jonghyuk</em>
+*Par Jonghyuk Lee, co-fondateur de Blabla Korea*
 
-La Corée du Sud est l'un des marchés les plus intéressants d'Asie pour les vins français. Mais entre les codes culturels, les circuits de distribution et les exigences réglementaires, beaucoup de producteurs bordelais ne savent pas par où commencer. On vous explique.
+La Corée du Sud est l'un des marchés les plus intéressants d'Asie pour les vins français. Mais entre les codes culturels, les circuits de distribution et les exigences réglementaires, beaucoup de producteurs, notamment bordelais, ne savent pas par où commencer. On vous explique.
 
-## Le marché coréen aime le vin français mais évolue très vite
+> **En bref**
+> - La France reste le premier exportateur de vin vers la Corée en valeur, sur un marché qui ralentit mais monte en gamme.
+> - Le consommateur coréen privilégie le vin rouge et s'intéresse de plus en plus aux vins bios, naturels et effervescents.
+> - L'accès au marché passe par un petit nombre de grands importateurs : une approche personnalisée est indispensable.
 
-La France demeure le premier exportateur de vin vers la Corée en valeur, et ce malgré un contexte difficile. Le marché coréen du vin a atteint un stade de maturation après un fort développement pendant le Covid : la consommation et les importations sont en recul depuis deux ans (source : [Direction générale du Trésor](<https://www.tresor.economie.gouv.fr/Pays/KR/relations-bilaterales>) et [Team France](<https://www.teamfrance-export.fr/fiche-marche/vins-spiritueux-bieres-cidres/vins-spiritueux-bieres-et-cidres/KR>))
+## Le marché coréen du vin : mûr, exigeant et en montée en gamme
 
-Mais la tendance de fond reste favorable aux vins qualitatifs. Les labels de qualité, vins biologiques et appellations d'origine protégées "rares" sont reconnus et prisés. Les professionnels, blogs et chaînes YouTube spécialisés dans le vin continuent de se développer. Autrement dit : le marché se professionnalise et monte en gamme : ce qui est une opportunité pour des villes comme Bordeaux.
+La France demeure le premier exportateur de vin vers la Corée en valeur, malgré un contexte difficile. Après un fort développement pendant la crise sanitaire, le marché coréen du vin a atteint un stade de maturité : la consommation et les importations sont en recul depuis deux ans (sources : [Direction générale du Trésor](https://www.tresor.economie.gouv.fr/Pays/KR/relations-bilaterales) et [Team France Export](https://www.teamfrance-export.fr/fiche-marche/vins-spiritueux-bieres-cidres/vins-spiritueux-bieres-et-cidres/KR)).
 
-## Le profil du consommateur coréen
+Mais la tendance de fond reste favorable aux vins de qualité. Les labels, les vins biologiques et les appellations d'origine protégées plus rares sont reconnus et recherchés. Les professionnels, blogs et chaînes YouTube spécialisés dans le vin continuent de se multiplier. Autrement dit, le marché se professionnalise et monte en gamme : une opportunité pour des régions comme le Bordelais.
 
-La culture de la dégustation des saveurs et arômes s'est largement développée pour la génération Y (28-43 ans), qui représente 32% de la population coréenne. Cette génération est hyper-connectée, sensible aux prescriptions des influenceurs, et de plus en plus attirée par les vins naturels, bios et biodynamiques considérés comme "instagrammables". (source : [Vitisphère](<https://www.vitisphere.com/actualite-100574-apres-lembellie-le-marche-des-vins-francais-se-tempere-en-coree-du-sud.html>))
+## Qui est le consommateur de vin coréen ?
 
-Le marché reste orienté vers le vin rouge (70% du volume), mais on observe une diversification marquée vers les vins effervescents. Bonne nouvelle pour les Bordeaux rouges - et potentiellement pour les Crémants. (source : [Business France](<https://export.businessfrance.fr/coree-du-sud/001B1803379A+le-marche-des-vins-et-spiritueux-en-coree-du-sud.html>))
+La culture de la dégustation s'est largement développée chez la génération Y (28-43 ans), qui représente 32 % de la population coréenne. Cette génération est hyper-connectée, sensible aux recommandations des influenceurs, et de plus en plus attirée par les vins naturels, bios et biodynamiques, jugés « instagrammables » (source : [Vitisphère](https://www.vitisphere.com/actualite-100574-apres-lembellie-le-marche-des-vins-francais-se-tempere-en-coree-du-sud.html)).
 
-## L'accord de libre-échange : un avantage concret
+Le marché reste dominé par le vin rouge (70 % des volumes), mais se diversifie nettement vers les vins effervescents. Une bonne nouvelle pour les Bordeaux rouges, et potentiellement pour les crémants (source : [Business France](https://export.businessfrance.fr/coree-du-sud/001B1803379A+le-marche-des-vins-et-spiritueux-en-coree-du-sud.html)).
 
-Depuis 2011, un accord de libre-échange a levé les droits de douane sur l'importation de boissons alcoolisées d'origine européenne. C'est un avantage compétitif réel face aux vins chiliens ou californiens, qui restent taxés.
+## Droits de douane et étiquetage : la réglementation à connaître
 
-Point réglementaire à anticiper : depuis <strong>2023</strong>, la valeur nutritionnelle des boissons alcoolisées doit être affichée sur l'étiquette, avec une <strong>adaptation progressive jusqu'à 2025</strong>. Si vous exportez, vérifiez la conformité de vos étiquettes. (source : [Vitisphère](<https://www.vitisphere.com/actualite-100574-apres-lembellie-le-marche-des-vins-francais-se-tempere-en-coree-du-sud.html>))
+### L'accord de libre-échange Union européenne-Corée
 
-## Comment entrer sur le marché ?
+Depuis 2011, l'accord de libre-échange entre l'Union européenne et la Corée a supprimé les droits de douane sur les boissons alcoolisées européennes. Les vins français sont ainsi à égalité avec leurs principaux concurrents du Nouveau Monde, comme les vins chiliens ou américains, eux aussi exemptés grâce à leurs propres accords avec la Corée.
 
-C'est là que tout se complique et que beaucoup abandonnent.
+### L'étiquetage nutritionnel
 
-Il y a plus de 900 importateurs actifs de boissons alcoolisées en Corée du Sud, mais les 15 plus grands importateurs représentent près de 75% du total importé. Trouver le bon interlocuteur est donc crucial. (source : [Team France Export](<https://www.teamfrance-export.fr/fiche-marche/vins-spiritueux-bieres-cidres/vins-spiritueux-bieres-et-cidres/KR>))
+Depuis 2023, la valeur nutritionnelle des boissons alcoolisées doit figurer sur l'étiquette, avec une période d'adaptation qui courait jusqu'en 2025. Si vous exportez, vérifiez la conformité de vos étiquettes (source : [Vitisphère](https://www.vitisphere.com/actualite-100574-apres-lembellie-le-marche-des-vins-francais-se-tempere-en-coree-du-sud.html)).
 
-Les importateurs apprécient grandement la venue des producteurs, ainsi que la place essentielle du storytelling et d'une présence appuyée sur les réseaux de communication. Le suivi, la réactivité et les efforts de communication malgré la barrière linguistique sont également fortement appréciés.  En pratique, cela veut dire : ne pas envoyer un mail générique en anglais et attendre. Il faut une approche personnalisée, un intermédiaire qui connaît le marché, et une histoire à raconter sur votre domaine : le terroir, la famille, l'histoire de la cave.
+## Comment trouver un importateur de vin en Corée ?
 
-## Par où commencer concrètement ?
+C'est là que tout se complique, et que beaucoup abandonnent.
 
-<strong>Voici les étapes clés :</strong>
+On compte plus de 900 importateurs actifs de boissons alcoolisées en Corée du Sud, mais les 15 plus grands représentent près de 75 % des importations. Trouver le bon interlocuteur est donc crucial (source : [Team France Export](https://www.teamfrance-export.fr/fiche-marche/vins-spiritueux-bieres-cidres/vins-spiritueux-bieres-et-cidres/KR)).
 
-1. <strong>Identifier les bons importateurs</strong> : pas forcément les plus grands, mais ceux dont le portefeuille correspond à votre positionnement
-2. <strong>Préparer votre storytelling en anglais</strong> (et idéalement quelques éléments en coréen)
-3. <strong>Vérifier la conformité de vos étiquettes</strong> avec la réglementation coréenne
-4. <strong>Trouver un intermédiaire local</strong> qui peut faciliter la prise de contact et éviter les faux pas culturels
+Les importateurs apprécient beaucoup la venue des producteurs, un storytelling solide et une présence active sur les réseaux. Le suivi, la réactivité et les efforts de communication malgré la barrière de la langue comptent aussi énormément. En pratique, il ne suffit pas d'envoyer un e-mail générique en anglais et d'attendre : il faut une approche personnalisée, un intermédiaire qui connaît le marché, et une histoire à raconter sur votre domaine (le terroir, la famille, l'histoire de la propriété).
+
+## Exporter son vin en Corée : les étapes clés
+
+1. **Identifier les bons importateurs** : pas forcément les plus grands, mais ceux dont le portefeuille correspond à votre positionnement.
+2. **Préparer votre storytelling en anglais**, et idéalement quelques éléments en coréen.
+3. **Vérifier la conformité de vos étiquettes** avec la réglementation coréenne.
+4. **Trouver un intermédiaire local** pour faciliter la prise de contact et éviter les faux pas culturels.
+
+Pour réussir cette première approche, lisez aussi notre article [Prendre contact avec un partenaire coréen sans faux pas]({{ '/comment-prendre-contact-avec-un-partenaire-commercial-coreen-sans-faire-derreur/' | relative_url }}).
+
+## Questions fréquentes
+
+**Le vin français est-il taxé à l'entrée en Corée du Sud ?**
+Non, pas de droits de douane depuis l'accord de libre-échange de 2011 entre l'Union européenne et la Corée. Les taxes intérieures coréennes sur l'alcool, elles, s'appliquent toujours.
+
+**Quels vins se vendent le mieux en Corée ?**
+Le vin rouge représente environ 70 % des volumes. Les vins effervescents, bios et naturels progressent, en particulier auprès des 28-43 ans.
+
+**Faut-il passer par un importateur ?**
+Oui, dans la grande majorité des cas. Le marché est concentré : les 15 plus grands importateurs représentent près de 75 % des volumes importés.
+
+## Blabla Korea, votre relais pour le marché coréen
 
 C'est ici que nous intervenons. Chez Blabla Korea, nous aidons les producteurs et négociants qui veulent approcher le marché coréen à identifier les bons interlocuteurs, préparer leur approche et faciliter les premières prises de contact.
 
-Si vous avez un projet d’exportation en orée n’hésitez pas à nous contacter via le [formulaire de contact]({{ '/contact/' | relative_url }}) afin que nous puissions en discuter ensemble et réfléchir à la stratégie la plus adaptée à vptre projet.
+Découvrez [notre accompagnement des entreprises et institutions]({{ '/accompagnement-b2b/' | relative_url }}), ou [contactez-nous]({{ '/contact/' | relative_url }}) pour échanger sur votre projet d'export et définir ensemble la stratégie la plus adaptée.
