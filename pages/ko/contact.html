@@ -2,6 +2,103 @@
 layout: default
 lang: ko
 key: contact
-title: ''
+title: '문의하기 | Blabla Korea'
 permalink: /ko/contact/
 ---
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+.bkb{--rose:#A25379;--bordeaux:#3D0022;--gris:#39343D;--pale:#F7EAF0;--trait:#E8D3DE;font-family:'Poppins','Noto Sans KR',sans-serif;color:var(--gris);font-size:16px;line-height:1.7;}
+.bkb *{box-sizing:border-box;}
+.bkb h1,.bkb h2,.bkb h3{font-family:'Libre Baskerville','Noto Serif KR',serif;color:var(--bordeaux);font-weight:400;line-height:1.3;}
+:where(.bkb) :where(h1,h2,h3,p,ul){margin:0;}
+.bkb strong{color:var(--bordeaux);font-weight:600;}
+.bkb-wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+.bkb-sur{font-size:0.8rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--rose);margin-bottom:12px !important;}
+.bkb-lien{color:var(--rose) !important;font-weight:500;text-decoration:none;border-bottom:1.5px solid var(--trait);transition:border-color .2s ease;}
+.bkb-lien:hover{border-color:var(--rose);}
+
+.bkb-contact{padding:56px 0 88px;}
+.bkb-contact-grid{display:grid;grid-template-columns:0.9fr 1.1fr;grid-template-areas:"haut form" "bas form";column-gap:56px;align-items:start;}
+.bkb-haut{grid-area:haut;}
+.bkb-bas{grid-area:bas;}
+.bkb-form{grid-area:form;}
+.bkb-contact h1{font-size:clamp(2.2rem,3.6vw,2.8rem);}
+.bkb-intro{margin-top:18px !important;font-size:1.05rem;}
+
+.bkb-equipe{display:flex;align-items:center;gap:16px;margin-top:28px;}
+.bkb-avatars{display:flex;flex-shrink:0;}
+.bkb-avatars img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 6px 16px rgba(61,0,34,0.12);}
+.bkb-avatars img + img{margin-left:-16px;}
+.bkb-equipe p{font-size:0.92rem;line-height:1.5;}
+
+.bkb-encart{background:var(--pale);border-radius:24px;padding:28px 30px;margin-top:28px;}
+.bkb-encart h2{font-size:1.15rem;margin-bottom:14px !important;}
+.bkb-liste{list-style:none;padding:0;}
+.bkb-liste li{position:relative;padding-left:26px;margin-bottom:10px;font-size:0.95rem;line-height:1.55;}
+.bkb-liste li:last-child{margin-bottom:0;}
+.bkb-liste li::before{content:"";position:absolute;left:0;top:0.5em;width:10px;height:10px;border-radius:50%;background:var(--rose);}
+
+.bkb-coord{margin-top:28px;display:grid;gap:10px;font-size:0.95rem;}
+.bkb-coord span{display:block;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gris);opacity:0.75;}
+
+.bkb-form{background:#fff;border:1.5px solid var(--trait);border-radius:28px;padding:40px;box-shadow:0 18px 40px rgba(61,0,34,0.08);}
+.bkb-form h2{font-size:1.5rem;margin-bottom:6px !important;}
+.bkb-form .bkb-note{font-size:0.9rem;margin-bottom:24px !important;}
+
+@media (max-width:860px){
+  .bkb-contact{padding:28px 0 64px;}
+  .bkb-contact-grid{grid-template-columns:1fr;grid-template-areas:"haut" "form" "bas";row-gap:32px;}
+  .bkb-form{margin-top:4px;}
+  .bkb-form{padding:28px 22px;border-radius:24px;}
+  .bkb-encart{padding:24px;}
+  .bkb-bas .bkb-encart{margin-top:0;}
+}
+@media (prefers-reduced-motion:reduce){.bkb *{transition:none !important;}}
+.bkb,.bkq{word-break:keep-all;}
+</style>
+
+<div class="bkb">
+  <section class="bkb-contact">
+    <div class="bkb-wrap bkb-contact-grid">
+
+      <div class="bkb-haut">
+        <p class="bkb-sur">문의</p>
+        <h1>프로젝트 상담 신청</h1>
+        <p class="bkb-intro"><strong>무료로 부담 없이</strong> 30분 첫 상담을 통해 프로젝트를 이해하고, 어떻게 도울 수 있을지 함께 살펴봅니다.</p>
+
+        <div class="bkb-equipe">
+          <div class="bkb-avatars">
+            <img src="/assets/images/52a6b6a56b7037.jpg" alt="Blabla Korea 대표 이종혁" style="object-position:80% 30%;">
+            <img src="/assets/images/d4c48df47a490a.jpg" alt="Blabla Korea 공동창업자 쟌 르티엘뢰" style="object-position:45% 30%;">
+          </div>
+          <p><strong>종혁과 쟌이</strong><br>직접 답변해 드립니다.</p>
+        </div>
+      </div>
+
+      <div class="bkb-bas">
+        <div class="bkb-encart">
+          <h2>상담 전에 알려주시면 좋은 내용</h2>
+          <ul class="bkb-liste">
+            <li>업종과 제품 또는 서비스</li>
+            <li>한국 또는 프랑스에서 찾고 계신 것</li>
+            <li>전시회·출장 등 정해진 일정이 있다면 해당 일정에 관한 내용</li>
+          </ul>
+        </div>
+
+        <div class="bkb-coord">
+          <p><span>이메일</span><a class="bkb-lien" href="mailto:contact@blablakorea.com">contact@blablakorea.com</a></p>
+          <p><span>SNS</span><a class="bkb-lien" href="https://www.linkedin.com/company/blabla-korea" target="_blank" rel="noopener">LinkedIn Blabla Korea</a></p>
+          <p><span>언어</span>프랑스어, 영어, 한국어</p>
+        </div>
+      </div>
+
+      <div class="bkb-form">
+        <h2>문의 남기기</h2>
+        <p class="bkb-note">몇 줄만 남겨 주셔도 충분합니다. 상담 일정을 정하기 위해 연락드리겠습니다.</p>
+<!-- FORMULAIRE -->
+      </div>
+
+    </div>
+  </section>
+</div>
