@@ -2,6 +2,7 @@
 title: "Délégation de Daegu-Gyeongbuk à Paris : notre retour sur la rencontre FKCCI x DGFEZ"
 description: "Le 1er décembre 2026, Blabla Korea participait à Paris à la rencontre organisée par la FKCCI avec la zone économique libre de Daegu-Gyeongbuk (DGFEZ). Robotique, industrie intelligente : ce que nous en retenons."
 date: 2026-12-03T09:30:00+00:00
+image: /assets/images/rencontre-dgfez-paris.jpg
 ---
 
 *Par [Jonghyuk Lee](https://www.linkedin.com/in/jonghyuklee-blablakorea/), fondateur de Blabla Korea*
