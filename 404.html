@@ -11,7 +11,13 @@ sitemap: false
   (function() {
     var path = window.location.pathname.toLowerCase();
 
-    // Mots-clés dans l'URL déclenchant la redirection vers cours.blablakorea.fr
+    // Cas particulier : ancienne URL de FAQ des cours -> nouvelle adresse dédiée
+    if (path.indexOf("faq-cours") !== -1) {
+      window.location.replace("https://cours.blablakorea.fr/faq-cours/");
+      return;
+    }
+
+    // Autres mots-clés dans l'URL déclenchant la redirection vers cours.blablakorea.fr
     var keywords = [
       "cours",
       "coreen",
