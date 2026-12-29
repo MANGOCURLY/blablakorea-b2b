@@ -28,6 +28,8 @@ Notre cœur de métier, c'est le terrain. Cette année, deux entreprises coréen
 
 **Au [SIAL Paris](https://www.sialparis.com/), en octobre**, le salon international de l'alimentation (8 000 exposants venus de 130 pays), Jonghyuk a été interprète pendant cinq jours pour une coopérative coréenne de sauces fermentées. Pendant ce temps, Jeanne allait à la rencontre des associations régionales qui accompagnent les entreprises agroalimentaires françaises à l'export. Nous avons raconté ces deux expériences dans notre article [SIAL Paris 2026 : notre retour, côté coréen et côté français]({{ '/notre-blog/sial-paris-2026-retour/' | relative_url }}).
 
+![Jonghyuk Lee, interprète, en échange avec des visiteurs sur un stand coréen du SIAL Paris 2026]({{ '/assets/images/sial-paris-2026-interprete-stand-coreen.jpg' | relative_url }})
+
 Sur ces deux salons, nous avons fait le même constat : la langue n'est qu'une partie du travail. La façon de construire la confiance, la vitesse de décision et les codes de communication diffèrent beaucoup entre entreprises coréennes et européennes. Et un salon n'est qu'un point de départ : le vrai travail commence avec le suivi.
 
 ## 5 événements franco-coréens et européens
@@ -41,6 +43,8 @@ Pour bien accompagner nos clients, il faut connaître l'écosystème franco-cor�
 5. **La rencontre FKCCI x DGFEZ à Paris, le 1er décembre.** La FKCCI (chambre de commerce et d'industrie franco-coréenne) y recevait une délégation de la DGFEZ (zone économique libre de Daegu-Gyeongbuk). Un moment d'autant plus fort que Daegu est la ville natale de Jonghyuk. [Lire notre retour]({{ '/notre-blog/rencontre-fkcci-dgfez-delegation-daegu-paris/' | relative_url }}).
 
 ![Jeanne Lethielleux et Jonghyuk Lee devant l'Assemblée nationale, lors du colloque des 140 ans des relations franco-coréennes]({{ '/assets/images/bc257de7acab10.jpg' | relative_url }})
+
+![Jonghyuk Lee au Korea-EU Policy Partnership Forum, à Bruxelles, le 19 novembre 2026]({{ '/assets/images/forum-coree-ue-bruxelles-jonghyuk-lee.jpg' | relative_url }})
 
 ## 5 opportunités relayées entre la France et la Corée
 
