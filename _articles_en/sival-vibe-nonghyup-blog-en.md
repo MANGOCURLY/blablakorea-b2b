@@ -17,7 +17,11 @@ At the start, a plant production trade fair in Angers and the federation of Kore
 
 [SIVAL](https://www.sival-angers.com/) is a leading trade fair for specialised plant production: vegetables, fruit, vines, horticulture, seeds and cider. Every January, around 24,000 visitors and 700 exhibitors gather at the Angers Exhibition Centre. The 2027 edition, the 40th, will take place from 12 to 14 January.
 
+![SIVAL 2026 at the Angers Exhibition Centre. © SIVAL 2026 – Régine Lemarchand]({{ '/assets/images/sival-2026-salon-angers.jpg' | relative_url }})
+
 At the heart of the fair is VIBE, the international business convention organised by [Vegepolys Valley](https://www.vegepolys-valley.eu/), the French competitiveness cluster for the plant sector. The idea is simple: international participants book one-to-one meetings in advance with French companies, cooperatives and research centres. In 2026, 143 participants from 17 countries held 330 meetings there. Participation is free.
+
+![Business meetings at the VIBE convention, SIVAL 2026. © SIVAL 2026 – Régine Lemarchand]({{ '/assets/images/sival-2026-vibe-rendez-vous.jpg' | relative_url }})
 
 We came into contact with Vegepolys Valley while promoting a Korean business programme in France. As we talked with the cluster's international team, it became clear that Korea was not yet one of its target countries, but that the team would be glad to welcome Korean participants.
 
@@ -54,7 +58,9 @@ On 8 December 2026, the Nongmin Shinmun published an article written by its Pari
 
 The article presents the fair, highlights water management, innovation and the role of cooperatives, and describes VIBE as an opportunity for international farmers, companies and organisations to find technical or business partners in France.
 
-[Read the article (in Korean)](https://www.nongmin.com/print/20261203500539)
+![Nongmin Shinmun article on SIVAL 2027, published on 8 December 2026]({{ '/assets/images/sival-nongmin-article.jpg' | relative_url }})
+
+[Read the article (in Korean)](https://www.nongmin.com/article/20261203500539)
 
 For Vegepolys Valley, it is a first step into an audience it had not yet reached. For NongHyup, it is useful information to share with its cooperatives and subsidiaries. For us, it is a first concrete result, achieved in just a few weeks.
 
