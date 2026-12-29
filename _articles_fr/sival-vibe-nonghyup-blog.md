@@ -17,7 +17,11 @@ Au départ, un salon des productions végétales organisé à Angers et la féd�
 
 Le [SIVAL](https://www.sival-angers.com/) est un salon de référence pour les productions végétales spécialisées : légumes, fruits, vigne, horticulture, semences, cidre. Chaque année en janvier, environ 24 000 visiteurs et 700 exposants se retrouvent au Parc des Expositions d'Angers. L'édition 2027, la 40e, aura lieu du 12 au 14 janvier.
 
+![Le SIVAL 2026 au Parc des Expositions d'Angers. © SIVAL 2026 – Régine Lemarchand]({{ '/assets/images/sival-2026-salon-angers.jpg' | relative_url }})
+
 Au cœur du salon se tient le VIBE, la convention d'affaires internationale organisée par [Vegepolys Valley](https://www.vegepolys-valley.eu/), le pôle de compétitivité du végétal. Le principe : des participants étrangers réservent à l'avance des rendez-vous individuels avec des entreprises, des coopératives et des centres de recherche français. En 2026, 143 participants de 17 nationalités y ont tenu 330 rendez-vous. La participation est gratuite.
+
+![Rendez-vous d'affaires de la convention VIBE au SIVAL 2026. © SIVAL 2026 – Régine Lemarchand]({{ '/assets/images/sival-2026-vibe-rendez-vous.jpg' | relative_url }})
 
 Nous avons été en contact avec Vegepolys Valley en faisant connaître en France un programme d'affaires coréen. Au fil des échanges avec l'équipe internationale du pôle, il est apparu que la Corée ne faisait pas encore partie de ses pays cibles, mais que l'équipe serait heureuse d'accueillir des acteurs coréens.
 
@@ -54,7 +58,9 @@ Le 8 décembre 2026, le Nongmin Shinmun a publié un article signé par son corr
 
 L'article présente le salon, met en avant la gestion de l'eau, l'innovation et la place des coopératives, et décrit le VIBE comme une occasion pour les agriculteurs, entreprises et organismes étrangers de trouver des partenaires techniques ou commerciaux en France.
 
-[Lire l'article (en coréen)](https://www.nongmin.com/print/20261203500539)
+![Article du Nongmin Shinmun sur le SIVAL 2027, publié le 8 décembre 2026]({{ '/assets/images/sival-nongmin-article.jpg' | relative_url }})
+
+[Lire l'article (en coréen)](https://www.nongmin.com/article/20261203500539)
 
 Pour Vegepolys Valley, c'est une première visibilité auprès d'un public qu'il ne touchait pas encore. Pour NongHyup, c'est une information utile à transmettre à ses coopératives et à ses filiales. Pour nous, c'est un premier résultat concret, obtenu en quelques semaines.
 
