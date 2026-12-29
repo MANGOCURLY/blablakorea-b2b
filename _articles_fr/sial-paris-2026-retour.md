@@ -47,7 +47,7 @@ Entre deux pavillons, j'ai assisté à la remise des prix SIAL Innovation, qui d
 
 ![Remise des prix SIAL Innovation sur la scène des SIAL Talks]({{ '/assets/images/sial-paris-2026-sial-talks.jpg' | relative_url }})
 
-Ces rencontres nous ont confortés dans l'intérêt des réseaux. Une association régionale accompagne des dizaines d'entreprises : échanger avec elle, c'est comprendre les besoins de tout un territoire. Nous expliquons cette approche dans notre article [Être tête de réseau entre la France et la Corée]({{ '/notre-blog/tete-de-reseau-france-coree/' | relative_url }}).
+Ces rencontres nous ont confortés dans l'intérêt des réseaux. Une association régionale accompagne des dizaines d'entreprises : échanger avec elle, c'est comprendre les besoins de tout un territoire.
 
 ## Ce que nous retenons ensemble
 
