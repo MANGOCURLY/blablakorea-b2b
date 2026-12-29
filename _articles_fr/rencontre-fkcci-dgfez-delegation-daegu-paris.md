@@ -39,7 +39,7 @@ Comme l'a résumé la délégation : à Séoul, on est une entreprise étrangèr
 
 Chez Blabla Korea, notre travail se fait sur le terrain : aider des entreprises françaises et coréennes à se rencontrer, à se comprendre et à travailler ensemble. L'un de nos objectifs est aussi que ce type d'opportunités parvienne aux bonnes personnes. Après la rencontre, nous avons donc partagé ces informations avec plusieurs clusters et réseaux français de la robotique et de l'industrie, pour que leurs membres puissent en profiter.
 
-Cette rencontre s'inscrit dans une série de rendez-vous qui nous ont permis, cette année, de mieux connaître l'écosystème franco-coréen : le [forum K-Founders Connect in Paris]({{ '/notre-blog/k-founders-connect-in-paris-blabla-korea-parmi-les-acteurs-de-lecosysteme-franco-coreen/' | relative_url }}) en septembre, le [colloque « 140 ans d'amitié entre la France et la Corée »]({{ '/notre-blog/colloque-140-ans-damitie-entre-la-france-et-la-coree/' | relative_url }}) en octobre, puis le [Korea-EU Policy Partnership Forum à Bruxelles]({{ '/notre-blog/korea-eu-policy-partnership-forum-bruxelles/' | relative_url }}) en novembre.
+Cette rencontre s'inscrit dans une série de rendez-vous qui nous ont permis, cette année, de mieux connaître l'écosystème franco-coréen : le [forum K-Founders Connect in Paris]({{ '/notre-blog/blabla-korea-k-founders-connect-paris/' | relative_url }}) en septembre, le [colloque « 140 ans d'amitié entre la France et la Corée »]({{ '/notre-blog/colloque-140-ans-relations-france-coree/' | relative_url }}) en octobre, puis le [Korea-EU Policy Partnership Forum à Bruxelles]({{ '/notre-blog/korea-eu-policy-partnership-forum-bruxelles/' | relative_url }}) en novembre.
 
 ## Merci
 
