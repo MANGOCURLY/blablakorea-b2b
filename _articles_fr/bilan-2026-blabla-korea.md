@@ -1,7 +1,7 @@
 ---
 title: "Six mois de Blabla Korea : notre bilan 2026 en chiffres, et surtout merci"
 description: "Lancé en juillet 2026, Blabla Korea a accompagné des exposants coréens au SILMO et au SIAL, participé à cinq événements franco-coréens et européens et relayé cinq opportunités. Notre bilan, et nos remerciements."
-date: 2026-12-30T10:00:00+00:00
+date: 2026-12-29T09:00:00+00:00
 image: /assets/images/bc257de7acab10.jpg
 ---
 
